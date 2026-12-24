@@ -1,6 +1,6 @@
 load("@core//classes/container.star", "container")
 
-# toolchain-ubuntu-26.04 is the Ubuntu/glibc-side build toolchain. It lives
+# toolchain-ubuntu-26.10 is the Ubuntu/glibc-side build toolchain. It lives
 # in module-ubuntu because it is Ubuntu-side build infrastructure coupled to
 # the Ubuntu release pinned in this module's MODULE.star (_UBUNTU_CODENAME) and
 # the FROM line in this container's Dockerfile.
@@ -20,15 +20,15 @@ load("@core//classes/container.star", "container")
 # yoe/toolchain-glibc:1-<arch>; whichever built last won the tag, and an
 # Ubuntu rootfs would then be assembled by Debian's apt. The two glibc
 # toolchains are NOT interchangeable — apt is not forward-compatible across
-# suites, so Debian-trixie's apt crashes reading Ubuntu-resolute's
+# suites, so Debian-trixie's apt crashes reading Ubuntu-stonking's
 # repository metadata. Encoding the distro and release in the name gives
 # each release-coupled toolchain its own image and forces a fresh build
 # when the suite bumps.
 
 container(
-    name = "toolchain-ubuntu-26.04",
+    name = "toolchain-ubuntu-26.10",
     version = "1",
-    description = "Ubuntu 26.04 build toolchain with glibc, gcc, dpkg-dev, apt-utils, mmdebstrap, and essential build tools",
+    description = "Ubuntu 26.10 build toolchain with glibc, gcc, dpkg-dev, apt-utils, mmdebstrap, and essential build tools",
     provides = ["toolchain"],
     distro = "ubuntu",
 )

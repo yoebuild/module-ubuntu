@@ -8,9 +8,9 @@ release, verify its SHA256 against the upstream-signed `Packages` catalog,
 and republish it through yoe's project repo. A unit's "build" is just
 extracting the deb's `data.tar` into `$DESTDIR`.
 
-The module currently tracks Ubuntu **Resolute Raccoon (26.04 LTS)**. The
+The module currently tracks Ubuntu **Stonking Stingray (26.10)**. The
 suite pinned in `MODULE.star` (`_UBUNTU_CODENAME`) should track the
-`FROM ubuntu:<release>` line in `containers/toolchain-glibc/Dockerfile`.
+`FROM ubuntu:<release>` line in `containers/toolchain-ubuntu-26.10/Dockerfile`.
 
 ## Ubuntu is its own distro
 
@@ -92,7 +92,7 @@ fingerprint allow-list to any new key, and atomically rewrites every
 
 ## Toolchain
 
-`containers/toolchain-ubuntu-26.04` is the Ubuntu/glibc build toolchain. It
+`containers/toolchain-ubuntu-26.10` is the Ubuntu/glibc build toolchain. It
 declares `provides = ["toolchain"]` and `distro = "ubuntu"`, wiring it
 into yoe's distro-aware toolchain dispatch: Ubuntu images resolve the
 virtual `toolchain` reference to this container, Debian images resolve it
@@ -100,12 +100,12 @@ to `module-debian`'s Debian toolchain, and Alpine images resolve it to
 `module-alpine`'s `toolchain-musl`.
 
 The Ubuntu and Debian glibc toolchains are **not** interchangeable, and the
-unit name carries the release (`toolchain-ubuntu-26.04`) to keep them apart.
+unit name carries the release (`toolchain-ubuntu-26.10`) to keep them apart.
 The container image tag is `yoe/<unit-name>:<version>-<arch>`, so two
 toolchains sharing a name would share a tag and silently overwrite each
 other's image — and apt is not forward-compatible across suites, so an
-Ubuntu-resolute rootfs assembled by Debian-trixie's apt crashes reading the
-resolute repository metadata. Each release-coupled toolchain therefore gets
+Ubuntu-stonking rootfs assembled by Debian-trixie's apt crashes reading the
+stonking repository metadata. Each release-coupled toolchain therefore gets
 its own name and its own image.
 
 ## Images

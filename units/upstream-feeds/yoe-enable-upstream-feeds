@@ -17,7 +17,7 @@ set -eu
 LIST=/etc/apt/sources.list.d/yoe-upstream.list
 PREF=/etc/apt/preferences.d/yoe-upstream.pref
 KEY=/usr/share/yoe/upstream-keys/ubuntu-archive-keyring.gpg
-SUITE=resolute
+SUITE=stonking
 COMPONENTS="main universe"
 
 # Ubuntu splits its mirror by arch: amd64 lives on archive.ubuntu.com, the

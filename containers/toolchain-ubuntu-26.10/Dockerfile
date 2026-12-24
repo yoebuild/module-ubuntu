@@ -19,7 +19,7 @@
 # module's MODULE.star in the same commit, then rebuild the container so
 # its baked ubuntu-keyring matches.
 
-FROM ubuntu:26.04
+FROM ubuntu:26.10
 
 # Avoid interactive prompts during apt operations.
 ENV DEBIAN_FRONTEND=noninteractive
