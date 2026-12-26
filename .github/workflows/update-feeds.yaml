@@ -1,0 +1,58 @@
+name: Update Feeds
+
+# Ubuntu publishes every fix after release day to the -security and -updates
+# pockets and removes superseded versions from the mirror, so a feed that falls
+# behind misses fixes and names packages the mirror no longer serves. Refresh
+# the feeds daily and push the result.
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    name: Update feeds (${{ matrix.branch }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # One entry per supported Ubuntu release branch.
+        branch: ["26.10"]
+    steps:
+      - name: Checkout ${{ matrix.branch }}
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.branch }}
+
+      - name: Install yoe
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/yoe"
+          cd "$RUNNER_TEMP/yoe"
+          gh release download --repo yoebuild/yoe \
+            --pattern yoe-Linux-x86_64 --pattern '*_checksums.txt'
+          sha256sum --check --ignore-missing *_checksums.txt
+          chmod +x yoe-Linux-x86_64
+          mv yoe-Linux-x86_64 yoe
+          echo "$RUNNER_TEMP/yoe" >> "$GITHUB_PATH"
+
+      - name: Refresh feeds
+        run: yoe update-feeds
+
+      - name: Commit and push
+        run: |
+          if git diff --quiet -- feeds/; then
+            echo "Feeds are current."
+            exit 0
+          fi
+          git diff --stat -- feeds/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feeds/
+          git commit -m "feeds: refresh from upstream Ubuntu ${{ matrix.branch }}"
+          git push origin HEAD:${{ matrix.branch }}

@@ -1,0 +1,449 @@
+Package: cuda-drivers-fabricmanager-580
+Source: fabric-manager-580
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 580.196.07-0ubuntu0.26.10.1
+Replaces: cuda-drivers-fabricmanager
+Provides: cuda-drivers-fabricmanager
+Depends: nvidia-fabricmanager-580 (= 580.196.07-0ubuntu0.26.10.1)
+Conflicts: cuda-drivers-fabricmanager
+Filename: pool/multiverse/f/fabric-manager-580/cuda-drivers-fabricmanager-580_580.196.07-0ubuntu0.26.10.1_arm64.deb
+Size: 4924
+SHA512: 1e5cdd058264a372e1e3bcdd36ea5c239962291243cc59d02c5fcaf9727bfed33b9c6f768b41e83ea7ada4d29b792ad8da1f7dedc3cc8a211002e3529d046fbe
+Description: Meta-package for FM and Driver
+Description-md5: 6715a1a6e39ab2cdf04d9fe216556c20
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: cuda-drivers-fabricmanager-595
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: cuda-drivers-fabricmanager-620
+Filename: pool/multiverse/f/fabric-manager-615/cuda-drivers-fabricmanager-595_615.71.09-0ubuntu1.26.10.1_arm64.deb
+Size: 4974
+SHA512: 5251822b31ebb1e1e1db45b5680a4e28ee9f775f09d99a232fac3c8aae73dcb7e1ef9b5f293913b099b3559f794ea6ba550d0c9cf8b6442b507843be4ce33497
+Description: Meta-package for FM and Driver (transitional package)
+Description-md5: 79d09248104f4f2ac9d5cef6b9817c8f
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: cuda-drivers-fabricmanager-610
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: cuda-drivers-fabricmanager-620
+Filename: pool/multiverse/f/fabric-manager-615/cuda-drivers-fabricmanager-610_615.71.09-0ubuntu1.26.10.1_arm64.deb
+Size: 4972
+SHA512: 9644cf05cd993ca89e1d9685338e18c177d5162e4550d279d8c03d58778f94607aacb96ac3b7860db2284a8f8f0139f21dd770fbeb47e345451348023fcee80e
+Description: Meta-package for FM and Driver (transitional package)
+Description-md5: 79d09248104f4f2ac9d5cef6b9817c8f
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: cuda-drivers-fabricmanager-615
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: cuda-drivers-fabricmanager-620
+Filename: pool/multiverse/f/fabric-manager-615/cuda-drivers-fabricmanager-615_615.71.09-0ubuntu1.26.10.1_arm64.deb
+Size: 4974
+SHA512: c3a34e0d9cb93c5dc6c482dba4ac24fa357c08aa3de4cde4d109796f456fb29a7b22354282023f1e81aff97f4e7e345b46770d94307c4f34f6952fdeb6aa2742
+Description: Meta-package for FM and Driver (transitional package)
+Description-md5: 79d09248104f4f2ac9d5cef6b9817c8f
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: cuda-drivers-fabricmanager-620
+Source: fabric-manager-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: cuda-drivers-fabricmanager
+Provides: cuda-drivers-fabricmanager
+Depends: nvidia-fabricmanager-620 (= 620.70.06-0ubuntu0.26.10.1)
+Conflicts: cuda-drivers-fabricmanager
+Filename: pool/multiverse/f/fabric-manager-620/cuda-drivers-fabricmanager-620_620.70.06-0ubuntu0.26.10.1_arm64.deb
+Size: 5046
+SHA512: c4c1ed93fa9097e0198f72e185f61d7028e7558a6d87e118b5c2fe27b664638676a315bfb177d63faee0fd97676bd2ff3b4aac040b2a07412a506c2087bd7805
+Description: Meta-package for FM and Driver
+Description-md5: 6715a1a6e39ab2cdf04d9fe216556c20
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-nscq-580
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 1680
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 580.196.07-0ubuntu0.26.10.1
+Replaces: libnvidia-nscq
+Provides: libnvidia-nscq, nscq
+Depends: nvidia-kernel-common-580-server-580.196.07
+Conflicts: libnvidia-nscq
+Filename: pool/multiverse/libn/libnvidia-nscq-580/libnvidia-nscq-580_580.196.07-0ubuntu0.26.10.1_arm64.deb
+Size: 412508
+SHA512: 3e9a7145d6bb434d32786238dfa1e825d6a4d9b2bf7da3e0b04192e2630d25242e91b1c920157cca8eedef59b482d4a537c021f8a7f38a69ab46f13534c95747
+Description: NVSwitch Configuration and Query library
+Description-md5: 06d90fb68ae67655c00815a4db03a64e
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-nscq-595
+Source: libnvidia-nscq-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: libnvidia-nscq-620
+Filename: pool/multiverse/libn/libnvidia-nscq-615/libnvidia-nscq-595_615.71.09-0ubuntu1.26.10.1_arm64.deb
+Size: 4976
+SHA512: 1ba0609e661e0aeba40ddd61cc02bef1d7f15947a1c1c4c17c9204fd9f4de102d6860bb2769b08a2a59b3122a68dd937f6ee6262bc4ca60077646f27ff2768e7
+Description: NVSwitch Configuration and Query library (transitional package)
+Description-md5: 4a054caf2c1d301b928a568560e782af
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-nscq-610
+Source: libnvidia-nscq-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: libnvidia-nscq-620
+Filename: pool/multiverse/libn/libnvidia-nscq-615/libnvidia-nscq-610_615.71.09-0ubuntu1.26.10.1_arm64.deb
+Size: 4976
+SHA512: 11029f114f60de72339b2b56eb6bc36bb350bf042be40adc316ec1d61c09a5832841a34fec24b4ba6202c076a06cf8948da3eb63ac6cacae720921d673b1fb72
+Description: NVSwitch Configuration and Query library (transitional package)
+Description-md5: 4a054caf2c1d301b928a568560e782af
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-nscq-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: libnvidia-nscq-620
+Filename: pool/multiverse/libn/libnvidia-nscq-615/libnvidia-nscq-615_615.71.09-0ubuntu1.26.10.1_arm64.deb
+Size: 4966
+SHA512: b23bde308b67e7af77ca858bf141c4b3ebd0bf76aaa30a095fdec1852a2e95054f88802ddf10ce6631982d5b4cb9694b1b341ba67bdafcd19d0c6cffeca55577
+Description: NVSwitch Configuration and Query library (transitional package)
+Description-md5: 4a054caf2c1d301b928a568560e782af
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-nscq-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 1719
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: libnvidia-nscq
+Provides: libnvidia-nscq, nscq
+Depends: nvidia-kernel-common-620-server-620.70.06
+Conflicts: libnvidia-nscq
+Filename: pool/multiverse/libn/libnvidia-nscq-620/libnvidia-nscq-620_620.70.06-0ubuntu0.26.10.1_arm64.deb
+Size: 422678
+SHA512: d43ac9e5e2b480b3ffe23a577e98fd84b50cea7daec732973e910a1dd03116bd84be6f4a384d67418498b7b8a0e2a3b1191d99e5c4fd9001c216f46eb226c324
+Description: NVSwitch Configuration and Query library
+Description-md5: 06d90fb68ae67655c00815a4db03a64e
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-580
+Source: fabric-manager-580
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 40035
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 580.196.07-0ubuntu0.26.10.1
+Replaces: nvidia-fabricmanager
+Provides: nvidia-fabricmanager
+Depends: nvidia-kernel-common-580-server-580.196.07
+Conflicts: nvidia-fabricmanager
+Filename: pool/multiverse/f/fabric-manager-580/nvidia-fabricmanager-580_580.196.07-0ubuntu0.26.10.1_arm64.deb
+Size: 8307694
+SHA512: 12ef8ac9470d663db91b19fe253e5ef0262ce25c5b62e673b86a5806c49e649c83607117f8c30e9e69e027b42a11163cf674ef8ffea6214ce646ec09fdb7198a
+Description: Fabric Manager for NVSwitch based systems.
+Description-md5: 3d49e1346de8fc10beaca066b0eb5df0
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-595
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-fabricmanager-620
+Filename: pool/multiverse/f/fabric-manager-615/nvidia-fabricmanager-595_615.71.09-0ubuntu1.26.10.1_arm64.deb
+Size: 4984
+SHA512: d760e1b86b104474accf7d3e7d6e45c8e12e99d573626b8d37817151883cbee3c499cf7ada76315c6fc5869330f4429409b43e4065f8491fcb7dca2f77e9f0b7
+Description: Fabric Manager for NVSwitch based systems. (transitional package)
+Description-md5: 06ff0a5beaed94dd1612653f803516ef
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-610
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-fabricmanager-620
+Filename: pool/multiverse/f/fabric-manager-615/nvidia-fabricmanager-610_615.71.09-0ubuntu1.26.10.1_arm64.deb
+Size: 4974
+SHA512: 10243002a8ce306061822d854870edc9ef85e8c8357a21cf03d905173b5ed81ee2a2c0a8916bac580aad20d707e54ddbed7e12d42fd10f0a87c3cd6f604bfd0f
+Description: Fabric Manager for NVSwitch based systems. (transitional package)
+Description-md5: 06ff0a5beaed94dd1612653f803516ef
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-615
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-fabricmanager-620
+Filename: pool/multiverse/f/fabric-manager-615/nvidia-fabricmanager-615_615.71.09-0ubuntu1.26.10.1_arm64.deb
+Size: 4974
+SHA512: 91fe5c33bf22523bb948d83fbb12eaf9751416a889f7c8819e6fa54e75e85e0cde1ced0b1459881e00de884edbb62c40c0aa3fe7ab04b91290fc1f14dae05d2f
+Description: Fabric Manager for NVSwitch based systems. (transitional package)
+Description-md5: 06ff0a5beaed94dd1612653f803516ef
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-620
+Source: fabric-manager-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 34395
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: nvidia-fabricmanager
+Provides: nvidia-fabricmanager
+Depends: nvidia-kernel-common-620-server-620.70.06
+Conflicts: nvidia-fabricmanager
+Filename: pool/multiverse/f/fabric-manager-620/nvidia-fabricmanager-620_620.70.06-0ubuntu0.26.10.1_arm64.deb
+Size: 9324576
+SHA512: 4665be27b09902316ee2810e2280ee2ead2fdd7ba918251748509a3ce7fa5de8a5919f87035787fc6954e163ab23d69146b8d5bb3d225ac80eab873542ed2993
+Description: Fabric Manager for NVSwitch based systems.
+Description-md5: 3d49e1346de8fc10beaca066b0eb5df0
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-dev-580
+Source: fabric-manager-580
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 2769
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 580.196.07-0ubuntu0.26.10.1
+Replaces: nvidia-fabricmanager-dev
+Provides: nvidia-fabricmanager-dev
+Depends: nvidia-kernel-common-580-server-580.196.07
+Conflicts: nvidia-fabricmanager-dev
+Filename: pool/multiverse/f/fabric-manager-580/nvidia-fabricmanager-dev-580_580.196.07-0ubuntu0.26.10.1_arm64.deb
+Size: 843726
+SHA512: 262f350579b08c7b1e2a87ccdfaeeae860579888d8804f651422bcf6146f4c4423e698b1583f86997602934be066ec4860f8bb33f9484becf0b17ae83f1d20dc
+Description: Fabric Manager API headers and associated library
+Description-md5: 565605cc6a127d423c88c38e5c2f9a26
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-dev-595
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-fabricmanager-dev-620
+Filename: pool/multiverse/f/fabric-manager-615/nvidia-fabricmanager-dev-595_615.71.09-0ubuntu1.26.10.1_arm64.deb
+Size: 4992
+SHA512: f95051d54a5c62e5b4d5948ab2eeb7b6ea61363e1e932ecda8c1793c5981f1de2db5917050d33495414547779a5cce7ef7937f4c11e10b5b43d2192e7458623f
+Description: Fabric Manager API headers and associated library (transitional package)
+Description-md5: 6d784138f631bec423b38a723527202b
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-dev-610
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-fabricmanager-dev-620
+Filename: pool/multiverse/f/fabric-manager-615/nvidia-fabricmanager-dev-610_615.71.09-0ubuntu1.26.10.1_arm64.deb
+Size: 4994
+SHA512: c2229de9defee0962c7c2775955cd258c4035d3667784ff7999e89200c9317df7b3925da24fcf4d68f4f72bd782b68fac1d86935b5b33ff7b282037a535e38fd
+Description: Fabric Manager API headers and associated library (transitional package)
+Description-md5: 6d784138f631bec423b38a723527202b
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-dev-615
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-fabricmanager-dev-620
+Filename: pool/multiverse/f/fabric-manager-615/nvidia-fabricmanager-dev-615_615.71.09-0ubuntu1.26.10.1_arm64.deb
+Size: 4986
+SHA512: eda3c84d3c8dd6d6d97f9c1a9317b759c3b30cc0f83a5fba9d21f14d3c2067fa31a85c36a07cc9191d7361c9551b16eeef3cf9ade032f3a07c8364b9340b8ec2
+Description: Fabric Manager API headers and associated library (transitional package)
+Description-md5: 6d784138f631bec423b38a723527202b
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-dev-620
+Source: fabric-manager-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 4281
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: nvidia-fabricmanager-dev
+Provides: nvidia-fabricmanager-dev
+Depends: nvidia-kernel-common-620-server-620.70.06
+Conflicts: nvidia-fabricmanager-dev
+Filename: pool/multiverse/f/fabric-manager-620/nvidia-fabricmanager-dev-620_620.70.06-0ubuntu0.26.10.1_arm64.deb
+Size: 1227948
+SHA512: ff72d72fdd917ecfa87603cd5be14dcc2871248d877e10c93f059406eca7b103b6d6bfe15526f0d8c6adfc296e6c9fcfbc2c251e2243d072b284920243428f7d
+Description: Fabric Manager API headers and associated library
+Description-md5: 565605cc6a127d423c88c38e5c2f9a26
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-imex-580
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 25791
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 580.196.07-0ubuntu0.26.10.1
+Replaces: nvidia-imex
+Provides: nvidia-imex
+Depends: nvidia-kernel-common-580-server-580.196.07
+Conflicts: nvidia-imex
+Filename: pool/multiverse/n/nvidia-imex-580/nvidia-imex-580_580.196.07-0ubuntu0.26.10.1_arm64.deb
+Size: 8429424
+SHA512: f048d8290b5104038ab6181ab2adfd819245523426f22ed1520f4f12d20357756adad43aba300eeb4d4b68bb4f7346a0c3940a799e43894f0159e61f36e22c8a
+Description: IMEX Manager for NVIDIA based systems.
+Description-md5: f7a765b2a95d4cabcc9695466d5f6cc8
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-imex-595
+Source: nvidia-imex-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-imex-620
+Filename: pool/multiverse/n/nvidia-imex-615/nvidia-imex-595_615.71.09-0ubuntu1.26.10.1_arm64.deb
+Size: 4928
+SHA512: 31bb76b016940a1d28732c388fe0fa834956ece59497c93e4e351672c5821194b2494f531e31a8677a3374731483e09653bbf16eac543db666e4a37cfdbc4203
+Description: IMEX Manager for NVIDIA based systems. (transitional package)
+Description-md5: 5edc4eb81e1b8d724aaa4aa104bd6e9b
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-imex-610
+Source: nvidia-imex-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-imex-620
+Filename: pool/multiverse/n/nvidia-imex-615/nvidia-imex-610_615.71.09-0ubuntu1.26.10.1_arm64.deb
+Size: 4926
+SHA512: 57f67ffa29b2aae004383132e68bcee6ee05a94580618b5f761288f6a7d86a09a917b5659a2673c133e9a32a52618bd9b2b21ab48a167c0adbb7f2b7d5bd7eaa
+Description: IMEX Manager for NVIDIA based systems. (transitional package)
+Description-md5: 5edc4eb81e1b8d724aaa4aa104bd6e9b
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-imex-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-imex-620
+Filename: pool/multiverse/n/nvidia-imex-615/nvidia-imex-615_615.71.09-0ubuntu1.26.10.1_arm64.deb
+Size: 4920
+SHA512: 8f0e66612469b2c9fb1289326047f0cdb3e902b193d6ff643be194ecebb2335e085c69f256e6d3b34b452b9085d1cff6a94772fba5cc57d75c55882b855bbca4
+Description: IMEX Manager for NVIDIA based systems. (transitional package)
+Description-md5: 5edc4eb81e1b8d724aaa4aa104bd6e9b
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-imex-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 43703
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: nvidia-imex
+Provides: nvidia-imex
+Depends: nvidia-kernel-common-620-server-620.70.06
+Conflicts: nvidia-imex
+Filename: pool/multiverse/n/nvidia-imex-620/nvidia-imex-620_620.70.06-0ubuntu0.26.10.1_arm64.deb
+Size: 12385876
+SHA512: bd6bee82a452cad638ee6d4d963d03cfef40dab7120398e695c4745bf929c2f8af3dda58b74e6e304947154d8d8c872bf48474adfea94223cc4afa79e615349c
+Description: IMEX Manager for NVIDIA based systems.
+Description-md5: f7a765b2a95d4cabcc9695466d5f6cc8
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+

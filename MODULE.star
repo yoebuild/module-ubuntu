@@ -39,6 +39,11 @@ module_info(
 # The InRelease is fetched once from `url` for signature verification —
 # both mirrors ship an InRelease signed by the same archive key.
 #
+# Each component also declares the release's security and updates
+# pockets (`extends`): lookups pick the highest version across the
+# three, as apt does. Ubuntu freezes the release suite on release day,
+# so every later fix arrives through these pockets.
+#
 # To refresh the in-tree Packages files from upstream after Ubuntu
 # ships a point release or security update, run `yoe update-feeds` in
 # this module's root. That fetches the feed's InRelease, verifies the
@@ -50,62 +55,39 @@ _UBUNTU_MIRROR = "http://archive.ubuntu.com/ubuntu"
 _UBUNTU_PORTS = "http://ports.ubuntu.com/ubuntu-ports"
 _UBUNTU_CODENAME = "stonking"
 
-apt_feed(
-    name = "main",
-    distro = "ubuntu",
-    url = _UBUNTU_MIRROR,
-    arch_urls = {
-        "arm64": _UBUNTU_PORTS,
-    },
-    suite = _UBUNTU_CODENAME,
-    codename = _UBUNTU_CODENAME,
-    component = "main",
-    arches = ["amd64", "arm64"],
-    index = "feeds/main",
-    keyring = "keys/ubuntu-archive-keyring.gpg",
-)
+def _component(component):
+    apt_feed(
+        name = component,
+        distro = "ubuntu",
+        url = _UBUNTU_MIRROR,
+        arch_urls = {
+            "arm64": _UBUNTU_PORTS,
+        },
+        suite = _UBUNTU_CODENAME,
+        codename = _UBUNTU_CODENAME,
+        component = component,
+        arches = ["amd64", "arm64"],
+        index = "feeds/" + component,
+        keyring = "keys/ubuntu-archive-keyring.gpg",
+    )
+    for pocket in ["security", "updates"]:
+        apt_feed(
+            name = component + "-" + pocket,
+            distro = "ubuntu",
+            url = _UBUNTU_MIRROR,
+            arch_urls = {
+                "arm64": _UBUNTU_PORTS,
+            },
+            suite = _UBUNTU_CODENAME + "-" + pocket,
+            codename = _UBUNTU_CODENAME,
+            component = component,
+            arches = ["amd64", "arm64"],
+            index = "feeds/" + component + "-" + pocket,
+            keyring = "keys/ubuntu-archive-keyring.gpg",
+            extends = component,
+        )
 
-apt_feed(
-    name = "universe",
-    distro = "ubuntu",
-    url = _UBUNTU_MIRROR,
-    arch_urls = {
-        "arm64": _UBUNTU_PORTS,
-    },
-    suite = _UBUNTU_CODENAME,
-    codename = _UBUNTU_CODENAME,
-    component = "universe",
-    arches = ["amd64", "arm64"],
-    index = "feeds/universe",
-    keyring = "keys/ubuntu-archive-keyring.gpg",
-)
-
-apt_feed(
-    name = "restricted",
-    distro = "ubuntu",
-    url = _UBUNTU_MIRROR,
-    arch_urls = {
-        "arm64": _UBUNTU_PORTS,
-    },
-    suite = _UBUNTU_CODENAME,
-    codename = _UBUNTU_CODENAME,
-    component = "restricted",
-    arches = ["amd64", "arm64"],
-    index = "feeds/restricted",
-    keyring = "keys/ubuntu-archive-keyring.gpg",
-)
-
-apt_feed(
-    name = "multiverse",
-    distro = "ubuntu",
-    url = _UBUNTU_MIRROR,
-    arch_urls = {
-        "arm64": _UBUNTU_PORTS,
-    },
-    suite = _UBUNTU_CODENAME,
-    codename = _UBUNTU_CODENAME,
-    component = "multiverse",
-    arches = ["amd64", "arm64"],
-    index = "feeds/multiverse",
-    keyring = "keys/ubuntu-archive-keyring.gpg",
-)
+_component("main")
+_component("universe")
+_component("restricted")
+_component("multiverse")

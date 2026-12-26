@@ -1,0 +1,1405 @@
+Package: cuda-drivers-fabricmanager-580
+Source: fabric-manager-580
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 580.196.07-0ubuntu0.26.10.1
+Replaces: cuda-drivers-fabricmanager
+Provides: cuda-drivers-fabricmanager
+Depends: nvidia-fabricmanager-580 (= 580.196.07-0ubuntu0.26.10.1)
+Conflicts: cuda-drivers-fabricmanager
+Filename: pool/multiverse/f/fabric-manager-580/cuda-drivers-fabricmanager-580_580.196.07-0ubuntu0.26.10.1_amd64.deb
+Size: 4924
+SHA512: fb78bb51c4527b6ae6939df1b48b55bec43efc91fb3358c7f6b0f2e13346490d5b59bd4a5928e499d059346e3a612d269196df84f2d81b2bc8b8451034f7917d
+Description: Meta-package for FM and Driver
+Description-md5: 6715a1a6e39ab2cdf04d9fe216556c20
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: cuda-drivers-fabricmanager-595
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: cuda-drivers-fabricmanager-620
+Filename: pool/multiverse/f/fabric-manager-615/cuda-drivers-fabricmanager-595_615.71.09-0ubuntu1.26.10.1_amd64.deb
+Size: 4974
+SHA512: 25fd9c75ab9a607bcccfb70833aa0b3bc0dc4a8471993be3d9b08628fbd4600373dcab58ef66ff773fb7df4ced086f2c9b642a6fa3f07ee94d3163cddf1c7a46
+Description: Meta-package for FM and Driver (transitional package)
+Description-md5: 79d09248104f4f2ac9d5cef6b9817c8f
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: cuda-drivers-fabricmanager-610
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: cuda-drivers-fabricmanager-620
+Filename: pool/multiverse/f/fabric-manager-615/cuda-drivers-fabricmanager-610_615.71.09-0ubuntu1.26.10.1_amd64.deb
+Size: 4972
+SHA512: 24bfa2167857bd000318d640e944c5cb9cc40089ed9faceec1da8948524c94e19e45ebfd0b2bcc3fa20209c9af013f7f677e33a112e9b49b9d8f2193afd96878
+Description: Meta-package for FM and Driver (transitional package)
+Description-md5: 79d09248104f4f2ac9d5cef6b9817c8f
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: cuda-drivers-fabricmanager-615
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: cuda-drivers-fabricmanager-620
+Filename: pool/multiverse/f/fabric-manager-615/cuda-drivers-fabricmanager-615_615.71.09-0ubuntu1.26.10.1_amd64.deb
+Size: 4974
+SHA512: f6f922fad246d7801fbddd08fbfa2925b3f14b764a3c4fc1c117aa614e212930e431209229f83975e2492831da6f4e6ccdb538b056706e03a1dff9fa955b87ac
+Description: Meta-package for FM and Driver (transitional package)
+Description-md5: 79d09248104f4f2ac9d5cef6b9817c8f
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: cuda-drivers-fabricmanager-620
+Source: fabric-manager-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: cuda-drivers-fabricmanager
+Provides: cuda-drivers-fabricmanager
+Depends: nvidia-fabricmanager-620 (= 620.70.06-0ubuntu0.26.10.1)
+Conflicts: cuda-drivers-fabricmanager
+Filename: pool/multiverse/f/fabric-manager-620/cuda-drivers-fabricmanager-620_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 5046
+SHA512: 308aef40ffb69a65cc8bd37a277e9abe9ad6d83d346e0674a751284ab62ea70dc64334ec7438e8665c2025389903a71eefc0064c2c36b2788c3b883d93627f2f
+Description: Meta-package for FM and Driver
+Description-md5: 6715a1a6e39ab2cdf04d9fe216556c20
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-cfg1-620
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 460
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Replaces: libnvidia-cfg1-any
+Provides: libnvidia-cfg1-any
+Depends: nvidia-kernel-common-620-620.73.04, libc6 (>= 2.34)
+Conflicts: libnvidia-cfg1-any
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/libnvidia-cfg1-620_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 172352
+SHA512: 5aa18a1eaa28b97582d247971db5f1c6c29e699763c5002c60ec18b7e1a83b80257eccc5be5c0238899db40029cb1f6320d9f7c14cd50006db9cededea4f225f
+Homepage: http://www.nvidia.com
+Description: NVIDIA binary OpenGL/GLX configuration library
+Description-md5: 7dce7edcd194e980223937b38f49e8b9
+Multi-Arch: same
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-cfg1-620-server
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 460
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: libnvidia-cfg1-any
+Provides: libnvidia-cfg1-any
+Depends: nvidia-kernel-common-620-server-620.70.06, libc6 (>= 2.34)
+Conflicts: libnvidia-cfg1-any
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/libnvidia-cfg1-620-server_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 172526
+SHA512: e845fe8291d6d0dc1dfb39091570f8067e29d86d7b42e28aef88058139f772ec692fe4ddb0116803a0cfa0d228e7420f027b9b2239748c28710bef8ae2dfafbd
+Homepage: http://www.nvidia.com
+Description: NVIDIA binary OpenGL/GLX configuration library
+Description-md5: 7dce7edcd194e980223937b38f49e8b9
+Multi-Arch: same
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-common-620
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 89
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Replaces: libnvidia-common
+Provides: libnvidia-common
+Depends: nvidia-kernel-common-620-620.73.04
+Conflicts: libnvidia-common
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/libnvidia-common-620_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 18866
+SHA512: 485a6dd9d8d21e26a4b13f9d9d9ef09499c95da0f705b1132fe6818d81b800619f88a0f0352d75064ea9b21e05a50b02e318e93db648498fb1cacab17dcf76d8
+Homepage: http://www.nvidia.com
+Description: Shared files used by the NVIDIA libraries
+Description-md5: 259c61ba4e777f5a2f1e7ee2fd1957bc
+Multi-Arch: foreign
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-common-620-server
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 89
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: libnvidia-common
+Provides: libnvidia-common
+Depends: nvidia-kernel-common-620-server-620.70.06
+Conflicts: libnvidia-common
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/libnvidia-common-620-server_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 19046
+SHA512: 8dfde4c23b28cc2084d65fc4619009027838a1a4acaf1ca846944f4f79ffbe03cef1e986637bce6fd4e0b74d581f8e18dda162b9c7f7152f69fa9ac33f6dc7ce
+Homepage: http://www.nvidia.com
+Description: Shared files used by the NVIDIA libraries
+Description-md5: 259c61ba4e777f5a2f1e7ee2fd1957bc
+Multi-Arch: foreign
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-compute-620
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 455943
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Replaces: libcuda-10.0-1, libcuda-10.1-1, libcuda-10.2-1, libcuda-11.0-1, libcuda-11.1-1, libcuda-11.2-1, libcuda-11.3-1, libcuda-11.4-1, libcuda-11.5-1, libcuda-11.6-1, libcuda-11.7-1, libcuda-11.8-1, libcuda-12.0-1, libcuda-12.1-1, libcuda-12.2-1, libcuda-12.3-1, libcuda-12.4-1, libcuda-12.5-1, libcuda-12.6-1, libcuda-12.7-1, libcuda-12.8-1, libcuda-5.0-1, libcuda-5.5-1, libcuda-6.0-1, libcuda-6.5-1, libcuda-7.0-1, libcuda-7.5-1, libcuda-8.0-1, libcuda-9.0-1, libcuda-9.1-1, libcuda-9.2-1, libnvidia-compute, nvidia-opencl-icd
+Provides: libcuda-10.0-1, libcuda-10.1-1, libcuda-10.2-1, libcuda-11.0-1, libcuda-11.1-1, libcuda-11.2-1, libcuda-11.3-1, libcuda-11.4-1, libcuda-11.5-1, libcuda-11.6-1, libcuda-11.7-1, libcuda-11.8-1, libcuda-12.0-1, libcuda-12.1-1, libcuda-12.2-1, libcuda-12.3-1, libcuda-12.4-1, libcuda-12.5-1, libcuda-12.6-1, libcuda-12.7-1, libcuda-12.8-1, libcuda-5.0-1, libcuda-5.5-1, libcuda-6.0-1, libcuda-6.5-1, libcuda-7.0-1, libcuda-7.5-1, libcuda-8.0-1, libcuda-9.0-1, libcuda-9.1-1, libcuda-9.2-1, libcuda.so.1 (= 620.73.04-0ubuntu0.26.10.1), libcuda1 (= 620.73.04-0ubuntu0.26.10.1), libnvidia-compute, libnvidia-ml.so.1 (= 620.73.04-0ubuntu0.26.10.1), libnvidia-ml1 (= 620.73.04-0ubuntu0.26.10.1), nvidia-opencl-icd, opencl-icd
+Depends: nvidia-kernel-common-620-620.73.04, ocl-icd-libopencl1, libc6 (>= 2.34), libgcc-s1 (>= 4.3), libssl3t64 (>= 3.0.0), libstdc++6 (>= 5.2)
+Conflicts: libcuda-10.0-1, libcuda-10.1-1, libcuda-10.2-1, libcuda-11.0-1, libcuda-11.1-1, libcuda-11.2-1, libcuda-11.3-1, libcuda-11.4-1, libcuda-11.5-1, libcuda-11.6-1, libcuda-11.7-1, libcuda-11.8-1, libcuda-12.0-1, libcuda-12.1-1, libcuda-12.2-1, libcuda-12.3-1, libcuda-12.4-1, libcuda-12.5-1, libcuda-12.6-1, libcuda-12.7-1, libcuda-12.8-1, libcuda-5.0-1, libcuda-5.5-1, libcuda-6.0-1, libcuda-6.5-1, libcuda-7.0-1, libcuda-7.5-1, libcuda-8.0-1, libcuda-9.0-1, libcuda-9.1-1, libcuda-9.2-1, libnvidia-compute, nvidia-opencl-icd
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/libnvidia-compute-620_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 91169164
+SHA512: 3b4e66e8bcfc6222b0fa7169fd89c2fa6fbe7b1694abb1170e097ebacd4ccf23c6b78e8738b7d5674a3b630d21c84748932ea04470a07157194643584145294a
+Homepage: http://www.nvidia.com
+Description: NVIDIA libcompute package
+Description-md5: c7c5b2d5b16b7e02eed65de795271363
+Multi-Arch: same
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-compute-620-server
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 456007
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: libcuda-10.0-1, libcuda-10.1-1, libcuda-10.2-1, libcuda-11.0-1, libcuda-11.1-1, libcuda-11.2-1, libcuda-11.3-1, libcuda-11.4-1, libcuda-11.5-1, libcuda-11.6-1, libcuda-11.7-1, libcuda-11.8-1, libcuda-12.0-1, libcuda-12.1-1, libcuda-12.2-1, libcuda-12.3-1, libcuda-12.4-1, libcuda-12.5-1, libcuda-12.6-1, libcuda-12.7-1, libcuda-12.8-1, libcuda-5.0-1, libcuda-5.5-1, libcuda-6.0-1, libcuda-6.5-1, libcuda-7.0-1, libcuda-7.5-1, libcuda-8.0-1, libcuda-9.0-1, libcuda-9.1-1, libcuda-9.2-1, libnvidia-compute, nvidia-opencl-icd
+Provides: libcuda-10.0-1, libcuda-10.1-1, libcuda-10.2-1, libcuda-11.0-1, libcuda-11.1-1, libcuda-11.2-1, libcuda-11.3-1, libcuda-11.4-1, libcuda-11.5-1, libcuda-11.6-1, libcuda-11.7-1, libcuda-11.8-1, libcuda-12.0-1, libcuda-12.1-1, libcuda-12.2-1, libcuda-12.3-1, libcuda-12.4-1, libcuda-12.5-1, libcuda-12.6-1, libcuda-12.7-1, libcuda-12.8-1, libcuda-5.0-1, libcuda-5.5-1, libcuda-6.0-1, libcuda-6.5-1, libcuda-7.0-1, libcuda-7.5-1, libcuda-8.0-1, libcuda-9.0-1, libcuda-9.1-1, libcuda-9.2-1, libcuda.so.1 (= 620.70.06-0ubuntu0.26.10.1), libcuda1 (= 620.70.06-0ubuntu0.26.10.1), libnvidia-compute, libnvidia-ml.so.1 (= 620.70.06-0ubuntu0.26.10.1), libnvidia-ml1 (= 620.70.06-0ubuntu0.26.10.1), nvidia-opencl-icd, opencl-icd
+Depends: nvidia-kernel-common-620-server-620.70.06, ocl-icd-libopencl1, libc6 (>= 2.34), libgcc-s1 (>= 4.3), libssl3t64 (>= 3.0.0), libstdc++6 (>= 5.2)
+Conflicts: libcuda-10.0-1, libcuda-10.1-1, libcuda-10.2-1, libcuda-11.0-1, libcuda-11.1-1, libcuda-11.2-1, libcuda-11.3-1, libcuda-11.4-1, libcuda-11.5-1, libcuda-11.6-1, libcuda-11.7-1, libcuda-11.8-1, libcuda-12.0-1, libcuda-12.1-1, libcuda-12.2-1, libcuda-12.3-1, libcuda-12.4-1, libcuda-12.5-1, libcuda-12.6-1, libcuda-12.7-1, libcuda-12.8-1, libcuda-5.0-1, libcuda-5.5-1, libcuda-6.0-1, libcuda-6.5-1, libcuda-7.0-1, libcuda-7.5-1, libcuda-8.0-1, libcuda-9.0-1, libcuda-9.1-1, libcuda-9.2-1, libnvidia-compute, nvidia-opencl-icd
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/libnvidia-compute-620-server_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 91177634
+SHA512: bd533a20ae144725b237bb7c70f533f6fc95dbbea5b5e8b58878f530b27d60dfb9b28143a73449b55cd04686309c494ada2f4f56a3485467d492305cdbc8b373
+Homepage: http://www.nvidia.com
+Description: NVIDIA libcompute package
+Description-md5: 11b7b8b816402e282453221bd66903b4
+Multi-Arch: same
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-decode-620
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 27739
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Replaces: libnvidia-decode
+Provides: libnvidia-decode
+Depends: nvidia-kernel-common-620-620.73.04, libnvidia-compute-620 (= 620.73.04-0ubuntu0.26.10.1), libc6 (>= 2.34), libx11-6, libxext6
+Conflicts: libnvidia-decode
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/libnvidia-decode-620_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 3275910
+SHA512: 297a5a91441752f9b3be364bcf51e7e0dbcf8aeb57497a4052ad8c356d51621118c6e69bbbb5f880c89e99e664705da0d2cdefbe6a41be18edad35ba3facffab
+Homepage: http://www.nvidia.com
+Description: NVIDIA Video Decoding runtime libraries
+Description-md5: 82c3a05b45f86380632898c9b339df7a
+Multi-Arch: same
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-decode-620-server
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 27739
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: libnvidia-decode
+Provides: libnvidia-decode
+Depends: nvidia-kernel-common-620-server-620.70.06, libnvidia-compute-620-server (= 620.70.06-0ubuntu0.26.10.1), libc6 (>= 2.34), libx11-6, libxext6
+Conflicts: libnvidia-decode
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/libnvidia-decode-620-server_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 3275816
+SHA512: bdaf1e43ff013bf7008195ca2ef9ab61a0eb087340d403eff752d14b740ceefb1fc54d8a352aca4f5daf23b7696e9659f37edd0832ac67fecfb9c19474b2788a
+Homepage: http://www.nvidia.com
+Description: NVIDIA Video Decoding runtime libraries
+Description-md5: 82c3a05b45f86380632898c9b339df7a
+Multi-Arch: same
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-encode-620
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 342
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Replaces: libnvidia-encode
+Provides: libnvidia-encode
+Depends: nvidia-kernel-common-620-620.73.04, libc6 (>= 2.3), libnvidia-decode-620 (>= 620.73.04)
+Conflicts: libnvidia-encode
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/libnvidia-encode-620_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 124268
+SHA512: 3b49cbe12fe8a3f5d0a0bad13391b0ca13c8b65e36cdd8b3a64837551cd3f325d02470b7214c3158d27a351fd16e513145e672cebbd79ca00197de3eced5a5db
+Homepage: http://www.nvidia.com
+Description: NVENC Video Encoding runtime library
+Description-md5: 21b4191ea88e49a7e948a2b89cfed901
+Multi-Arch: same
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-encode-620-server
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 342
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: libnvidia-encode
+Provides: libnvidia-encode
+Depends: nvidia-kernel-common-620-server-620.70.06, libc6 (>= 2.3), libnvidia-decode-620-server (>= 620.70.06)
+Conflicts: libnvidia-encode
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/libnvidia-encode-620-server_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 124440
+SHA512: 5dfa9899d734e30eaed76cef57244f83b48f3d4c12906ea21bef2ba9b5d3437a645d841d1c072966dcb8d6a9a281708881e73267e10778a4ec4b10d2cfde1dd1
+Homepage: http://www.nvidia.com
+Description: NVENC Video Encoding runtime library
+Description-md5: 21b4191ea88e49a7e948a2b89cfed901
+Multi-Arch: same
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-extra-620
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 195
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Replaces: libnvidia-common-620 (<< 440.64-0ubuntu3~), libnvidia-extra
+Provides: libnvidia-extra
+Depends: nvidia-kernel-common-620-620.73.04, libc6 (>= 2.34)
+Conflicts: libnvidia-extra
+Breaks: libnvidia-common-620 (<< 440.64-0ubuntu3~)
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/libnvidia-extra-620_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 70088
+SHA512: 6b8a1c3d054f65bd29a6d6c87e432cfa4ac76c3e3d9ac187c0222880eaa791965ab5046e01c6dbdb1c67cbde09bbb535f85d7ed02dafedbc6e38d8a7d7412fd7
+Homepage: http://www.nvidia.com
+Description: Extra libraries for the NVIDIA driver
+Description-md5: 0c26d83df4ea22dc17ba24c862fae8c7
+Multi-Arch: same
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-extra-620-server
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 195
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: libnvidia-common-620-server (<< 440.64-0ubuntu3~), libnvidia-extra
+Provides: libnvidia-extra
+Depends: nvidia-kernel-common-620-server-620.70.06, libc6 (>= 2.34)
+Conflicts: libnvidia-extra
+Breaks: libnvidia-common-620-server (<< 440.64-0ubuntu3~)
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/libnvidia-extra-620-server_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 70488
+SHA512: 47c4d8a6bee96d9a7c81f57bb9405e4339b1ac69be66f415a6f63be43e6e9e77a369404bc780a7fc438b33f5fbaa86588471313e73321ba3c94a42bc905f13d8
+Homepage: http://www.nvidia.com
+Description: Extra libraries for the NVIDIA Server Driver
+Description-md5: d919c13960893adb9b27fa15ab4b33a4
+Multi-Arch: same
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-fbc1-620
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 395
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Replaces: libnvidia-fbc1
+Provides: libnvidia-fbc1
+Depends: nvidia-kernel-common-620-620.73.04, libc6 (>= 2.34), libx11-6, libxext6
+Conflicts: libnvidia-fbc1
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/libnvidia-fbc1-620_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 111686
+SHA512: 792bb8c900e5eeba7b6f22719a16feef90395f00791865ad2a1868e2f669e2be94818798b3db4bf377ef8eafa3c42dbea5b29b525828c56ddbf6a8ff47d3f94b
+Homepage: http://www.nvidia.com
+Description: NVIDIA OpenGL-based Framebuffer Capture runtime library
+Description-md5: 19123a53d351a2e540ca869d1e74f9d2
+Multi-Arch: same
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-fbc1-620-server
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 395
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: libnvidia-fbc1
+Provides: libnvidia-fbc1
+Depends: nvidia-kernel-common-620-server-620.70.06, libc6 (>= 2.34), libx11-6, libxext6
+Conflicts: libnvidia-fbc1
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/libnvidia-fbc1-620-server_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 111850
+SHA512: 21d0f7a63ff5be0fbdb311503da1d2c7fcfcadbecb6cc681ba4d791b30fe9c53827e7cd79ac840bb2971c5fbfc13faf4131bc0da83861478c2e6724460b05833
+Homepage: http://www.nvidia.com
+Description: NVIDIA OpenGL-based Framebuffer Capture runtime library
+Description-md5: 19123a53d351a2e540ca869d1e74f9d2
+Multi-Arch: same
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-gl-620
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 522286
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Replaces: libnvidia-gl
+Provides: libegl-vendor, libglx-vendor, libnvidia-gl
+Depends: nvidia-kernel-common-620-620.73.04, libnvidia-common-620, libc6 (>= 2.34), libdrm2 (>= 2.4.75), libgbm1 (>= 17.1.0~rc2), libgcc-s1 (>= 4.2), libnvidia-compute-620 (>= 620.73.04), libstdc++6 (>= 5), libwayland-client0 (>= 1.20.0), libx11-6, libx11-xcb1, libxcb-dri3-0 (>= 1.13), libxcb-present0, libxcb1 (>= 1.12), libxext6, libnvidia-egl-wayland1
+Conflicts: libnvidia-egl-gbm1, libnvidia-gl
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/libnvidia-gl-620_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 201910706
+SHA512: 1192ba7841e082df5d0e65574c3eac7f52dabcb6578e94c72d32de51fad2a19e1e5449e1eb23882c88a60ed34ace20feb560cd999db28b59478fd20bfea4bb03
+Homepage: http://www.nvidia.com
+Description: NVIDIA OpenGL/GLX/EGL/GLES GLVND libraries and Vulkan ICD
+Description-md5: d899ab089124230e29489e7dcc9f137a
+Multi-Arch: same
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-gl-620-server
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 522243
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: libnvidia-gl
+Provides: libegl-vendor, libglx-vendor, libnvidia-gl
+Depends: nvidia-kernel-common-620-server-620.70.06, libnvidia-common-620-server, libc6 (>= 2.34), libdrm2 (>= 2.4.75), libgbm1 (>= 17.1.0~rc2), libgcc-s1 (>= 4.2), libnvidia-compute-620-server (>= 620.70.06), libstdc++6 (>= 5), libwayland-client0 (>= 1.20.0), libx11-6, libx11-xcb1, libxcb-dri3-0 (>= 1.13), libxcb-present0, libxcb1 (>= 1.12), libxext6, libnvidia-egl-wayland1
+Conflicts: libnvidia-gl
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/libnvidia-gl-620-server_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 202070296
+SHA512: 8c42a33655e6e15500e736e6e6ca504d707dc6c3cf8644dea5c62d7d3117a2472b11c7aa7ec88909ff0ec9cdee6813068ac6fc13c759dcb67f35edb2458ae629
+Homepage: http://www.nvidia.com
+Description: NVIDIA OpenGL/GLX/EGL/GLES GLVND libraries and Vulkan ICD
+Description-md5: d899ab089124230e29489e7dcc9f137a
+Multi-Arch: same
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-nscq-580
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 1573
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 580.196.07-0ubuntu0.26.10.1
+Replaces: libnvidia-nscq
+Provides: libnvidia-nscq, nscq
+Depends: nvidia-kernel-common-580-server-580.196.07
+Conflicts: libnvidia-nscq
+Filename: pool/multiverse/libn/libnvidia-nscq-580/libnvidia-nscq-580_580.196.07-0ubuntu0.26.10.1_amd64.deb
+Size: 424356
+SHA512: 4fb06a2a533a7dc28be42432f7b2476cc34c011ebdec5d87136aacc19c42135273d0b1549d0a9570d949789d33ee0db9ddb8701e6ae00944091e15682d8d39d5
+Description: NVSwitch Configuration and Query library
+Description-md5: 06d90fb68ae67655c00815a4db03a64e
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-nscq-595
+Source: libnvidia-nscq-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: libnvidia-nscq-620
+Filename: pool/multiverse/libn/libnvidia-nscq-615/libnvidia-nscq-595_615.71.09-0ubuntu1.26.10.1_amd64.deb
+Size: 4976
+SHA512: 21a08fa5f18aac38d9419e3843d41058d80c7a16dcda8174ab167310a26c7bfd2e5dfe6170f2b54bdca8de776016f3ea74123eff5171e8bfedbde9075c81dc8c
+Description: NVSwitch Configuration and Query library (transitional package)
+Description-md5: 4a054caf2c1d301b928a568560e782af
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-nscq-610
+Source: libnvidia-nscq-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: libnvidia-nscq-620
+Filename: pool/multiverse/libn/libnvidia-nscq-615/libnvidia-nscq-610_615.71.09-0ubuntu1.26.10.1_amd64.deb
+Size: 4976
+SHA512: 19b61959e20e503ffafa323f3b1bc85882d25870f06b543640534c53340f8ce43132c799ed54067dc716077327980e059f5ad34fc65e9d9e499f57f8c860329a
+Description: NVSwitch Configuration and Query library (transitional package)
+Description-md5: 4a054caf2c1d301b928a568560e782af
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-nscq-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: libnvidia-nscq-620
+Filename: pool/multiverse/libn/libnvidia-nscq-615/libnvidia-nscq-615_615.71.09-0ubuntu1.26.10.1_amd64.deb
+Size: 4966
+SHA512: 3e874f2541db0b0309453c398be762e386e5038fd4aa88489cc88588565e2505b5a646eb5720e60b694945c37b80ec82c693458a58fe0f98f901bca2d2d29952
+Description: NVSwitch Configuration and Query library (transitional package)
+Description-md5: 4a054caf2c1d301b928a568560e782af
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libnvidia-nscq-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 1615
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: libnvidia-nscq
+Provides: libnvidia-nscq, nscq
+Depends: nvidia-kernel-common-620-server-620.70.06
+Conflicts: libnvidia-nscq
+Filename: pool/multiverse/libn/libnvidia-nscq-620/libnvidia-nscq-620_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 428254
+SHA512: 60a9f7fdabc55fd52b0438bc966b67c82aa9e6e8e1a813496caf4ae1f560b68c511fd36a04784df09e8792831f9f334a6fe01d8597a3b701aec22b0f60ff68dc
+Description: NVSwitch Configuration and Query library
+Description-md5: 06d90fb68ae67655c00815a4db03a64e
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-compute-utils-620
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 677
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Replaces: nvidia-compute-utils, nvidia-persistenced
+Provides: nvidia-compute-utils, nvidia-persistenced
+Depends: libnvidia-compute-620, adduser, libc6 (>= 2.34)
+Conflicts: nvidia-compute-utils, nvidia-persistenced
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/nvidia-compute-utils-620_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 261070
+SHA512: b64209121155759cc322a45e22c788f5ffccf5f2387bf3bea73c1b85b329dfed566be8548ec7b2e2feb89ddcc50ab4ff3247f445f05d8a884f8c144cac6b6494
+Homepage: http://www.nvidia.com
+Description: NVIDIA compute utilities
+Description-md5: bf6fab9efc1024a52f79dd543478f871
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-compute-utils-620-server
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 677
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: nvidia-compute-utils, nvidia-persistenced
+Provides: nvidia-compute-utils, nvidia-persistenced
+Depends: libnvidia-compute-620-server, adduser, libc6 (>= 2.34)
+Conflicts: nvidia-compute-utils, nvidia-persistenced
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/nvidia-compute-utils-620-server_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 261210
+SHA512: 97baa183b8c96384dce551c23ff48d74eedc25eeaa3de2cfb5cb96510fe7c3d27b580ec8301938a920beb94ec2b66ff0056723b7a216d26ccf4f91345d76425f
+Homepage: http://www.nvidia.com
+Description: NVIDIA compute utilities
+Description-md5: 22d91d0fcba51df4741637e102ab12c2
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-dkms-620
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/oldlibs
+Installed-Size: 37
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Depends: nvidia-dkms-620-open
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/nvidia-dkms-620_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 12476
+SHA512: 56b5c926a0c96b6346e3eed9bb3386270e857ea5989386f8a855ff07aee8a5f7b14f5e09a2f3008f699c5f3b263ff0518f8873fe7002881ce8557465663871a4
+Homepage: http://www.nvidia.com
+Description: NVIDIA DKMS package (transitional package)
+Description-md5: 6b98bde4ce0d90e5c576c7a0d870e5d9
+Multi-Arch: foreign
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-dkms-620-open
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 53
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Replaces: nvidia-dkms-kernel
+Provides: nvidia-dkms-kernel
+Depends: dkms, nvidia-kernel-source-620-open (<= 620.73.04-1), nvidia-kernel-source-620-open (>= 620.73.04), nvidia-kernel-common-620 (<= 620.73.04-1), nvidia-kernel-common-620 (>= 620.73.04)
+Conflicts: nvidia-dkms-kernel
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/nvidia-dkms-620-open_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 16406
+SHA512: d6b567c546aabd1baf91359705ab1638b96de6c8bbdfba71fbcfe51e35b4524291bf6a1a663c850fd585937ddfd0d3010dae8ea27d4e19a42fa93bbec53cfcf3
+Homepage: http://www.nvidia.com
+Description: NVIDIA DKMS package (open kernel module)
+Description-md5: dafa8f35853882b3010cba056bb022d0
+Multi-Arch: foreign
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-dkms-620-server
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/oldlibs
+Installed-Size: 37
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Depends: nvidia-dkms-620-server-open
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/nvidia-dkms-620-server_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 12634
+SHA512: a0d663981a7b031b0895583043a0e140024a43b6c759255773c7badf1204ff2288b0789634618da0516ecbfd9ba7f35fc67d84a77cdab0327ad64378cfd58fac
+Homepage: http://www.nvidia.com
+Description: NVIDIA DKMS package (transitional package)
+Description-md5: 6b98bde4ce0d90e5c576c7a0d870e5d9
+Multi-Arch: foreign
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-dkms-620-server-open
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 53
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: nvidia-dkms-kernel
+Provides: nvidia-dkms-kernel
+Depends: dkms, nvidia-kernel-source-620-server-open (<= 620.70.06-1), nvidia-kernel-source-620-server-open (>= 620.70.06), nvidia-kernel-common-620-server (<= 620.70.06-1), nvidia-kernel-common-620-server (>= 620.70.06)
+Conflicts: nvidia-dkms-kernel
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/nvidia-dkms-620-server-open_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 16510
+SHA512: 45b2fa2ceaad07d72a631796a8ec013cbe475e8b74894c042dd33fc045e2ca46fac6289a4176ff34fbe1f81cefcd3abbb4baf8a56b05c33dede9381e637c9018
+Homepage: http://www.nvidia.com
+Description: NVIDIA DKMS package (open kernel module)
+Description-md5: dafa8f35853882b3010cba056bb022d0
+Multi-Arch: foreign
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-driver-620
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/oldlibs
+Installed-Size: 37
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Depends: nvidia-driver-620-open
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/nvidia-driver-620_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 12456
+SHA512: dd2a5045e778cb5f6421c4c8517a7151e5b61437ca2bf57e74f4862fec1cb5fec3d93117ab1847777304e4064ea0548f358058ce84e7b1aa60c8a03cb0551d75
+Homepage: http://www.nvidia.com
+Description: NVIDIA driver metapackage (transitional package)
+Description-md5: e8907bb6396b722aed4f7fc2c17d380a
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-driver-620-open
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 37
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Recommends: nvidia-settings, nvidia-prime (>= 0.8), libnvidia-compute-620:i386 (= 620.73.04-0ubuntu0.26.10.1), libnvidia-decode-620:i386 (= 620.73.04-0ubuntu0.26.10.1), libnvidia-encode-620:i386 (= 620.73.04-0ubuntu0.26.10.1), libnvidia-fbc1-620:i386 (= 620.73.04-0ubuntu0.26.10.1), libnvidia-gl-620:i386 (= 620.73.04-0ubuntu0.26.10.1)
+Depends: libnvidia-gl-620 (= 620.73.04-0ubuntu0.26.10.1), nvidia-dkms-620-open (<= 620.73.04-1), nvidia-dkms-620-open (>= 620.73.04), nvidia-kernel-common-620 (<= 620.73.04-1), nvidia-kernel-common-620 (>= 620.73.04), nvidia-kernel-source-620-open (= 620.73.04-0ubuntu0.26.10.1), libnvidia-compute-620 (= 620.73.04-0ubuntu0.26.10.1), libnvidia-extra-620 (= 620.73.04-0ubuntu0.26.10.1), nvidia-compute-utils-620 (= 620.73.04-0ubuntu0.26.10.1), libnvidia-decode-620 (= 620.73.04-0ubuntu0.26.10.1), libnvidia-encode-620 (= 620.73.04-0ubuntu0.26.10.1), nvidia-utils-620 (= 620.73.04-0ubuntu0.26.10.1), xserver-xorg-video-nvidia-620 (= 620.73.04-0ubuntu0.26.10.1), libnvidia-cfg1-620 (= 620.73.04-0ubuntu0.26.10.1), libnvidia-fbc1-620 (= 620.73.04-0ubuntu0.26.10.1)
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/nvidia-driver-620-open_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 14412
+SHA512: 5ec012dd7e85e1be7e470ecb0fd284e10242916e42126b9aeb1799f543d2024baac8ead94cfde28ac47b58877c46cb3a421784f95a66b0851ffd8b44678fb33a
+Homepage: http://www.nvidia.com
+Description: NVIDIA driver (open kernel) metapackage
+Description-md5: f2ac8199d1a142c6976bb463162c1d25
+Modaliases: nvidia(pci:v000010DEd00001E02sv*sd*bc03sc*i*, pci:v000010DEd00001E04sv*sd*bc03sc*i*, pci:v000010DEd00001E07sv*sd*bc03sc*i*, pci:v000010DEd00001E09sv*sd*bc03sc*i*, pci:v000010DEd00001E30sv*sd*bc03sc*i*, pci:v000010DEd00001E36sv*sd*bc03sc*i*, pci:v000010DEd00001E78sv*sd*bc03sc*i*, pci:v000010DEd00001E81sv*sd*bc03sc*i*, pci:v000010DEd00001E82sv*sd*bc03sc*i*, pci:v000010DEd00001E84sv*sd*bc03sc*i*, pci:v000010DEd00001E87sv*sd*bc03sc*i*, pci:v000010DEd00001E89sv*sd*bc03sc*i*, pci:v000010DEd00001E90sv*sd*bc03sc*i*, pci:v000010DEd00001E91sv*sd*bc03sc*i*, pci:v000010DEd00001E93sv*sd*bc03sc*i*, pci:v000010DEd00001EB0sv*sd*bc03sc*i*, pci:v000010DEd00001EB1sv*sd*bc03sc*i*, pci:v000010DEd00001EB5sv*sd*bc03sc*i*, pci:v000010DEd00001EB6sv*sd*bc03sc*i*, pci:v000010DEd00001EB8sv*sd*bc03sc*i*, pci:v000010DEd00001EC2sv*sd*bc03sc*i*, pci:v000010DEd00001EC7sv*sd*bc03sc*i*, pci:v000010DEd00001ED0sv*sd*bc03sc*i*, pci:v000010DEd00001ED1sv*sd*bc03sc*i*, pci:v000010DEd00001ED3sv*sd*bc03sc*i*, pci:v000010DEd00001EF5sv*sd*bc03sc*i*, pci:v000010DEd00001F02sv*sd*bc03sc*i*, pci:v000010DEd00001F03sv*sd*bc03sc*i*, pci:v000010DEd00001F06sv*sd*bc03sc*i*, pci:v000010DEd00001F07sv*sd*bc03sc*i*, pci:v000010DEd00001F08sv*sd*bc03sc*i*, pci:v000010DEd00001F0Asv*sd*bc03sc*i*, pci:v000010DEd00001F0Bsv*sd*bc03sc*i*, pci:v000010DEd00001F10sv*sd*bc03sc*i*, pci:v000010DEd00001F11sv*sd*bc03sc*i*, pci:v000010DEd00001F12sv*sd*bc03sc*i*, pci:v000010DEd00001F14sv*sd*bc03sc*i*, pci:v000010DEd00001F15sv*sd*bc03sc*i*, pci:v000010DEd00001F36sv*sd*bc03sc*i*, pci:v000010DEd00001F42sv*sd*bc03sc*i*, pci:v000010DEd00001F47sv*sd*bc03sc*i*, pci:v000010DEd00001F50sv*sd*bc03sc*i*, pci:v000010DEd00001F51sv*sd*bc03sc*i*, pci:v000010DEd00001F54sv*sd*bc03sc*i*, pci:v000010DEd00001F55sv*sd*bc03sc*i*, pci:v000010DEd00001F76sv*sd*bc03sc*i*, pci:v000010DEd00001F82sv*sd*bc03sc*i*, pci:v000010DEd00001F83sv*sd*bc03sc*i*, pci:v000010DEd00001F91sv*sd*bc03sc*i*, pci:v000010DEd00001F95sv*sd*bc03sc*i*, pci:v000010DEd00001F96sv*sd*bc03sc*i*, pci:v000010DEd00001F97sv*sd*bc03sc*i*, pci:v000010DEd00001F98sv*sd*bc03sc*i*, pci:v000010DEd00001F99sv*sd*bc03sc*i*, pci:v000010DEd00001F9Csv*sd*bc03sc*i*, pci:v000010DEd00001F9Dsv*sd*bc03sc*i*, pci:v000010DEd00001F9Fsv*sd*bc03sc*i*, pci:v000010DEd00001FA0sv*sd*bc03sc*i*, pci:v000010DEd00001FB0sv*sd*bc03sc*i*, pci:v000010DEd00001FB1sv*sd*bc03sc*i*, pci:v000010DEd00001FB2sv*sd*bc03sc*i*, pci:v000010DEd00001FB6sv*sd*bc03sc*i*, pci:v000010DEd00001FB7sv*sd*bc03sc*i*, pci:v000010DEd00001FB8sv*sd*bc03sc*i*, pci:v000010DEd00001FB9sv*sd*bc03sc*i*, pci:v000010DEd00001FBAsv*sd*bc03sc*i*, pci:v000010DEd00001FBBsv*sd*bc03sc*i*, pci:v000010DEd00001FBCsv*sd*bc03sc*i*, pci:v000010DEd00001FDDsv*sd*bc03sc*i*, pci:v000010DEd00001FF0sv*sd*bc03sc*i*, pci:v000010DEd00001FF2sv*sd*bc03sc*i*, pci:v000010DEd00001FF9sv*sd*bc03sc*i*, pci:v000010DEd000020B0sv*sd*bc03sc*i*, pci:v000010DEd000020B2sv*sd*bc03sc*i*, pci:v000010DEd000020B3sv*sd*bc03sc*i*, pci:v000010DEd000020B5sv*sd*bc03sc*i*, pci:v000010DEd000020B6sv*sd*bc03sc*i*, pci:v000010DEd000020B7sv*sd*bc03sc*i*, pci:v000010DEd000020BDsv*sd*bc03sc*i*, pci:v000010DEd000020F1sv*sd*bc03sc*i*, pci:v000010DEd000020F3sv*sd*bc03sc*i*, pci:v000010DEd000020F5sv*sd*bc03sc*i*, pci:v000010DEd000020F6sv*sd*bc03sc*i*, pci:v000010DEd000020FDsv*sd*bc03sc*i*, pci:v000010DEd00002182sv*sd*bc03sc*i*, pci:v000010DEd00002184sv*sd*bc03sc*i*, pci:v000010DEd00002187sv*sd*bc03sc*i*, pci:v000010DEd00002188sv*sd*bc03sc*i*, pci:v000010DEd00002189sv*sd*bc03sc*i*, pci:v000010DEd00002191sv*sd*bc03sc*i*, pci:v000010DEd00002192sv*sd*bc03sc*i*, pci:v000010DEd000021C4sv*sd*bc03sc*i*, pci:v000010DEd000021D1sv*sd*bc03sc*i*, pci:v000010DEd00002203sv*sd*bc03sc*i*, pci:v000010DEd00002204sv*sd*bc03sc*i*, pci:v000010DEd00002206sv*sd*bc03sc*i*, pci:v000010DEd00002207sv*sd*bc03sc*i*, pci:v000010DEd00002208sv*sd*bc03sc*i*, pci:v000010DEd0000220Asv*sd*bc03sc*i*, pci:v000010DEd0000220Dsv*sd*bc03sc*i*, pci:v000010DEd00002216sv*sd*bc03sc*i*, pci:v000010DEd00002230sv*sd*bc03sc*i*, pci:v000010DEd00002231sv*sd*bc03sc*i*, pci:v000010DEd00002232sv*sd*bc03sc*i*, pci:v000010DEd00002233sv*sd*bc03sc*i*, pci:v000010DEd00002235sv*sd*bc03sc*i*, pci:v000010DEd00002236sv*sd*bc03sc*i*, pci:v000010DEd00002237sv*sd*bc03sc*i*, pci:v000010DEd00002238sv*sd*bc03sc*i*, pci:v000010DEd0000230Esv*sd*bc03sc*i*, pci:v000010DEd00002321sv*sd*bc03sc*i*, pci:v000010DEd00002322sv*sd*bc03sc*i*, pci:v000010DEd00002324sv*sd*bc03sc*i*, pci:v000010DEd00002329sv*sd*bc03sc*i*, pci:v000010DEd0000232Csv*sd*bc03sc*i*, pci:v000010DEd00002330sv*sd*bc03sc*i*, pci:v000010DEd00002331sv*sd*bc03sc*i*, pci:v000010DEd00002335sv*sd*bc03sc*i*, pci:v000010DEd00002339sv*sd*bc03sc*i*, pci:v000010DEd0000233Asv*sd*bc03sc*i*, pci:v000010DEd0000233Bsv*sd*bc03sc*i*, pci:v000010DEd00002342sv*sd*bc03sc*i*, pci:v000010DEd00002348sv*sd*bc03sc*i*, pci:v000010DEd00002414sv*sd*bc03sc*i*, pci:v000010DEd00002420sv*sd*bc03sc*i*, pci:v000010DEd00002438sv*sd*bc03sc*i*, pci:v000010DEd00002460sv*sd*bc03sc*i*, pci:v000010DEd00002482sv*sd*bc03sc*i*, pci:v000010DEd00002484sv*sd*bc03sc*i*, pci:v000010DEd00002486sv*sd*bc03sc*i*, pci:v000010DEd00002487sv*sd*bc03sc*i*, pci:v000010DEd00002488sv*sd*bc03sc*i*, pci:v000010DEd00002489sv*sd*bc03sc*i*, pci:v000010DEd0000248Asv*sd*bc03sc*i*, pci:v000010DEd0000249Csv*sd*bc03sc*i*, pci:v000010DEd0000249Dsv*sd*bc03sc*i*, pci:v000010DEd000024A0sv*sd*bc03sc*i*, pci:v000010DEd000024B0sv*sd*bc03sc*i*, pci:v000010DEd000024B1sv*sd*bc03sc*i*, pci:v000010DEd000024B6sv*sd*bc03sc*i*, pci:v000010DEd000024B7sv*sd*bc03sc*i*, pci:v000010DEd000024B8sv*sd*bc03sc*i*, pci:v000010DEd000024B9sv*sd*bc03sc*i*, pci:v000010DEd000024BAsv*sd*bc03sc*i*, pci:v000010DEd000024BBsv*sd*bc03sc*i*, pci:v000010DEd000024C7sv*sd*bc03sc*i*, pci:v000010DEd000024C9sv*sd*bc03sc*i*, pci:v000010DEd000024DCsv*sd*bc03sc*i*, pci:v000010DEd000024DDsv*sd*bc03sc*i*, pci:v000010DEd000024E0sv*sd*bc03sc*i*, pci:v000010DEd000024FAsv*sd*bc03sc*i*, pci:v000010DEd00002503sv*sd*bc03sc*i*, pci:v000010DEd00002504sv*sd*bc03sc*i*, pci:v000010DEd00002507sv*sd*bc03sc*i*, pci:v000010DEd00002508sv*sd*bc03sc*i*, pci:v000010DEd00002520sv*sd*bc03sc*i*, pci:v000010DEd00002521sv*sd*bc03sc*i*, pci:v000010DEd00002523sv*sd*bc03sc*i*, pci:v000010DEd00002531sv*sd*bc03sc*i*, pci:v000010DEd00002544sv*sd*bc03sc*i*, pci:v000010DEd00002560sv*sd*bc03sc*i*, pci:v000010DEd00002563sv*sd*bc03sc*i*, pci:v000010DEd00002571sv*sd*bc03sc*i*, pci:v000010DEd00002582sv*sd*bc03sc*i*, pci:v000010DEd00002584sv*sd*bc03sc*i*, pci:v000010DEd000025A0sv*sd*bc03sc*i*, pci:v000010DEd000025A2sv*sd*bc03sc*i*, pci:v000010DEd000025A5sv*sd*bc03sc*i*, pci:v000010DEd000025A6sv*sd*bc03sc*i*, pci:v000010DEd000025A7sv*sd*bc03sc*i*, pci:v000010DEd000025A9sv*sd*bc03sc*i*, pci:v000010DEd000025AAsv*sd*bc03sc*i*, pci:v000010DEd000025ABsv*sd*bc03sc*i*, pci:v000010DEd000025ACsv*sd*bc03sc*i*, pci:v000010DEd000025ADsv*sd*bc03sc*i*, pci:v000010DEd000025B0sv*sd*bc03sc*i*, pci:v000010DEd000025B2sv*sd*bc03sc*i*, pci:v000010DEd000025B6sv*sd*bc03sc*i*, pci:v000010DEd000025B8sv*sd*bc03sc*i*, pci:v000010DEd000025B9sv*sd*bc03sc*i*, pci:v000010DEd000025BAsv*sd*bc03sc*i*, pci:v000010DEd000025BBsv*sd*bc03sc*i*, pci:v000010DEd000025BCsv*sd*bc03sc*i*, pci:v000010DEd000025BDsv*sd*bc03sc*i*, pci:v000010DEd000025E0sv*sd*bc03sc*i*, pci:v000010DEd000025E2sv*sd*bc03sc*i*, pci:v000010DEd000025E5sv*sd*bc03sc*i*, pci:v000010DEd000025ECsv*sd*bc03sc*i*, pci:v000010DEd000025EDsv*sd*bc03sc*i*, pci:v000010DEd000025F9sv*sd*bc03sc*i*, pci:v000010DEd000025FAsv*sd*bc03sc*i*, pci:v000010DEd000025FBsv*sd*bc03sc*i*, pci:v000010DEd00002684sv*sd*bc03sc*i*, pci:v000010DEd00002685sv*sd*bc03sc*i*, pci:v000010DEd00002689sv*sd*bc03sc*i*, pci:v000010DEd000026B1sv*sd*bc03sc*i*, pci:v000010DEd000026B2sv*sd*bc03sc*i*, pci:v000010DEd000026B3sv*sd*bc03sc*i*, pci:v000010DEd000026B5sv*sd*bc03sc*i*, pci:v000010DEd000026B9sv*sd*bc03sc*i*, pci:v000010DEd000026BAsv*sd*bc03sc*i*, pci:v000010DEd00002702sv*sd*bc03sc*i*, pci:v000010DEd00002704sv*sd*bc03sc*i*, pci:v000010DEd00002705sv*sd*bc03sc*i*, pci:v000010DEd00002709sv*sd*bc03sc*i*, pci:v000010DEd00002717sv*sd*bc03sc*i*, pci:v000010DEd00002730sv*sd*bc03sc*i*, pci:v000010DEd00002757sv*sd*bc03sc*i*, pci:v000010DEd00002770sv*sd*bc03sc*i*, pci:v000010DEd00002782sv*sd*bc03sc*i*, pci:v000010DEd00002783sv*sd*bc03sc*i*, pci:v000010DEd00002786sv*sd*bc03sc*i*, pci:v000010DEd00002788sv*sd*bc03sc*i*, pci:v000010DEd000027A0sv*sd*bc03sc*i*, pci:v000010DEd000027B0sv*sd*bc03sc*i*, pci:v000010DEd000027B1sv*sd*bc03sc*i*, pci:v000010DEd000027B2sv*sd*bc03sc*i*, pci:v000010DEd000027B6sv*sd*bc03sc*i*, pci:v000010DEd000027B8sv*sd*bc03sc*i*, pci:v000010DEd000027BAsv*sd*bc03sc*i*, pci:v000010DEd000027BBsv*sd*bc03sc*i*, pci:v000010DEd000027E0sv*sd*bc03sc*i*, pci:v000010DEd000027FBsv*sd*bc03sc*i*, pci:v000010DEd00002803sv*sd*bc03sc*i*, pci:v000010DEd00002805sv*sd*bc03sc*i*, pci:v000010DEd00002808sv*sd*bc03sc*i*, pci:v000010DEd00002820sv*sd*bc03sc*i*, pci:v000010DEd00002822sv*sd*bc03sc*i*, pci:v000010DEd00002838sv*sd*bc03sc*i*, pci:v000010DEd00002860sv*sd*bc03sc*i*, pci:v000010DEd00002882sv*sd*bc03sc*i*, pci:v000010DEd000028A0sv*sd*bc03sc*i*, pci:v000010DEd000028A1sv*sd*bc03sc*i*, pci:v000010DEd000028A3sv*sd*bc03sc*i*, pci:v000010DEd000028B0sv*sd*bc03sc*i*, pci:v000010DEd000028B8sv*sd*bc03sc*i*, pci:v000010DEd000028B9sv*sd*bc03sc*i*, pci:v000010DEd000028BAsv*sd*bc03sc*i*, pci:v000010DEd000028BBsv*sd*bc03sc*i*, pci:v000010DEd000028E0sv*sd*bc03sc*i*, pci:v000010DEd000028E1sv*sd*bc03sc*i*, pci:v000010DEd000028E3sv*sd*bc03sc*i*, pci:v000010DEd000028F8sv*sd*bc03sc*i*, pci:v000010DEd00002901sv*sd*bc03sc*i*, pci:v000010DEd00002909sv*sd*bc03sc*i*, pci:v000010DEd00002941sv*sd*bc03sc*i*, pci:v000010DEd000029BBsv*sd*bc03sc*i*, pci:v000010DEd00002B85sv*sd*bc03sc*i*, pci:v000010DEd00002B87sv*sd*bc03sc*i*, pci:v000010DEd00002B8Csv*sd*bc03sc*i*, pci:v000010DEd00002BB1sv*sd*bc03sc*i*, pci:v000010DEd00002BB3sv*sd*bc03sc*i*, pci:v000010DEd00002BB4sv*sd*bc03sc*i*, pci:v000010DEd00002BB5sv*sd*bc03sc*i*, pci:v000010DEd00002BB9sv*sd*bc03sc*i*, pci:v000010DEd00002BBDsv*sd*bc03sc*i*, pci:v000010DEd00002C02sv*sd*bc03sc*i*, pci:v000010DEd00002C05sv*sd*bc03sc*i*, pci:v000010DEd00002C09sv*sd*bc03sc*i*, pci:v000010DEd00002C18sv*sd*bc03sc*i*, pci:v000010DEd00002C19sv*sd*bc03sc*i*, pci:v000010DEd00002C31sv*sd*bc03sc*i*, pci:v000010DEd00002C33sv*sd*bc03sc*i*, pci:v000010DEd00002C34sv*sd*bc03sc*i*, pci:v000010DEd00002C38sv*sd*bc03sc*i*, pci:v000010DEd00002C39sv*sd*bc03sc*i*, pci:v000010DEd00002C3Asv*sd*bc03sc*i*, pci:v000010DEd00002C58sv*sd*bc03sc*i*, pci:v000010DEd00002C59sv*sd*bc03sc*i*, pci:v000010DEd00002C77sv*sd*bc03sc*i*, pci:v000010DEd00002C79sv*sd*bc03sc*i*, pci:v000010DEd00002D04sv*sd*bc03sc*i*, pci:v000010DEd00002D05sv*sd*bc03sc*i*, pci:v000010DEd00002D18sv*sd*bc03sc*i*, pci:v000010DEd00002D19sv*sd*bc03sc*i*, pci:v000010DEd00002D30sv*sd*bc03sc*i*, pci:v000010DEd00002D39sv*sd*bc03sc*i*, pci:v000010DEd00002D58sv*sd*bc03sc*i*, pci:v000010DEd00002D59sv*sd*bc03sc*i*, pci:v000010DEd00002D79sv*sd*bc03sc*i*, pci:v000010DEd00002D83sv*sd*bc03sc*i*, pci:v000010DEd00002D98sv*sd*bc03sc*i*, pci:v000010DEd00002DB8sv*sd*bc03sc*i*, pci:v000010DEd00002DB9sv*sd*bc03sc*i*, pci:v000010DEd00002DD8sv*sd*bc03sc*i*, pci:v000010DEd00002DF9sv*sd*bc03sc*i*, pci:v000010DEd00002E03sv*sd*bc03sc*i*, pci:v000010DEd00002E06sv*sd*bc03sc*i*, pci:v000010DEd00002E12sv*sd*bc03sc*i*, pci:v000010DEd00002E13sv*sd*bc03sc*i*, pci:v000010DEd00002F04sv*sd*bc03sc*i*, pci:v000010DEd00002F06sv*sd*bc03sc*i*, pci:v000010DEd00002F18sv*sd*bc03sc*i*, pci:v000010DEd00002F38sv*sd*bc03sc*i*, pci:v000010DEd00002F58sv*sd*bc03sc*i*, pci:v000010DEd00003041sv*sd*bc03sc*i*, pci:v000010DEd00003182sv*sd*bc03sc*i*, pci:v000010DEd000031C2sv*sd*bc03sc*i*, pci:v000010DEd000031C3sv*sd*bc03sc*i*, pci:v000010DEd00002685sv*sd*bc03sc*i*, pci:v000010DEd00002702sv*sd*bc03sc*i*, pci:v000010DEd00002705sv*sd*bc03sc*i*, pci:v000010DEd00002709sv*sd*bc03sc*i*, pci:v000010DEd00002783sv*sd*bc03sc*i*, pci:v000010DEd00002788sv*sd*bc03sc*i*, pci:v000010DEd00002808sv*sd*bc03sc*i*, pci:v000010DEd000028B0sv*sd*bc03sc*i*, pci:v000010DEd000028BAsv*sd*bc03sc*i*)
+Pmaliases: nvidia(pci:v000010DEd00001E02sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E04sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E07sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E30sv000010DEsd0000129Ebc03sc*i*, pci:v000010DEd00001E36sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E78sv000010DEsd000013D9bc03sc*i*, pci:v000010DEd00001E81sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E82sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E84sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E87sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E89sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E90sv00001D05sd00001069bc03sc*i*, pci:v000010DEd00001E91sv00008086sd00003012bc03sc*i*, pci:v000010DEd00001E93sv00001D05sd00001089bc03sc*i*, pci:v000010DEd00001EB0sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001EB1sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001EB5sv00001A58sd0000200Abc03sc*i*, pci:v000010DEd00001EB6sv000017AAsd000022BAbc03sc*i*, pci:v000010DEd00001EB8sv000010DEsd000012A2bc03sc*i*, pci:v000010DEd00001EC2sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001EC7sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001ED0sv000017AAsd00003FFEbc03sc*i*, pci:v000010DEd00001ED1sv000017AAsd00003FD0bc03sc*i*, pci:v000010DEd00001ED3sv000017AAsd00003FD0bc03sc*i*, pci:v000010DEd00001EF5sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F02sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F03sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F06sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F07sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F08sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F0Asv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F10sv00008086sd00002087bc03sc*i*, pci:v000010DEd00001F11sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F12sv000017AAsd00003803bc03sc*i*, pci:v000010DEd00001F14sv00001A58sd00003002bc03sc*i*, pci:v000010DEd00001F15sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F36sv00001414sd00000032bc03sc*i*, pci:v000010DEd00001F42sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F47sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F50sv000017AAsd00003FFEbc03sc*i*, pci:v000010DEd00001F51sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F54sv000017AAsd00003FD0bc03sc*i*, pci:v000010DEd00001F55sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F76sv0000102Bsd00002900bc03sc*i*, pci:v000010DEd00001F82sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F83sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F91sv00001A58sd00001001bc03sc*i*, pci:v000010DEd00001F95sv00001E83sd00003E30bc03sc*i*, pci:v000010DEd00001F96sv00001462sd00001297bc03sc*i*, pci:v000010DEd00001F97sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F98sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F99sv00001E83sd00003E30bc03sc*i*, pci:v000010DEd00001F9Csv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F9Dsv00001462sd0000132Ebc03sc*i*, pci:v000010DEd00001F9Fsv0000*sd0000*bc03sc*i*, pci:v000010DEd00001FA0sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001FB0sv000017AAsd000012DBbc03sc*i*, pci:v000010DEd00001FB1sv000017AAsd00001488bc03sc*i*, pci:v000010DEd00001FB2sv000017AAsd00001489bc03sc*i*, pci:v000010DEd00001FB6sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001FB7sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001FB8sv000017AAsd000022C1bc03sc*i*, pci:v000010DEd00001FB9sv000017AAsd000022C1bc03sc*i*, pci:v000010DEd00001FBAsv0000*sd0000*bc03sc*i*, pci:v000010DEd00001FBBsv0000*sd0000*bc03sc*i*, pci:v000010DEd00001FBCsv0000*sd0000*bc03sc*i*, pci:v000010DEd00001FDDsv0000*sd0000*bc03sc*i*, pci:v000010DEd00001FF0sv000017AAsd00001612bc03sc*i*, pci:v000010DEd00001FF2sv000017AAsd000018FFbc03sc*i*, pci:v000010DEd00001FF9sv0000*sd0000*bc03sc*i*, pci:v000010DEd000020B0sv000010DEsd00001450bc03sc*i*, pci:v000010DEd000020B2sv000010DEsd00001625bc03sc*i*, pci:v000010DEd000020B3sv000010DEsd000014A8bc03sc*i*, pci:v000010DEd000020B5sv000010DEsd00001642bc03sc*i*, pci:v000010DEd000020B6sv000010DEsd00001492bc03sc*i*, pci:v000010DEd000020B7sv000010DEsd00001852bc03sc*i*, pci:v000010DEd000020BDsv000010DEsd000017F4bc03sc*i*, pci:v000010DEd000020F1sv000010DEsd0000145Fbc03sc*i*, pci:v000010DEd000020F3sv000010DEsd000017A2bc03sc*i*, pci:v000010DEd000020F5sv000010DEsd0000179Abc03sc*i*, pci:v000010DEd000020F6sv000017AAsd0000180Abc03sc*i*, pci:v000010DEd000020FDsv000010DEsd000017F8bc03sc*i*, pci:v000010DEd00002182sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002184sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002187sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002188sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002191sv000017AAsd0000381Ebc03sc*i*, pci:v000010DEd00002192sv0000*sd0000*bc03sc*i*, pci:v000010DEd000021C4sv0000*sd0000*bc03sc*i*, pci:v000010DEd000021D1sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002203sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002204sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002206sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002207sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002208sv0000*sd0000*bc03sc*i*, pci:v000010DEd0000220Asv0000*sd0000*bc03sc*i*, pci:v000010DEd0000220Dsv0000*sd0000*bc03sc*i*, pci:v000010DEd00002216sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002230sv000017AAsd00001459bc03sc*i*, pci:v000010DEd00002231sv000017AAsd0000147Ebc03sc*i*, pci:v000010DEd00002232sv000017AAsd0000163Cbc03sc*i*, pci:v000010DEd00002233sv000017AAsd0000165Abc03sc*i*, pci:v000010DEd00002235sv000010DEsd0000145Abc03sc*i*, pci:v000010DEd00002236sv000010DEsd00001482bc03sc*i*, pci:v000010DEd00002237sv000010DEsd0000152Fbc03sc*i*, pci:v000010DEd00002238sv000010DEsd00001677bc03sc*i*, pci:v000010DEd0000230Esv000010DEsd000020DFbc03sc*i*, pci:v000010DEd00002321sv000010DEsd00001839bc03sc*i*, pci:v000010DEd00002322sv000010DEsd000017A4bc03sc*i*, pci:v000010DEd00002324sv000010DEsd000017A8bc03sc*i*, pci:v000010DEd00002329sv000010DEsd0000198Cbc03sc*i*, pci:v000010DEd0000232Csv000010DEsd00002063bc03sc*i*, pci:v000010DEd00002330sv000010DEsd000016C1bc03sc*i*, pci:v000010DEd00002331sv000010DEsd00001626bc03sc*i*, pci:v000010DEd00002335sv000010DEsd000018BFbc03sc*i*, pci:v000010DEd00002339sv000010DEsd000017FCbc03sc*i*, pci:v000010DEd0000233Asv000010DEsd0000183Abc03sc*i*, pci:v000010DEd0000233Bsv000010DEsd00001996bc03sc*i*, pci:v000010DEd00002342sv000010DEsd00001809bc03sc*i*, pci:v000010DEd00002348sv000010DEsd000018D2bc03sc*i*, pci:v000010DEd00002414sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002420sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002438sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002460sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002482sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002484sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002486sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002487sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002488sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002489sv0000*sd0000*bc03sc*i*, pci:v000010DEd0000248Asv0000*sd0000*bc03sc*i*, pci:v000010DEd0000249Csv00001D05sd00001194bc03sc*i*, pci:v000010DEd0000249Dsv0000*sd0000*bc03sc*i*, pci:v000010DEd000024A0sv00001D05sd00001192bc03sc*i*, pci:v000010DEd000024B0sv000017AAsd000014ADbc03sc*i*, pci:v000010DEd000024B1sv000010DEsd00001658bc03sc*i*, pci:v000010DEd000024B6sv0000*sd0000*bc03sc*i*, pci:v000010DEd000024B7sv0000*sd0000*bc03sc*i*, pci:v000010DEd000024B8sv0000*sd0000*bc03sc*i*, pci:v000010DEd000024B9sv0000*sd0000*bc03sc*i*, pci:v000010DEd000024BAsv0000*sd0000*bc03sc*i*, pci:v000010DEd000024BBsv0000*sd0000*bc03sc*i*, pci:v000010DEd000024C7sv0000*sd0000*bc03sc*i*, pci:v000010DEd000024C9sv0000*sd0000*bc03sc*i*, pci:v000010DEd000024DCsv0000*sd0000*bc03sc*i*, pci:v000010DEd000024DDsv0000*sd0000*bc03sc*i*, pci:v000010DEd000024E0sv0000*sd0000*bc03sc*i*, pci:v000010DEd000024FAsv0000*sd0000*bc03sc*i*, pci:v000010DEd00002503sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002504sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002507sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002508sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002520sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002521sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002523sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002531sv000017AAsd0000151Dbc03sc*i*, pci:v000010DEd00002544sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002560sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002563sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002571sv000017AAsd00001611bc03sc*i*, pci:v000010DEd00002582sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002584sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025A0sv00001D05sd00001196bc03sc*i*, pci:v000010DEd000025A2sv00001D05sd00001195bc03sc*i*, pci:v000010DEd000025A5sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025A6sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025A7sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025A9sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025AAsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025ABsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025ACsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025ADsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025B0sv000017AAsd00001878bc03sc*i*, pci:v000010DEd000025B2sv000017AAsd00001879bc03sc*i*, pci:v000010DEd000025B6sv000010DEsd0000157Ebc03sc*i*, pci:v000010DEd000025B8sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025B9sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025BAsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025BBsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025BCsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025BDsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025E0sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025E2sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025E5sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025ECsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025EDsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025F9sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025FAsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025FBsv0000*sd0000*bc03sc*i*, pci:v000010DEd00002684sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002685sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002689sv0000*sd0000*bc03sc*i*, pci:v000010DEd000026B1sv000017AAsd000016A1bc03sc*i*, pci:v000010DEd000026B2sv000017AAsd000017FAbc03sc*i*, pci:v000010DEd000026B3sv000017AAsd00001934bc03sc*i*, pci:v000010DEd000026B5sv000010DEsd000017DAbc03sc*i*, pci:v000010DEd000026B9sv000010DEsd000018CFbc03sc*i*, pci:v000010DEd000026BAsv000010DEsd00001990bc03sc*i*, pci:v000010DEd00002702sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002704sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002705sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002709sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002717sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002730sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002757sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002770sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002782sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002783sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002786sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002788sv0000*sd0000*bc03sc*i*, pci:v000010DEd000027A0sv0000*sd0000*bc03sc*i*, pci:v000010DEd000027B0sv000017AAsd000016FAbc03sc*i*, pci:v000010DEd000027B1sv000017AAsd0000180Cbc03sc*i*, pci:v000010DEd000027B2sv000017AAsd0000181Bbc03sc*i*, pci:v000010DEd000027B6sv000010DEsd00001933bc03sc*i*, pci:v000010DEd000027B8sv000010DEsd000016EEbc03sc*i*, pci:v000010DEd000027BAsv0000*sd0000*bc03sc*i*, pci:v000010DEd000027BBsv0000*sd0000*bc03sc*i*, pci:v000010DEd000027E0sv0000*sd0000*bc03sc*i*, pci:v000010DEd000027FBsv0000*sd0000*bc03sc*i*, pci:v000010DEd00002803sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002805sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002808sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002820sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002822sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002838sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002860sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002882sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028A0sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028A1sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028A3sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028B0sv000017AAsd00001871bc03sc*i*, pci:v000010DEd000028B8sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028B9sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028BAsv0000*sd0000*bc03sc*i*, pci:v000010DEd000028BBsv0000*sd0000*bc03sc*i*, pci:v000010DEd000028E0sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028E1sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028E3sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028F8sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002901sv000010DEsd000020DAbc03sc*i*, pci:v000010DEd00002909sv000010DEsd000022EBbc03sc*i*, pci:v000010DEd00002941sv000010DEsd000022C4bc03sc*i*, pci:v000010DEd000029BBsv000010DEsd0000207Cbc03sc*i*, pci:v000010DEd00002B85sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002B87sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002B8Csv0000*sd0000*bc03sc*i*, pci:v000010DEd00002BB1sv000017AAsd0000204Bbc03sc*i*, pci:v000010DEd00002BB3sv000017AAsd0000227Abc03sc*i*, pci:v000010DEd00002BB4sv000017AAsd0000204Cbc03sc*i*, pci:v000010DEd00002BB5sv000010DEsd0000220Bbc03sc*i*, pci:v000010DEd00002BB9sv000010DEsd00002279bc03sc*i*, pci:v000010DEd00002BBDsv000017AAsd000023AEbc03sc*i*, pci:v000010DEd00002C02sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C05sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C09sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C18sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C19sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C31sv000017AAsd00002051bc03sc*i*, pci:v000010DEd00002C33sv000017AAsd00002053bc03sc*i*, pci:v000010DEd00002C34sv000017AAsd00002052bc03sc*i*, pci:v000010DEd00002C38sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C39sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C3Asv000010DEsd000021F4bc03sc*i*, pci:v000010DEd00002C58sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C59sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C77sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C79sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D04sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D05sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D18sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D19sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D30sv000017AAsd00002054bc03sc*i*, pci:v000010DEd00002D39sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D58sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D59sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D79sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D83sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D98sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002DB8sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002DB9sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002DD8sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002DF9sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002E03sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002E06sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002E12sv000010DEsd000021ECbc03sc*i*, pci:v000010DEd00002E13sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002F04sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002F06sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002F18sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002F38sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002F58sv0000*sd0000*bc03sc*i*, pci:v000010DEd00003182sv000010DEsd000020E6bc03sc*i*, pci:v000010DEd000031C2sv000010DEsd000021F1bc03sc*i*, pci:v000010DEd000031C3sv000010DEsd000023ABbc03sc*i*, pci:v000010DEd000027B7sv0000*sd0000*bc03sc*i*)
+Prefer-Variant: Open
+Support: LTSB
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-driver-620-server
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/oldlibs
+Installed-Size: 37
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Depends: nvidia-driver-620-server-open
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/nvidia-driver-620-server_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 12626
+SHA512: 0ac12084e0abe7ae78f9ea747d8bd0c6c64db644a4d76de999f36b045ebf09749bf0dd72cb91488712c3c3bc833855574909f4ca04fd710373fd814a1589adf9
+Homepage: http://www.nvidia.com
+Description: NVIDIA Server Driver metapackage (transitional package)
+Description-md5: 243350d85396a5c34635c6687cb226d1
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-driver-620-server-open
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 37
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Recommends: nvidia-settings, nvidia-prime (>= 0.8), libnvidia-compute-620-server:i386 (= 620.70.06-0ubuntu0.26.10.1), libnvidia-decode-620-server:i386 (= 620.70.06-0ubuntu0.26.10.1), libnvidia-encode-620-server:i386 (= 620.70.06-0ubuntu0.26.10.1), libnvidia-fbc1-620-server:i386 (= 620.70.06-0ubuntu0.26.10.1), libnvidia-gl-620-server:i386 (= 620.70.06-0ubuntu0.26.10.1)
+Depends: libnvidia-gl-620-server (= 620.70.06-0ubuntu0.26.10.1), nvidia-dkms-620-server-open (<= 620.70.06-1), nvidia-dkms-620-server-open (>= 620.70.06), nvidia-kernel-common-620-server (<= 620.70.06-1), nvidia-kernel-common-620-server (>= 620.70.06), nvidia-kernel-source-620-server-open (= 620.70.06-0ubuntu0.26.10.1), libnvidia-compute-620-server (= 620.70.06-0ubuntu0.26.10.1), libnvidia-extra-620-server (= 620.70.06-0ubuntu0.26.10.1), nvidia-compute-utils-620-server (= 620.70.06-0ubuntu0.26.10.1), libnvidia-decode-620-server (= 620.70.06-0ubuntu0.26.10.1), libnvidia-encode-620-server (= 620.70.06-0ubuntu0.26.10.1), nvidia-utils-620-server (= 620.70.06-0ubuntu0.26.10.1), xserver-xorg-video-nvidia-620-server (= 620.70.06-0ubuntu0.26.10.1), libnvidia-cfg1-620-server (= 620.70.06-0ubuntu0.26.10.1), libnvidia-fbc1-620-server (= 620.70.06-0ubuntu0.26.10.1)
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/nvidia-driver-620-server-open_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 14570
+SHA512: f2dfc15936aae917a16a48925b53d0db44fb3876dc4edde184c7a049e799a8c609e5eb88f01cbd2c974c9a77ce6a0ebe410e5b9931e9d4adae14fee41f85de2a
+Homepage: http://www.nvidia.com
+Description: NVIDIA driver (open kernel) metapackage
+Description-md5: 726694b72e3e3ebaac0068c3e43b0704
+Modaliases: nvidia(pci:v000010DEd00001E02sv*sd*bc03sc*i*, pci:v000010DEd00001E04sv*sd*bc03sc*i*, pci:v000010DEd00001E07sv*sd*bc03sc*i*, pci:v000010DEd00001E09sv*sd*bc03sc*i*, pci:v000010DEd00001E30sv*sd*bc03sc*i*, pci:v000010DEd00001E36sv*sd*bc03sc*i*, pci:v000010DEd00001E78sv*sd*bc03sc*i*, pci:v000010DEd00001E81sv*sd*bc03sc*i*, pci:v000010DEd00001E82sv*sd*bc03sc*i*, pci:v000010DEd00001E84sv*sd*bc03sc*i*, pci:v000010DEd00001E87sv*sd*bc03sc*i*, pci:v000010DEd00001E89sv*sd*bc03sc*i*, pci:v000010DEd00001E90sv*sd*bc03sc*i*, pci:v000010DEd00001E91sv*sd*bc03sc*i*, pci:v000010DEd00001E93sv*sd*bc03sc*i*, pci:v000010DEd00001EB0sv*sd*bc03sc*i*, pci:v000010DEd00001EB1sv*sd*bc03sc*i*, pci:v000010DEd00001EB5sv*sd*bc03sc*i*, pci:v000010DEd00001EB6sv*sd*bc03sc*i*, pci:v000010DEd00001EB8sv*sd*bc03sc*i*, pci:v000010DEd00001EC2sv*sd*bc03sc*i*, pci:v000010DEd00001EC7sv*sd*bc03sc*i*, pci:v000010DEd00001ED0sv*sd*bc03sc*i*, pci:v000010DEd00001ED1sv*sd*bc03sc*i*, pci:v000010DEd00001ED3sv*sd*bc03sc*i*, pci:v000010DEd00001EF5sv*sd*bc03sc*i*, pci:v000010DEd00001F02sv*sd*bc03sc*i*, pci:v000010DEd00001F03sv*sd*bc03sc*i*, pci:v000010DEd00001F06sv*sd*bc03sc*i*, pci:v000010DEd00001F07sv*sd*bc03sc*i*, pci:v000010DEd00001F08sv*sd*bc03sc*i*, pci:v000010DEd00001F0Asv*sd*bc03sc*i*, pci:v000010DEd00001F0Bsv*sd*bc03sc*i*, pci:v000010DEd00001F10sv*sd*bc03sc*i*, pci:v000010DEd00001F11sv*sd*bc03sc*i*, pci:v000010DEd00001F12sv*sd*bc03sc*i*, pci:v000010DEd00001F14sv*sd*bc03sc*i*, pci:v000010DEd00001F15sv*sd*bc03sc*i*, pci:v000010DEd00001F36sv*sd*bc03sc*i*, pci:v000010DEd00001F42sv*sd*bc03sc*i*, pci:v000010DEd00001F47sv*sd*bc03sc*i*, pci:v000010DEd00001F50sv*sd*bc03sc*i*, pci:v000010DEd00001F51sv*sd*bc03sc*i*, pci:v000010DEd00001F54sv*sd*bc03sc*i*, pci:v000010DEd00001F55sv*sd*bc03sc*i*, pci:v000010DEd00001F76sv*sd*bc03sc*i*, pci:v000010DEd00001F82sv*sd*bc03sc*i*, pci:v000010DEd00001F83sv*sd*bc03sc*i*, pci:v000010DEd00001F91sv*sd*bc03sc*i*, pci:v000010DEd00001F95sv*sd*bc03sc*i*, pci:v000010DEd00001F96sv*sd*bc03sc*i*, pci:v000010DEd00001F97sv*sd*bc03sc*i*, pci:v000010DEd00001F98sv*sd*bc03sc*i*, pci:v000010DEd00001F99sv*sd*bc03sc*i*, pci:v000010DEd00001F9Csv*sd*bc03sc*i*, pci:v000010DEd00001F9Dsv*sd*bc03sc*i*, pci:v000010DEd00001F9Fsv*sd*bc03sc*i*, pci:v000010DEd00001FA0sv*sd*bc03sc*i*, pci:v000010DEd00001FB0sv*sd*bc03sc*i*, pci:v000010DEd00001FB1sv*sd*bc03sc*i*, pci:v000010DEd00001FB2sv*sd*bc03sc*i*, pci:v000010DEd00001FB6sv*sd*bc03sc*i*, pci:v000010DEd00001FB7sv*sd*bc03sc*i*, pci:v000010DEd00001FB8sv*sd*bc03sc*i*, pci:v000010DEd00001FB9sv*sd*bc03sc*i*, pci:v000010DEd00001FBAsv*sd*bc03sc*i*, pci:v000010DEd00001FBBsv*sd*bc03sc*i*, pci:v000010DEd00001FBCsv*sd*bc03sc*i*, pci:v000010DEd00001FDDsv*sd*bc03sc*i*, pci:v000010DEd00001FF0sv*sd*bc03sc*i*, pci:v000010DEd00001FF2sv*sd*bc03sc*i*, pci:v000010DEd00001FF9sv*sd*bc03sc*i*, pci:v000010DEd000020B0sv*sd*bc03sc*i*, pci:v000010DEd000020B2sv*sd*bc03sc*i*, pci:v000010DEd000020B3sv*sd*bc03sc*i*, pci:v000010DEd000020B5sv*sd*bc03sc*i*, pci:v000010DEd000020B6sv*sd*bc03sc*i*, pci:v000010DEd000020B7sv*sd*bc03sc*i*, pci:v000010DEd000020BDsv*sd*bc03sc*i*, pci:v000010DEd000020F1sv*sd*bc03sc*i*, pci:v000010DEd000020F3sv*sd*bc03sc*i*, pci:v000010DEd000020F5sv*sd*bc03sc*i*, pci:v000010DEd000020F6sv*sd*bc03sc*i*, pci:v000010DEd000020FDsv*sd*bc03sc*i*, pci:v000010DEd00002182sv*sd*bc03sc*i*, pci:v000010DEd00002184sv*sd*bc03sc*i*, pci:v000010DEd00002187sv*sd*bc03sc*i*, pci:v000010DEd00002188sv*sd*bc03sc*i*, pci:v000010DEd00002189sv*sd*bc03sc*i*, pci:v000010DEd00002191sv*sd*bc03sc*i*, pci:v000010DEd00002192sv*sd*bc03sc*i*, pci:v000010DEd000021C4sv*sd*bc03sc*i*, pci:v000010DEd000021D1sv*sd*bc03sc*i*, pci:v000010DEd00002203sv*sd*bc03sc*i*, pci:v000010DEd00002204sv*sd*bc03sc*i*, pci:v000010DEd00002206sv*sd*bc03sc*i*, pci:v000010DEd00002207sv*sd*bc03sc*i*, pci:v000010DEd00002208sv*sd*bc03sc*i*, pci:v000010DEd0000220Asv*sd*bc03sc*i*, pci:v000010DEd0000220Dsv*sd*bc03sc*i*, pci:v000010DEd00002216sv*sd*bc03sc*i*, pci:v000010DEd00002230sv*sd*bc03sc*i*, pci:v000010DEd00002231sv*sd*bc03sc*i*, pci:v000010DEd00002232sv*sd*bc03sc*i*, pci:v000010DEd00002233sv*sd*bc03sc*i*, pci:v000010DEd00002235sv*sd*bc03sc*i*, pci:v000010DEd00002236sv*sd*bc03sc*i*, pci:v000010DEd00002237sv*sd*bc03sc*i*, pci:v000010DEd00002238sv*sd*bc03sc*i*, pci:v000010DEd0000230Esv*sd*bc03sc*i*, pci:v000010DEd00002321sv*sd*bc03sc*i*, pci:v000010DEd00002322sv*sd*bc03sc*i*, pci:v000010DEd00002324sv*sd*bc03sc*i*, pci:v000010DEd00002329sv*sd*bc03sc*i*, pci:v000010DEd0000232Csv*sd*bc03sc*i*, pci:v000010DEd00002330sv*sd*bc03sc*i*, pci:v000010DEd00002331sv*sd*bc03sc*i*, pci:v000010DEd00002335sv*sd*bc03sc*i*, pci:v000010DEd00002339sv*sd*bc03sc*i*, pci:v000010DEd0000233Asv*sd*bc03sc*i*, pci:v000010DEd0000233Bsv*sd*bc03sc*i*, pci:v000010DEd00002342sv*sd*bc03sc*i*, pci:v000010DEd00002348sv*sd*bc03sc*i*, pci:v000010DEd00002414sv*sd*bc03sc*i*, pci:v000010DEd00002420sv*sd*bc03sc*i*, pci:v000010DEd00002438sv*sd*bc03sc*i*, pci:v000010DEd00002460sv*sd*bc03sc*i*, pci:v000010DEd00002482sv*sd*bc03sc*i*, pci:v000010DEd00002484sv*sd*bc03sc*i*, pci:v000010DEd00002486sv*sd*bc03sc*i*, pci:v000010DEd00002487sv*sd*bc03sc*i*, pci:v000010DEd00002488sv*sd*bc03sc*i*, pci:v000010DEd00002489sv*sd*bc03sc*i*, pci:v000010DEd0000248Asv*sd*bc03sc*i*, pci:v000010DEd0000249Csv*sd*bc03sc*i*, pci:v000010DEd0000249Dsv*sd*bc03sc*i*, pci:v000010DEd000024A0sv*sd*bc03sc*i*, pci:v000010DEd000024B0sv*sd*bc03sc*i*, pci:v000010DEd000024B1sv*sd*bc03sc*i*, pci:v000010DEd000024B6sv*sd*bc03sc*i*, pci:v000010DEd000024B7sv*sd*bc03sc*i*, pci:v000010DEd000024B8sv*sd*bc03sc*i*, pci:v000010DEd000024B9sv*sd*bc03sc*i*, pci:v000010DEd000024BAsv*sd*bc03sc*i*, pci:v000010DEd000024BBsv*sd*bc03sc*i*, pci:v000010DEd000024C7sv*sd*bc03sc*i*, pci:v000010DEd000024C9sv*sd*bc03sc*i*, pci:v000010DEd000024DCsv*sd*bc03sc*i*, pci:v000010DEd000024DDsv*sd*bc03sc*i*, pci:v000010DEd000024E0sv*sd*bc03sc*i*, pci:v000010DEd000024FAsv*sd*bc03sc*i*, pci:v000010DEd00002503sv*sd*bc03sc*i*, pci:v000010DEd00002504sv*sd*bc03sc*i*, pci:v000010DEd00002507sv*sd*bc03sc*i*, pci:v000010DEd00002508sv*sd*bc03sc*i*, pci:v000010DEd00002520sv*sd*bc03sc*i*, pci:v000010DEd00002521sv*sd*bc03sc*i*, pci:v000010DEd00002523sv*sd*bc03sc*i*, pci:v000010DEd00002531sv*sd*bc03sc*i*, pci:v000010DEd00002544sv*sd*bc03sc*i*, pci:v000010DEd00002560sv*sd*bc03sc*i*, pci:v000010DEd00002563sv*sd*bc03sc*i*, pci:v000010DEd00002571sv*sd*bc03sc*i*, pci:v000010DEd00002582sv*sd*bc03sc*i*, pci:v000010DEd00002584sv*sd*bc03sc*i*, pci:v000010DEd000025A0sv*sd*bc03sc*i*, pci:v000010DEd000025A2sv*sd*bc03sc*i*, pci:v000010DEd000025A5sv*sd*bc03sc*i*, pci:v000010DEd000025A6sv*sd*bc03sc*i*, pci:v000010DEd000025A7sv*sd*bc03sc*i*, pci:v000010DEd000025A9sv*sd*bc03sc*i*, pci:v000010DEd000025AAsv*sd*bc03sc*i*, pci:v000010DEd000025ABsv*sd*bc03sc*i*, pci:v000010DEd000025ACsv*sd*bc03sc*i*, pci:v000010DEd000025ADsv*sd*bc03sc*i*, pci:v000010DEd000025B0sv*sd*bc03sc*i*, pci:v000010DEd000025B2sv*sd*bc03sc*i*, pci:v000010DEd000025B6sv*sd*bc03sc*i*, pci:v000010DEd000025B8sv*sd*bc03sc*i*, pci:v000010DEd000025B9sv*sd*bc03sc*i*, pci:v000010DEd000025BAsv*sd*bc03sc*i*, pci:v000010DEd000025BBsv*sd*bc03sc*i*, pci:v000010DEd000025BCsv*sd*bc03sc*i*, pci:v000010DEd000025BDsv*sd*bc03sc*i*, pci:v000010DEd000025E0sv*sd*bc03sc*i*, pci:v000010DEd000025E2sv*sd*bc03sc*i*, pci:v000010DEd000025E5sv*sd*bc03sc*i*, pci:v000010DEd000025ECsv*sd*bc03sc*i*, pci:v000010DEd000025EDsv*sd*bc03sc*i*, pci:v000010DEd000025F9sv*sd*bc03sc*i*, pci:v000010DEd000025FAsv*sd*bc03sc*i*, pci:v000010DEd000025FBsv*sd*bc03sc*i*, pci:v000010DEd00002684sv*sd*bc03sc*i*, pci:v000010DEd00002685sv*sd*bc03sc*i*, pci:v000010DEd00002689sv*sd*bc03sc*i*, pci:v000010DEd000026B1sv*sd*bc03sc*i*, pci:v000010DEd000026B2sv*sd*bc03sc*i*, pci:v000010DEd000026B3sv*sd*bc03sc*i*, pci:v000010DEd000026B5sv*sd*bc03sc*i*, pci:v000010DEd000026B9sv*sd*bc03sc*i*, pci:v000010DEd000026BAsv*sd*bc03sc*i*, pci:v000010DEd00002702sv*sd*bc03sc*i*, pci:v000010DEd00002704sv*sd*bc03sc*i*, pci:v000010DEd00002705sv*sd*bc03sc*i*, pci:v000010DEd00002709sv*sd*bc03sc*i*, pci:v000010DEd00002717sv*sd*bc03sc*i*, pci:v000010DEd00002730sv*sd*bc03sc*i*, pci:v000010DEd00002757sv*sd*bc03sc*i*, pci:v000010DEd00002770sv*sd*bc03sc*i*, pci:v000010DEd00002782sv*sd*bc03sc*i*, pci:v000010DEd00002783sv*sd*bc03sc*i*, pci:v000010DEd00002786sv*sd*bc03sc*i*, pci:v000010DEd00002788sv*sd*bc03sc*i*, pci:v000010DEd000027A0sv*sd*bc03sc*i*, pci:v000010DEd000027B0sv*sd*bc03sc*i*, pci:v000010DEd000027B1sv*sd*bc03sc*i*, pci:v000010DEd000027B2sv*sd*bc03sc*i*, pci:v000010DEd000027B6sv*sd*bc03sc*i*, pci:v000010DEd000027B8sv*sd*bc03sc*i*, pci:v000010DEd000027BAsv*sd*bc03sc*i*, pci:v000010DEd000027BBsv*sd*bc03sc*i*, pci:v000010DEd000027E0sv*sd*bc03sc*i*, pci:v000010DEd000027FBsv*sd*bc03sc*i*, pci:v000010DEd00002803sv*sd*bc03sc*i*, pci:v000010DEd00002805sv*sd*bc03sc*i*, pci:v000010DEd00002808sv*sd*bc03sc*i*, pci:v000010DEd00002820sv*sd*bc03sc*i*, pci:v000010DEd00002822sv*sd*bc03sc*i*, pci:v000010DEd00002838sv*sd*bc03sc*i*, pci:v000010DEd00002860sv*sd*bc03sc*i*, pci:v000010DEd00002882sv*sd*bc03sc*i*, pci:v000010DEd000028A0sv*sd*bc03sc*i*, pci:v000010DEd000028A1sv*sd*bc03sc*i*, pci:v000010DEd000028A3sv*sd*bc03sc*i*, pci:v000010DEd000028B0sv*sd*bc03sc*i*, pci:v000010DEd000028B8sv*sd*bc03sc*i*, pci:v000010DEd000028B9sv*sd*bc03sc*i*, pci:v000010DEd000028BAsv*sd*bc03sc*i*, pci:v000010DEd000028BBsv*sd*bc03sc*i*, pci:v000010DEd000028E0sv*sd*bc03sc*i*, pci:v000010DEd000028E1sv*sd*bc03sc*i*, pci:v000010DEd000028E3sv*sd*bc03sc*i*, pci:v000010DEd000028F8sv*sd*bc03sc*i*, pci:v000010DEd00002901sv*sd*bc03sc*i*, pci:v000010DEd00002909sv*sd*bc03sc*i*, pci:v000010DEd00002941sv*sd*bc03sc*i*, pci:v000010DEd000029BBsv*sd*bc03sc*i*, pci:v000010DEd00002B85sv*sd*bc03sc*i*, pci:v000010DEd00002B87sv*sd*bc03sc*i*, pci:v000010DEd00002B8Csv*sd*bc03sc*i*, pci:v000010DEd00002BB1sv*sd*bc03sc*i*, pci:v000010DEd00002BB3sv*sd*bc03sc*i*, pci:v000010DEd00002BB4sv*sd*bc03sc*i*, pci:v000010DEd00002BB5sv*sd*bc03sc*i*, pci:v000010DEd00002BB9sv*sd*bc03sc*i*, pci:v000010DEd00002BBDsv*sd*bc03sc*i*, pci:v000010DEd00002C02sv*sd*bc03sc*i*, pci:v000010DEd00002C05sv*sd*bc03sc*i*, pci:v000010DEd00002C09sv*sd*bc03sc*i*, pci:v000010DEd00002C18sv*sd*bc03sc*i*, pci:v000010DEd00002C19sv*sd*bc03sc*i*, pci:v000010DEd00002C31sv*sd*bc03sc*i*, pci:v000010DEd00002C33sv*sd*bc03sc*i*, pci:v000010DEd00002C34sv*sd*bc03sc*i*, pci:v000010DEd00002C38sv*sd*bc03sc*i*, pci:v000010DEd00002C39sv*sd*bc03sc*i*, pci:v000010DEd00002C3Asv*sd*bc03sc*i*, pci:v000010DEd00002C58sv*sd*bc03sc*i*, pci:v000010DEd00002C59sv*sd*bc03sc*i*, pci:v000010DEd00002C77sv*sd*bc03sc*i*, pci:v000010DEd00002C79sv*sd*bc03sc*i*, pci:v000010DEd00002D04sv*sd*bc03sc*i*, pci:v000010DEd00002D05sv*sd*bc03sc*i*, pci:v000010DEd00002D18sv*sd*bc03sc*i*, pci:v000010DEd00002D19sv*sd*bc03sc*i*, pci:v000010DEd00002D30sv*sd*bc03sc*i*, pci:v000010DEd00002D39sv*sd*bc03sc*i*, pci:v000010DEd00002D58sv*sd*bc03sc*i*, pci:v000010DEd00002D59sv*sd*bc03sc*i*, pci:v000010DEd00002D79sv*sd*bc03sc*i*, pci:v000010DEd00002D83sv*sd*bc03sc*i*, pci:v000010DEd00002D98sv*sd*bc03sc*i*, pci:v000010DEd00002DB8sv*sd*bc03sc*i*, pci:v000010DEd00002DB9sv*sd*bc03sc*i*, pci:v000010DEd00002DD8sv*sd*bc03sc*i*, pci:v000010DEd00002DF9sv*sd*bc03sc*i*, pci:v000010DEd00002E03sv*sd*bc03sc*i*, pci:v000010DEd00002E06sv*sd*bc03sc*i*, pci:v000010DEd00002E12sv*sd*bc03sc*i*, pci:v000010DEd00002E13sv*sd*bc03sc*i*, pci:v000010DEd00002F04sv*sd*bc03sc*i*, pci:v000010DEd00002F06sv*sd*bc03sc*i*, pci:v000010DEd00002F18sv*sd*bc03sc*i*, pci:v000010DEd00002F38sv*sd*bc03sc*i*, pci:v000010DEd00002F58sv*sd*bc03sc*i*, pci:v000010DEd00003041sv*sd*bc03sc*i*, pci:v000010DEd00003182sv*sd*bc03sc*i*, pci:v000010DEd000031C2sv*sd*bc03sc*i*, pci:v000010DEd000031C3sv*sd*bc03sc*i*, pci:v000010DEd00001DB2sv*sd*bc03sc*i*)
+Pmaliases: nvidia(pci:v000010DEd00001E02sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E04sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E07sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E30sv000010DEsd0000129Ebc03sc*i*, pci:v000010DEd00001E36sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E78sv000010DEsd000013D9bc03sc*i*, pci:v000010DEd00001E81sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E82sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E84sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E87sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E89sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001E90sv00001D05sd00001069bc03sc*i*, pci:v000010DEd00001E91sv00008086sd00003012bc03sc*i*, pci:v000010DEd00001E93sv00001D05sd00001089bc03sc*i*, pci:v000010DEd00001EB0sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001EB1sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001EB5sv00001A58sd0000200Abc03sc*i*, pci:v000010DEd00001EB6sv000017AAsd000022BAbc03sc*i*, pci:v000010DEd00001EB8sv000010DEsd000012A2bc03sc*i*, pci:v000010DEd00001EC2sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001EC7sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001ED0sv000017AAsd00003FFEbc03sc*i*, pci:v000010DEd00001ED1sv000017AAsd00003FD0bc03sc*i*, pci:v000010DEd00001ED3sv000017AAsd00003FD0bc03sc*i*, pci:v000010DEd00001EF5sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F02sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F03sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F06sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F07sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F08sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F0Asv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F10sv00008086sd00002087bc03sc*i*, pci:v000010DEd00001F11sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F12sv000017AAsd00003803bc03sc*i*, pci:v000010DEd00001F14sv00001A58sd00003002bc03sc*i*, pci:v000010DEd00001F15sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F36sv00001414sd00000032bc03sc*i*, pci:v000010DEd00001F42sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F47sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F50sv000017AAsd00003FFEbc03sc*i*, pci:v000010DEd00001F51sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F54sv000017AAsd00003FD0bc03sc*i*, pci:v000010DEd00001F55sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F76sv0000102Bsd00002900bc03sc*i*, pci:v000010DEd00001F82sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F83sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F91sv00001A58sd00001001bc03sc*i*, pci:v000010DEd00001F95sv00001E83sd00003E30bc03sc*i*, pci:v000010DEd00001F96sv00001462sd00001297bc03sc*i*, pci:v000010DEd00001F97sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F98sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F99sv00001E83sd00003E30bc03sc*i*, pci:v000010DEd00001F9Csv0000*sd0000*bc03sc*i*, pci:v000010DEd00001F9Dsv00001462sd0000132Ebc03sc*i*, pci:v000010DEd00001F9Fsv0000*sd0000*bc03sc*i*, pci:v000010DEd00001FA0sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001FB0sv000017AAsd000012DBbc03sc*i*, pci:v000010DEd00001FB1sv000017AAsd00001488bc03sc*i*, pci:v000010DEd00001FB2sv000017AAsd00001489bc03sc*i*, pci:v000010DEd00001FB6sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001FB7sv0000*sd0000*bc03sc*i*, pci:v000010DEd00001FB8sv000017AAsd000022C1bc03sc*i*, pci:v000010DEd00001FB9sv000017AAsd000022C1bc03sc*i*, pci:v000010DEd00001FBAsv0000*sd0000*bc03sc*i*, pci:v000010DEd00001FBBsv0000*sd0000*bc03sc*i*, pci:v000010DEd00001FBCsv0000*sd0000*bc03sc*i*, pci:v000010DEd00001FDDsv0000*sd0000*bc03sc*i*, pci:v000010DEd00001FF0sv000017AAsd00001612bc03sc*i*, pci:v000010DEd00001FF2sv000017AAsd000018FFbc03sc*i*, pci:v000010DEd00001FF9sv0000*sd0000*bc03sc*i*, pci:v000010DEd000020B0sv000010DEsd00001450bc03sc*i*, pci:v000010DEd000020B2sv000010DEsd00001625bc03sc*i*, pci:v000010DEd000020B3sv000010DEsd000014A8bc03sc*i*, pci:v000010DEd000020B5sv000010DEsd00001642bc03sc*i*, pci:v000010DEd000020B6sv000010DEsd00001492bc03sc*i*, pci:v000010DEd000020B7sv000010DEsd00001852bc03sc*i*, pci:v000010DEd000020BDsv000010DEsd000017F4bc03sc*i*, pci:v000010DEd000020F1sv000010DEsd0000145Fbc03sc*i*, pci:v000010DEd000020F3sv000010DEsd000017A2bc03sc*i*, pci:v000010DEd000020F5sv000010DEsd0000179Abc03sc*i*, pci:v000010DEd000020F6sv000017AAsd0000180Abc03sc*i*, pci:v000010DEd000020FDsv000010DEsd000017F8bc03sc*i*, pci:v000010DEd00002182sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002184sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002187sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002188sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002191sv000017AAsd0000381Ebc03sc*i*, pci:v000010DEd00002192sv0000*sd0000*bc03sc*i*, pci:v000010DEd000021C4sv0000*sd0000*bc03sc*i*, pci:v000010DEd000021D1sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002203sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002204sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002206sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002207sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002208sv0000*sd0000*bc03sc*i*, pci:v000010DEd0000220Asv0000*sd0000*bc03sc*i*, pci:v000010DEd0000220Dsv0000*sd0000*bc03sc*i*, pci:v000010DEd00002216sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002230sv000017AAsd00001459bc03sc*i*, pci:v000010DEd00002231sv000017AAsd0000147Ebc03sc*i*, pci:v000010DEd00002232sv000017AAsd0000163Cbc03sc*i*, pci:v000010DEd00002233sv000017AAsd0000165Abc03sc*i*, pci:v000010DEd00002235sv000010DEsd0000145Abc03sc*i*, pci:v000010DEd00002236sv000010DEsd00001482bc03sc*i*, pci:v000010DEd00002237sv000010DEsd0000152Fbc03sc*i*, pci:v000010DEd00002238sv000010DEsd00001677bc03sc*i*, pci:v000010DEd0000230Esv000010DEsd000020DFbc03sc*i*, pci:v000010DEd00002321sv000010DEsd00001839bc03sc*i*, pci:v000010DEd00002322sv000010DEsd000017A4bc03sc*i*, pci:v000010DEd00002324sv000010DEsd000017A8bc03sc*i*, pci:v000010DEd00002329sv000010DEsd0000198Cbc03sc*i*, pci:v000010DEd0000232Csv000010DEsd00002063bc03sc*i*, pci:v000010DEd00002330sv000010DEsd000016C1bc03sc*i*, pci:v000010DEd00002331sv000010DEsd00001626bc03sc*i*, pci:v000010DEd00002335sv000010DEsd000018BFbc03sc*i*, pci:v000010DEd00002339sv000010DEsd000017FCbc03sc*i*, pci:v000010DEd0000233Asv000010DEsd0000183Abc03sc*i*, pci:v000010DEd0000233Bsv000010DEsd00001996bc03sc*i*, pci:v000010DEd00002342sv000010DEsd00001809bc03sc*i*, pci:v000010DEd00002348sv000010DEsd000018D2bc03sc*i*, pci:v000010DEd00002414sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002420sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002438sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002460sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002482sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002484sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002486sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002487sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002488sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002489sv0000*sd0000*bc03sc*i*, pci:v000010DEd0000248Asv0000*sd0000*bc03sc*i*, pci:v000010DEd0000249Csv00001D05sd00001194bc03sc*i*, pci:v000010DEd0000249Dsv0000*sd0000*bc03sc*i*, pci:v000010DEd000024A0sv00001D05sd00001192bc03sc*i*, pci:v000010DEd000024B0sv000017AAsd000014ADbc03sc*i*, pci:v000010DEd000024B1sv000010DEsd00001658bc03sc*i*, pci:v000010DEd000024B6sv0000*sd0000*bc03sc*i*, pci:v000010DEd000024B7sv0000*sd0000*bc03sc*i*, pci:v000010DEd000024B8sv0000*sd0000*bc03sc*i*, pci:v000010DEd000024B9sv0000*sd0000*bc03sc*i*, pci:v000010DEd000024BAsv0000*sd0000*bc03sc*i*, pci:v000010DEd000024BBsv0000*sd0000*bc03sc*i*, pci:v000010DEd000024C7sv0000*sd0000*bc03sc*i*, pci:v000010DEd000024C9sv0000*sd0000*bc03sc*i*, pci:v000010DEd000024DCsv0000*sd0000*bc03sc*i*, pci:v000010DEd000024DDsv0000*sd0000*bc03sc*i*, pci:v000010DEd000024E0sv0000*sd0000*bc03sc*i*, pci:v000010DEd000024FAsv0000*sd0000*bc03sc*i*, pci:v000010DEd00002503sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002504sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002507sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002508sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002520sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002521sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002523sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002531sv000017AAsd0000151Dbc03sc*i*, pci:v000010DEd00002544sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002560sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002563sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002571sv000017AAsd00001611bc03sc*i*, pci:v000010DEd00002582sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002584sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025A0sv00001D05sd00001196bc03sc*i*, pci:v000010DEd000025A2sv00001D05sd00001195bc03sc*i*, pci:v000010DEd000025A5sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025A6sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025A7sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025A9sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025AAsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025ABsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025ACsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025ADsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025B0sv000017AAsd00001878bc03sc*i*, pci:v000010DEd000025B2sv000017AAsd00001879bc03sc*i*, pci:v000010DEd000025B6sv000010DEsd0000157Ebc03sc*i*, pci:v000010DEd000025B8sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025B9sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025BAsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025BBsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025BCsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025BDsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025E0sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025E2sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025E5sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025ECsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025EDsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025F9sv0000*sd0000*bc03sc*i*, pci:v000010DEd000025FAsv0000*sd0000*bc03sc*i*, pci:v000010DEd000025FBsv0000*sd0000*bc03sc*i*, pci:v000010DEd00002684sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002685sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002689sv0000*sd0000*bc03sc*i*, pci:v000010DEd000026B1sv000017AAsd000016A1bc03sc*i*, pci:v000010DEd000026B2sv000017AAsd000017FAbc03sc*i*, pci:v000010DEd000026B3sv000017AAsd00001934bc03sc*i*, pci:v000010DEd000026B5sv000010DEsd000017DAbc03sc*i*, pci:v000010DEd000026B9sv000010DEsd000018CFbc03sc*i*, pci:v000010DEd000026BAsv000010DEsd00001990bc03sc*i*, pci:v000010DEd00002702sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002704sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002705sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002709sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002717sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002730sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002757sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002770sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002782sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002783sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002786sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002788sv0000*sd0000*bc03sc*i*, pci:v000010DEd000027A0sv0000*sd0000*bc03sc*i*, pci:v000010DEd000027B0sv000017AAsd000016FAbc03sc*i*, pci:v000010DEd000027B1sv000017AAsd0000180Cbc03sc*i*, pci:v000010DEd000027B2sv000017AAsd0000181Bbc03sc*i*, pci:v000010DEd000027B6sv000010DEsd00001933bc03sc*i*, pci:v000010DEd000027B8sv000010DEsd000016EEbc03sc*i*, pci:v000010DEd000027BAsv0000*sd0000*bc03sc*i*, pci:v000010DEd000027BBsv0000*sd0000*bc03sc*i*, pci:v000010DEd000027E0sv0000*sd0000*bc03sc*i*, pci:v000010DEd000027FBsv0000*sd0000*bc03sc*i*, pci:v000010DEd00002803sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002805sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002808sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002820sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002822sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002838sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002860sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002882sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028A0sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028A1sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028A3sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028B0sv000017AAsd00001871bc03sc*i*, pci:v000010DEd000028B8sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028B9sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028BAsv0000*sd0000*bc03sc*i*, pci:v000010DEd000028BBsv0000*sd0000*bc03sc*i*, pci:v000010DEd000028E0sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028E1sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028E3sv0000*sd0000*bc03sc*i*, pci:v000010DEd000028F8sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002901sv000010DEsd000020DAbc03sc*i*, pci:v000010DEd00002909sv000010DEsd000022EBbc03sc*i*, pci:v000010DEd00002941sv000010DEsd000022C4bc03sc*i*, pci:v000010DEd000029BBsv000010DEsd0000207Cbc03sc*i*, pci:v000010DEd00002B85sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002B87sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002B8Csv0000*sd0000*bc03sc*i*, pci:v000010DEd00002BB1sv000017AAsd0000204Bbc03sc*i*, pci:v000010DEd00002BB3sv000017AAsd0000227Abc03sc*i*, pci:v000010DEd00002BB4sv000017AAsd0000204Cbc03sc*i*, pci:v000010DEd00002BB5sv000010DEsd0000220Bbc03sc*i*, pci:v000010DEd00002BB9sv000010DEsd00002279bc03sc*i*, pci:v000010DEd00002BBDsv000017AAsd000023AEbc03sc*i*, pci:v000010DEd00002C02sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C05sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C09sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C18sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C19sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C31sv000017AAsd00002051bc03sc*i*, pci:v000010DEd00002C33sv000017AAsd00002053bc03sc*i*, pci:v000010DEd00002C34sv000017AAsd00002052bc03sc*i*, pci:v000010DEd00002C38sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C39sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C3Asv000010DEsd000021F4bc03sc*i*, pci:v000010DEd00002C58sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C59sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C77sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002C79sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D04sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D05sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D18sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D19sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D30sv000017AAsd00002054bc03sc*i*, pci:v000010DEd00002D39sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D58sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D59sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D79sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D83sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002D98sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002DB8sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002DB9sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002DD8sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002DF9sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002E03sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002E06sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002E12sv000010DEsd000021ECbc03sc*i*, pci:v000010DEd00002E13sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002F04sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002F06sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002F18sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002F38sv0000*sd0000*bc03sc*i*, pci:v000010DEd00002F58sv0000*sd0000*bc03sc*i*, pci:v000010DEd00003182sv000010DEsd000020E6bc03sc*i*, pci:v000010DEd000031C2sv000010DEsd000021F1bc03sc*i*, pci:v000010DEd000031C3sv000010DEsd000023ABbc03sc*i*)
+Prefer-Variant: Open
+Support: LTSB
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-580
+Source: fabric-manager-580
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 40854
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 580.196.07-0ubuntu0.26.10.1
+Replaces: nvidia-fabricmanager
+Provides: nvidia-fabricmanager
+Depends: nvidia-kernel-common-580-server-580.196.07
+Conflicts: nvidia-fabricmanager
+Filename: pool/multiverse/f/fabric-manager-580/nvidia-fabricmanager-580_580.196.07-0ubuntu0.26.10.1_amd64.deb
+Size: 8622438
+SHA512: 45fa9d6b969ad0314479cec5689fbd3cfbf16eb252f16e0e113b293a67821ab1b6c093e21da9d46b71507121d47be9df53dbb4d6705f162acd1aa630b47f9610
+Description: Fabric Manager for NVSwitch based systems.
+Description-md5: 3d49e1346de8fc10beaca066b0eb5df0
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-595
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-fabricmanager-620
+Filename: pool/multiverse/f/fabric-manager-615/nvidia-fabricmanager-595_615.71.09-0ubuntu1.26.10.1_amd64.deb
+Size: 4984
+SHA512: de72ab9606906da4445aaeadb285f626567d7143bcb68037f81ce382d5bda57d591a6aece496854621757b6f42e647ecfd4579b40d2cbf927c5c7f94e453476a
+Description: Fabric Manager for NVSwitch based systems. (transitional package)
+Description-md5: 06ff0a5beaed94dd1612653f803516ef
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-610
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-fabricmanager-620
+Filename: pool/multiverse/f/fabric-manager-615/nvidia-fabricmanager-610_615.71.09-0ubuntu1.26.10.1_amd64.deb
+Size: 4974
+SHA512: ea4d9edfdfe800b6015adc638f304c389b463302f174360ca3d399e77bc2bffb748f52195a37ba31205956eb9a74855054f8a82dc0ef8d8dad47796a905f7afa
+Description: Fabric Manager for NVSwitch based systems. (transitional package)
+Description-md5: 06ff0a5beaed94dd1612653f803516ef
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-615
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-fabricmanager-620
+Filename: pool/multiverse/f/fabric-manager-615/nvidia-fabricmanager-615_615.71.09-0ubuntu1.26.10.1_amd64.deb
+Size: 4974
+SHA512: 8c523c3ac1f954eecf34019be6bb4c445c924d256c5acaf53d2f6703dca525c0c12456cb7442fe400a2ab5d8c25d93088a74811780239e0f03c295dd2f677c1e
+Description: Fabric Manager for NVSwitch based systems. (transitional package)
+Description-md5: 06ff0a5beaed94dd1612653f803516ef
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-620
+Source: fabric-manager-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 36795
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: nvidia-fabricmanager
+Provides: nvidia-fabricmanager
+Depends: nvidia-kernel-common-620-server-620.70.06
+Conflicts: nvidia-fabricmanager
+Filename: pool/multiverse/f/fabric-manager-620/nvidia-fabricmanager-620_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 9697200
+SHA512: 9dc796529380cadaa9af531a0715903175fa8ffb9a87086c38b3f811ede60b5901824b90a5e28c588a6682f381a872d4cd2d10089a386aa0905fc311417d8c0f
+Description: Fabric Manager for NVSwitch based systems.
+Description-md5: 3d49e1346de8fc10beaca066b0eb5df0
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-dev-580
+Source: fabric-manager-580
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 2704
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 580.196.07-0ubuntu0.26.10.1
+Replaces: nvidia-fabricmanager-dev
+Provides: nvidia-fabricmanager-dev
+Depends: nvidia-kernel-common-580-server-580.196.07
+Conflicts: nvidia-fabricmanager-dev
+Filename: pool/multiverse/f/fabric-manager-580/nvidia-fabricmanager-dev-580_580.196.07-0ubuntu0.26.10.1_amd64.deb
+Size: 874346
+SHA512: 1d57a9c0b08d15a43ed89ab31f8d731ebb479cbcfe46fca0c26470dbca2396d8fe448060a33d035586b07b9ee9922117044c7ef7af3dedd890a9eb3153842e60
+Description: Fabric Manager API headers and associated library
+Description-md5: 565605cc6a127d423c88c38e5c2f9a26
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-dev-595
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-fabricmanager-dev-620
+Filename: pool/multiverse/f/fabric-manager-615/nvidia-fabricmanager-dev-595_615.71.09-0ubuntu1.26.10.1_amd64.deb
+Size: 4992
+SHA512: 4d7fa075920d06ae2ac9990bcbe1058a03be2d783b7128d5d0f70ccf9e4b6534ed973fe238d181746db5530136ad078fc9fcde04440d0bd6a6744bd1ca2d7b42
+Description: Fabric Manager API headers and associated library (transitional package)
+Description-md5: 6d784138f631bec423b38a723527202b
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-dev-610
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-fabricmanager-dev-620
+Filename: pool/multiverse/f/fabric-manager-615/nvidia-fabricmanager-dev-610_615.71.09-0ubuntu1.26.10.1_amd64.deb
+Size: 4994
+SHA512: 7b63abc7b5ed50553fd9f32a49d94045966e7bfc090e0518f299afd4d6c6c9d0659cff1f079444936d9b0a36a24937a88b230c55ad979a81e271f00dcca73eab
+Description: Fabric Manager API headers and associated library (transitional package)
+Description-md5: 6d784138f631bec423b38a723527202b
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-dev-615
+Source: fabric-manager-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-fabricmanager-dev-620
+Filename: pool/multiverse/f/fabric-manager-615/nvidia-fabricmanager-dev-615_615.71.09-0ubuntu1.26.10.1_amd64.deb
+Size: 4986
+SHA512: 587e080e0b784388da7ab45934a0df12eabfce57658514bd48526297c5c74538de6e6378aee192749a7b996898a7df5dd95fd9899515fe1679b22574b199622e
+Description: Fabric Manager API headers and associated library (transitional package)
+Description-md5: 6d784138f631bec423b38a723527202b
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-fabricmanager-dev-620
+Source: fabric-manager-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 4517
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: nvidia-fabricmanager-dev
+Provides: nvidia-fabricmanager-dev
+Depends: nvidia-kernel-common-620-server-620.70.06
+Conflicts: nvidia-fabricmanager-dev
+Filename: pool/multiverse/f/fabric-manager-620/nvidia-fabricmanager-dev-620_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 1290226
+SHA512: 1db615af6f4cbd13b2ef7fc567e0de8825efbc851d8240ca8ce16a015bd98dbb494f583a1ed58e1af76a39f5b8db704b85a47915d3fa5a34f3b0dfbf0e55985f
+Description: Fabric Manager API headers and associated library
+Description-md5: 565605cc6a127d423c88c38e5c2f9a26
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-firmware-620-620.73.04
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 101256
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Replaces: nvidia-firmware-620-server-620.73.04
+Breaks: nvidia-firmware-620-server-620.73.04
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/nvidia-firmware-620-620.73.04_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 62964564
+SHA512: 585129fcb17f9d8b8ffd43a7af325b43f8f87ad6e3f8d3946eed8c37a47aaef30b784f1650720a770dae44e50fbe3fade3a88d68859bc5670e1a5a3250f3fc9c
+Homepage: http://www.nvidia.com
+Description: Firmware files used by the kernel module
+Description-md5: a9f4cc74ba3faebf0cac0795ed2434bf
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-firmware-620-server-620.70.06
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 101236
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: nvidia-firmware-620-620.70.06
+Breaks: nvidia-firmware-620-620.70.06
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/nvidia-firmware-620-server-620.70.06_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 62950276
+SHA512: d588b95d1bcb64abeef6373c8bfffb2fb79a9195590abbd51a5c59d16bd5bcc9cee7fc047fa886c580c872cb24f72a2bd638c885b379cb4b6c96c2edcdfbe44f
+Homepage: http://www.nvidia.com
+Description: Firmware files used by the kernel module
+Description-md5: a9f4cc74ba3faebf0cac0795ed2434bf
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-headless-620
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/oldlibs
+Installed-Size: 37
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Depends: nvidia-headless-620-open
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/nvidia-headless-620_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 12464
+SHA512: 130bf405ca09c8c8f51edf4fbcb6debb111faf522ca28dc8299185bd7cb1fb87cdf19de8a2062c101ed7c11e071750d80b5f8d244aed8c6913eb721ca9599635
+Homepage: http://www.nvidia.com
+Description: NVIDIA headless metapackage (transitional package)
+Description-md5: 651f424e5942d7515ce3f42db92f3e53
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-headless-620-open
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 37
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Replaces: nvidia-headless
+Provides: nvidia-headless
+Depends: nvidia-headless-no-dkms-620-open, nvidia-dkms-620-open
+Conflicts: nvidia-headless
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/nvidia-headless-620-open_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 12616
+SHA512: 4d949245af70e285f50200f14015f8811b751cc252d1daf284992195ba0310fbc01af2ca7b10af06fb09cf9f83c6356ec668b8d1f3d1168b087ca28db7e7fb96
+Homepage: http://www.nvidia.com
+Description: NVIDIA headless metapackage (open kernel module)
+Description-md5: f1d07c470113c3e77e6b6a2a47773ada
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-headless-620-server
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/oldlibs
+Installed-Size: 37
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Depends: nvidia-headless-620-server-open
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/nvidia-headless-620-server_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 12636
+SHA512: 8380e97b0b37b4fdf68390a33e888f3b1623532022a6d5a7e995d13a6d8e43db18bf6b7a31330990bd6400308cbefebad8ea3c0153d8cce50488dd954e6b8b75
+Homepage: http://www.nvidia.com
+Description: NVIDIA headless metapackage (transitional package)
+Description-md5: 651f424e5942d7515ce3f42db92f3e53
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-headless-620-server-open
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 37
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: nvidia-headless
+Provides: nvidia-headless
+Depends: nvidia-headless-no-dkms-620-server-open, nvidia-dkms-620-server-open
+Conflicts: nvidia-headless
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/nvidia-headless-620-server-open_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 12776
+SHA512: 6a4f5bb3bb2bf75041f9e1d89b1215553e80d8a1006edd1a7c7c8630bf5f14e65692692239ea36936ed78360b29ac58fa7ee28c53aa1793599873a8f66219282
+Homepage: http://www.nvidia.com
+Description: NVIDIA headless metapackage (open kernel module)
+Description-md5: 84546255af10e2492d72a38d153a84ac
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-headless-no-dkms-620
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/oldlibs
+Installed-Size: 37
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Depends: nvidia-headless-no-dkms-620-open
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/nvidia-headless-no-dkms-620_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 12486
+SHA512: f76ff4ac9aa6004c2b252fba49090b97bae40eda9f55a40da7dcf69ce83d6b57d1f7415abc9174e97ee560b0484d6427df0459e74c01e07296bb30ec48f1cb3b
+Homepage: http://www.nvidia.com
+Description: NVIDIA headless metapackage - no DKMS (transitional package)
+Description-md5: e3be17826869cdcc66eb993b2766e442
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-headless-no-dkms-620-open
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 37
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Depends: nvidia-kernel-common-620 (<= 620.73.04-1), nvidia-kernel-common-620 (>= 620.73.04), nvidia-kernel-source-620-open (= 620.73.04-0ubuntu0.26.10.1), libnvidia-compute-620 (= 620.73.04-0ubuntu0.26.10.1), nvidia-compute-utils-620 (= 620.73.04-0ubuntu0.26.10.1), libnvidia-cfg1-620 (= 620.73.04-0ubuntu0.26.10.1)
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/nvidia-headless-no-dkms-620-open_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 12696
+SHA512: 45a7393256c3b5b03b4054349cf6ca929f023c6fefdc91ad9fd7cdcdd74e3023312e3fd6305b5c379898099ddd0fd3ea37500d8b542f42b94745e12599ab5b01
+Homepage: http://www.nvidia.com
+Description: NVIDIA headless metapackage - no DKMS (open kernel module)
+Description-md5: c67cb26c12c62df8a68bf0956c5e874b
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-headless-no-dkms-620-server
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/oldlibs
+Installed-Size: 37
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Depends: nvidia-headless-no-dkms-620-server-open
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/nvidia-headless-no-dkms-620-server_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 12644
+SHA512: baf3e710b5e4422c8f69dcc8fa3023c3eb1ea6afa77cb64f39cea9526dd54c02b3a838c9214f64d978c3e3c15384d96c14289796e45357b78519a7d3d683c49c
+Homepage: http://www.nvidia.com
+Description: NVIDIA headless metapackage - no DKMS (transitional package)
+Description-md5: e3be17826869cdcc66eb993b2766e442
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-headless-no-dkms-620-server-open
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 37
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Depends: nvidia-kernel-common-620-server (<= 620.70.06-1), nvidia-kernel-common-620-server (>= 620.70.06), nvidia-kernel-source-620-server-open (= 620.70.06-0ubuntu0.26.10.1), libnvidia-compute-620-server (= 620.70.06-0ubuntu0.26.10.1), nvidia-compute-utils-620-server (= 620.70.06-0ubuntu0.26.10.1), libnvidia-cfg1-620-server (= 620.70.06-0ubuntu0.26.10.1)
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/nvidia-headless-no-dkms-620-server-open_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 12870
+SHA512: 26dcd5130f9b35fc74e6b2a201eef650b026959206df8ddd42ebe2a1201e16e0b0176ec70b8a5aeb19739ebc689fbfed496484742fde431a37c21371f33135ae
+Homepage: http://www.nvidia.com
+Description: NVIDIA headless metapackage - no DKMS (open kernel module)
+Description-md5: 5bcbca435da798cb7f9c7b07f7a12940
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-imex-580
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 26329
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 580.196.07-0ubuntu0.26.10.1
+Replaces: nvidia-imex
+Provides: nvidia-imex
+Depends: nvidia-kernel-common-580-server-580.196.07
+Conflicts: nvidia-imex
+Filename: pool/multiverse/n/nvidia-imex-580/nvidia-imex-580_580.196.07-0ubuntu0.26.10.1_amd64.deb
+Size: 8603664
+SHA512: 0d02eed363c997bbac527e16a6daf866890c88c3981ce2d550c0afa45ce2296b4bf2e28b34416b101060f8f75b46f9c65cfeb1c4197898c0769d84237cbe1463
+Description: IMEX Manager for NVIDIA based systems.
+Description-md5: f7a765b2a95d4cabcc9695466d5f6cc8
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-imex-595
+Source: nvidia-imex-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-imex-620
+Filename: pool/multiverse/n/nvidia-imex-615/nvidia-imex-595_615.71.09-0ubuntu1.26.10.1_amd64.deb
+Size: 4928
+SHA512: de7be43ad0e687185cebdbf1d76646881c542f6f6dc58c8980de7bd4a1e6d1d1b99b801f86e87ef1eb47e1199fe05be872d24bd698369d4b0f4b528c353a9701
+Description: IMEX Manager for NVIDIA based systems. (transitional package)
+Description-md5: 5edc4eb81e1b8d724aaa4aa104bd6e9b
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-imex-610
+Source: nvidia-imex-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-imex-620
+Filename: pool/multiverse/n/nvidia-imex-615/nvidia-imex-610_615.71.09-0ubuntu1.26.10.1_amd64.deb
+Size: 4926
+SHA512: 6d03f4c6b27fada64b0e58f5d8545b170b5dc9f56bd525301820e5899edc7092d124433a5149eba53a1440ab180d8159d485d4106f3fa4e47a13c6f9008f7ed1
+Description: IMEX Manager for NVIDIA based systems. (transitional package)
+Description-md5: 5edc4eb81e1b8d724aaa4aa104bd6e9b
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-imex-615
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 16
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 615.71.09-0ubuntu1.26.10.1
+Depends: nvidia-imex-620
+Filename: pool/multiverse/n/nvidia-imex-615/nvidia-imex-615_615.71.09-0ubuntu1.26.10.1_amd64.deb
+Size: 4920
+SHA512: 5e1b11c978e25fd3ae98f0ba8d5565dcdf6b4ff29f2666d2ed9a0714b47ccac00eb066d3e16d38c27ff75b83b2d45822c25a8a9083920492efe507d3cfcf1fc4
+Description: IMEX Manager for NVIDIA based systems. (transitional package)
+Description-md5: 5edc4eb81e1b8d724aaa4aa104bd6e9b
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-imex-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 46101
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: nvidia-imex
+Provides: nvidia-imex
+Depends: nvidia-kernel-common-620-server-620.70.06
+Conflicts: nvidia-imex
+Filename: pool/multiverse/n/nvidia-imex-620/nvidia-imex-620_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 12883872
+SHA512: f8dcf43d4521c8d13811f2450e94e0cb7f029afb08b3612b439985974e8b7f37f53b8883cd6543e005b4acbb5ee0c6ea5ab0ccc94fbf7684ce85f065a6f8f251
+Description: IMEX Manager for NVIDIA based systems.
+Description-md5: f7a765b2a95d4cabcc9695466d5f6cc8
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-kernel-common-620
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 6266
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Replaces: nvidia-kernel-common
+Provides: nvidia-kernel-common, nvidia-kernel-common-620-620.73.04
+Depends: libc6 (>= 2.38), libpciaccess0 (>= 0.10.7), nvidia-firmware-620-620.73.04
+Conflicts: nvidia-kernel-common
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/nvidia-kernel-common-620_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 1315746
+SHA512: f00ad15b215dbc42322181756b869fb00e2c4e14d5cee6a7f9868e7217726a3a29132bd1b4caae267ca05f7ce9943804c13663386f33fb5ba08d0a2049f4fa0b
+Homepage: http://www.nvidia.com
+Description: Shared files used with the kernel module
+Description-md5: caa64a2a10d329a0475baf9ebcdb40d5
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-kernel-common-620-server
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 6272
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: nvidia-kernel-common
+Provides: nvidia-kernel-common, nvidia-kernel-common-620-server-620.70.06
+Depends: libc6 (>= 2.38), libpciaccess0 (>= 0.10.7), nvidia-firmware-620-server-620.70.06
+Conflicts: nvidia-kernel-common
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/nvidia-kernel-common-620-server_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 1320502
+SHA512: e39f1a61f17bc8fa1c17ddc13956ba9a028dec66762e534522d196e756f18545fee4b2aa4566824615e19b63a7a7471d51b355556c6e16dd0ce18df25c173090
+Homepage: http://www.nvidia.com
+Description: Shared files used with the kernel module
+Description-md5: caa64a2a10d329a0475baf9ebcdb40d5
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-kernel-source-620
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/oldlibs
+Installed-Size: 37
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Depends: nvidia-kernel-source-620-open
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/nvidia-kernel-source-620_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 12480
+SHA512: b9c296384115b12515b4803f53d39b3b5bda7953a0525a86ccc7d56694c268db019e4a167ab4cee85a2e7e7f6c0db508da7672f356dac5cba8a769cfa2f804b3
+Homepage: http://www.nvidia.com
+Description: NVIDIA kernel source package (transitional package)
+Description-md5: 2132505fc22258d2624a002c6d62a46e
+Multi-Arch: foreign
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-kernel-source-620-open
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 32016
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Replaces: nvidia-kernel-source
+Provides: nvidia-kernel-source
+Conflicts: nvidia-kernel-source
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/nvidia-kernel-source-620-open_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 9193106
+SHA512: 0d19672925d5e44ca8c6b9d7328b8a92fd2d247c32a55253a2f52ba68c9f3760418fdecf671e3ce6c496cf722337bde4760cb497c1498916842ede1ab4b28816
+Homepage: http://www.nvidia.com
+Description: NVIDIA kernel source package
+Description-md5: 2694f1253ed6bd4cfbccf1e22ec25a3d
+Multi-Arch: foreign
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-kernel-source-620-server
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/oldlibs
+Installed-Size: 37
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Depends: nvidia-kernel-source-620-server-open
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/nvidia-kernel-source-620-server_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 12642
+SHA512: b22a6a372f6cd1d4862602938e4165ea2749fe0b34de7d468dcb8b336c1b47551ea38ea12627095b60218d2b3c06d553581f7122183a448fda6a5425d0527366
+Homepage: http://www.nvidia.com
+Description: NVIDIA kernel source package (transitional package)
+Description-md5: 2132505fc22258d2624a002c6d62a46e
+Multi-Arch: foreign
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-kernel-source-620-server-open
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 32002
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: nvidia-kernel-source
+Provides: nvidia-kernel-source
+Conflicts: nvidia-kernel-source
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/nvidia-kernel-source-620-server-open_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 9184874
+SHA512: 7ae4caf18171d5ba77a459f1c7b9ec4ac21e941d96a1c86636d0a58d93c08412608d0f99569b2183e47cccf3d2a48abbdb547139949119c40eeef2c00618867b
+Homepage: http://www.nvidia.com
+Description: NVIDIA kernel source package
+Description-md5: 2694f1253ed6bd4cfbccf1e22ec25a3d
+Multi-Arch: foreign
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-utils-620
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 1931
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Replaces: nvidia-smi, nvidia-utils
+Suggests: nvidia-driver-620
+Provides: nvidia-smi, nvidia-utils
+Depends: nvidia-kernel-common-620-620.73.04, libc6 (>= 2.34), libnvidia-compute-620 (>= 620.73.04)
+Conflicts: nvidia-smi, nvidia-utils
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/nvidia-utils-620_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 674090
+SHA512: 544b205b810b72c8505b937d7940583dd23b9c662168c332e3f63ba0fc557d59e35e122b277df3deb6bc5e453127c3f1b290fbd168d4067c64b35ab0a472952f
+Homepage: http://www.nvidia.com
+Description: NVIDIA driver support binaries
+Description-md5: d81f3aa17f8585f803913263abcf99e2
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: nvidia-utils-620-server
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/libs
+Installed-Size: 1931
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: nvidia-smi, nvidia-utils
+Suggests: nvidia-driver-620-server
+Provides: nvidia-smi, nvidia-utils
+Depends: nvidia-kernel-common-620-server-620.70.06, libc6 (>= 2.34), libnvidia-compute-620-server (>= 620.70.06)
+Conflicts: nvidia-smi, nvidia-utils
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/nvidia-utils-620-server_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 674298
+SHA512: c9b18b5d43026f6b71abc43cf62ff78c07e881415eed7de1202f5163422476e05cab678d948c82a607dbf8bea803f31309941df739ea8324bcb3b515dbbfcc03
+Homepage: http://www.nvidia.com
+Description: NVIDIA Server Driver support binaries
+Description-md5: 4e4bcf98bdc87ac5b44ccdaec6901913
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: xserver-xorg-video-nvidia-620
+Source: nvidia-graphics-drivers-620
+Priority: optional
+Section: multiverse/x11
+Installed-Size: 3591
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.73.04-0ubuntu0.26.10.1
+Replaces: nvidia-driver-binary, xorg-driver-binary
+Provides: nvidia-driver-binary, xorg-driver-binary, xorg-driver-video
+Depends: libnvidia-cfg1-620 (= 620.73.04-0ubuntu0.26.10.1), xorg-video-abi-25 | xorg-video-abi-24 | xorg-video-abi-23 | xorg-video-abi-20 | xorg-video-abi-19 | xorg-video-abi-18 | xorg-video-abi-15 | xorg-video-abi-14 | xorg-video-abi-13 | xorg-video-abi-12 | xorg-video-abi-11 | xorg-video-abi-10 | xorg-video-abi-8 | xorg-video-abi-6.0, xserver-xorg-core (>= 2:1.19.6-1ubuntu2~), libc6 (>= 2.34)
+Conflicts: nvidia-driver-binary, xorg-driver-binary
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620/xserver-xorg-video-nvidia-620_620.73.04-0ubuntu0.26.10.1_amd64.deb
+Size: 1202036
+SHA512: eac06c7301779dc9afde7d6a2af0bd76738fb583a2e93bf6a7d08ea6daaddaaa1358bdbfc8e8d1d2ca03d95a021f59795dcd2b521e6c72a4068d4a79cafbbb0f
+Homepage: http://www.nvidia.com
+Description: NVIDIA binary Xorg driver
+Description-md5: 2a123bf4b94b1b3d571b2d71a06238f7
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: xserver-xorg-video-nvidia-620-server
+Source: nvidia-graphics-drivers-620-server
+Priority: optional
+Section: multiverse/x11
+Installed-Size: 3591
+Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 620.70.06-0ubuntu0.26.10.1
+Replaces: nvidia-driver-binary, xorg-driver-binary
+Provides: nvidia-driver-binary, xorg-driver-binary, xorg-driver-video
+Depends: libnvidia-cfg1-620-server (= 620.70.06-0ubuntu0.26.10.1), xorg-video-abi-25 | xorg-video-abi-24 | xorg-video-abi-23 | xorg-video-abi-20 | xorg-video-abi-19 | xorg-video-abi-18 | xorg-video-abi-15 | xorg-video-abi-14 | xorg-video-abi-13 | xorg-video-abi-12 | xorg-video-abi-11 | xorg-video-abi-10 | xorg-video-abi-8 | xorg-video-abi-6.0, xserver-xorg-core (>= 2:1.19.6-1ubuntu2~), libc6 (>= 2.34)
+Conflicts: nvidia-driver-binary, xorg-driver-binary
+Filename: pool/multiverse/n/nvidia-graphics-drivers-620-server/xserver-xorg-video-nvidia-620-server_620.70.06-0ubuntu0.26.10.1_amd64.deb
+Size: 1202150
+SHA512: 5a66616cd265c58afadf5dc03714aec7a8708e84127c109d11e3476f1de0d01a467ce69074c4e7934bd5a696f8a986bdac527a150200bb2167f2fb5be4692fb6
+Homepage: http://www.nvidia.com
+Description: NVIDIA binary Xorg driver
+Description-md5: 7f9b7c62f46a530f380eda8af7942465
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
