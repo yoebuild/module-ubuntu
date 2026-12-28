@@ -3232,11 +3232,11 @@ Section: universe/admin
 Installed-Size: 32
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: all
-Version: 1.9.17p2-7ubuntu5.1
+Version: 1.9.17p2-7ubuntu5.2
 Depends: sudo-common
-Filename: pool/universe/s/sudo/libnss-sudo_1.9.17p2-7ubuntu5.1_all.deb
-Size: 12882
-SHA512: 37b2f830872220cae4b36e527a61ab1acebd950304c05e6dc4f8a987faf1fda4b763b0ed319085405861aa1346f35ca02ea1eaa6e8eb22cdcc8036b4fc4b8b7e
+Filename: pool/universe/s/sudo/libnss-sudo_1.9.17p2-7ubuntu5.2_all.deb
+Size: 13126
+SHA512: 59d856a2ff5d701345fe47b393adf10c846e575546b823ed48c5948483e6a87ddf64ec4af77189c72df7f7e166208751a2f41e61697134956aa0b128bbf88393
 Homepage: https://www.sudo.ws/
 Description: Transitional Package - libnss-sudo has been removed
 Description-md5: 2cc9144ccc4579770f6edd178d590425

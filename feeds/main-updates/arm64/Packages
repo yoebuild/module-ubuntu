@@ -32297,16 +32297,16 @@ Section: admin
 Installed-Size: 3832
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 1.9.17p2-7ubuntu5.1
+Version: 1.9.17p2-7ubuntu5.2
 Recommends: sudo-rs
 Replaces: sudo-ldap (<< 1.9.17p2-1exp1)
 Depends: libpam-modules, libapparmor1 (>= 2.7.0~beta1+bzr1772), libaudit1 (>= 1:2.2.1), libc6 (>= 2.42), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), libssl4 (>= 4.0.0), zlib1g (>= 1:1.2.0.2)
 Conflicts: sudo-ldap
 Pre-Depends: sudo-common
 Breaks: sudo-ldap (<< 1.9.17p2-1exp1)
-Filename: pool/main/s/sudo/sudo_1.9.17p2-7ubuntu5.1_arm64.deb
-Size: 932556
-SHA512: f7ea8850e59fc7af0056f55f23435f9ece0d0858534316368472c5b8c208303f773b3512fcdf01abb0b3b9d8ef674bcf28e0b5dd48e3530039ed6f944aa25e3b
+Filename: pool/main/s/sudo/sudo_1.9.17p2-7ubuntu5.2_arm64.deb
+Size: 933192
+SHA512: 4e3588c19eb37a075ca678ef2bcdb5e31188bf4c9dcec3629fe20dc19ad2a3a99f2285a5406efaaac349a92df8e4be1f75684a42f168232fcd172796846e8668
 Homepage: https://www.sudo.ws/
 Description: Provide limited super user privileges to specific users
 Description-md5: b73cb2c4db765dbce361c075c621f47b
