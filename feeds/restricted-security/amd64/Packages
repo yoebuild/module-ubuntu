@@ -2161,6 +2161,23 @@ Description-md5: ab42b0f2dc233bda856587d0f3a2c00b
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-modules-nvidia-580-7.3.0-23-generic
+Source: linux-restricted-modules
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 31
+Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 7.3.0-23.23
+Depends: debconf (>= 0.5) | debconf-2.0, linux-image-7.3.0-23-generic | linux-image-unsigned-7.3.0-23-generic, linux-signatures-nvidia-7.3.0-23-generic (= 7.3.0-23.23), linux-objects-nvidia-580-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580 (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-7.3.0-23-generic_7.3.0-23.23_amd64.deb
+Size: 7048
+SHA512: 00563b926bd6a7057c1989709eac402823e377f3dc43c6b6e20c6c165bceb95e433c9a2b182e0baabaf6de342b02f611dcc35bd40146dd36478320da1b77c062
+Description: Linux kernel nvidia modules for version 7.3.0-23
+Description-md5: 8a634167e0a57dc05b97273d3de6e77a
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-modules-nvidia-580-aws
 Source: linux-restricted-modules-aws
 Priority: optional
@@ -2312,12 +2329,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-580 (= 580.196.07-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-580 (>= 580.196.07)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-generic_7.3.0-15.15_amd64.deb
+Depends: linux-modules-nvidia-580-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580 (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-generic_7.3.0-23.23_amd64.deb
 Size: 5368
-SHA512: 782f5f4735ff8914c3f4aad9de2d38aefc1a960bf9085a974dedf99806934c70bab0427842583ee52a7af8d2b3358995fd4e31e73460bd555964d795b3ed3043
+SHA512: cc39aa29e1d7266dc0d4f186dc8e2b8bb17830d6d251d821b3ccb07bdf3639db75c132c16e54ef34885ca66684b3cba2b3acb1842658e306114e009ffdb4a3de
 Description: Extra drivers for nvidia-580 for the generic flavour
 Description-md5: 23d6aa4502cd184862594145ba7b0a28
 Origin: Ubuntu
@@ -2330,12 +2347,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-580 (= 580.196.07-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-580 (>= 580.196.07)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-generic-7.3_7.3.0-15.15_amd64.deb
+Depends: linux-modules-nvidia-580-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580 (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-generic-7.3_7.3.0-23.23_amd64.deb
 Size: 5372
-SHA512: 666ebfd5905837ceb782d89b082f1de7cfb7a474adad2e706a6aa631b7dc410d215aaf5e72ef80eb9519cebc174d84cfc2f901c8917b7a6fa1d2a7be0fcfa6a7
+SHA512: 35c0e636a5668e4556a59f10561ff41bebf16f79a455c2e1d50fdad14402282e288d3ca5017820cb3846c9364e3aca2c2454b331835e0dbfca68d5c77943dc20
 Description: Extra drivers for nvidia-580 for the generic-7.3 flavour
 Description-md5: eaddc555fedbb05916eea3ac633702c3
 Origin: Ubuntu
@@ -2348,11 +2365,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-580-generic-hwe-26.04
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-generic-hwe-24.04_7.3.0-15.15_amd64.deb
-Size: 5294
-SHA512: e01da38434c31fd24927076642ee042dac281e954c863325e1beaa628d40f69fac533e30dc551c7a5dbcb57f2b4f099e3bae458bbc1d0d0a96c1017a07a6a27a
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-generic-hwe-24.04_7.3.0-23.23_amd64.deb
+Size: 5296
+SHA512: 84a5d774d384753a428a81abeb07c63d50065aff39245691a5ca3718f830151ac9043159f51276622e93977d4b350f2b13616795a72381e43bd051f0cb50c91e
 Description: Extra drivers for nvidia-580-generic-hwe-24.04 (dummy transitional package)
 Description-md5: 992f8e27f5b7030e37fb798de760cf4f
 Origin: Ubuntu
@@ -2365,11 +2382,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-580-generic-hwe-26.04
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-generic-hwe-24.04-edge_7.3.0-15.15_amd64.deb
-Size: 5302
-SHA512: 84c4ce638f73634929a748091bb9fba112f1cc4bf8d8b75d8498e4367760afc9fbf6b01e7898d9d691cb95fdf5ce30583ee615a2701dfa77db30429aa0d22d74
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-generic-hwe-24.04-edge_7.3.0-23.23_amd64.deb
+Size: 5296
+SHA512: 78ae00f673239e970cef9e89d6a96f120c4e515bc969d83a3c5be6de60e0729bbb0d675b3f1f94c3b59827075e198c6300166aae34cd7cbbc0e74b994f27bd11
 Description: Extra drivers for nvidia-580-generic-hwe-24.04-edge (dummy transitional package)
 Description-md5: 15f0078cb6ecda86b120329686ae5c3e
 Origin: Ubuntu
@@ -2382,12 +2399,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-580 (= 580.196.07-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-580 (>= 580.196.07)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-generic-hwe-26.04_7.3.0-15.15_amd64.deb
+Depends: linux-modules-nvidia-580-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580 (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-generic-hwe-26.04_7.3.0-23.23_amd64.deb
 Size: 5388
-SHA512: 2d54b1016d1a49d4bb6a57029c45a324bd679b478dd6d4b287ecc5d0f02a8779507bb25bb87684d2f48545f920c31afcbf118bc7b2a6b63e364d822ce07bc0b6
+SHA512: 171fc66194f1825ddff3e7e9c41af2c84c7bae50e489c6497523ceef8b6fef42b3db99501650b05449e1b86d929a137ce149bff340d6ecb8daa5a94da2385737
 Description: Extra drivers for nvidia-580 for the generic-hwe-26.04 flavour
 Description-md5: a6f3f348482e2a6bac9eaf32b0f6654c
 Origin: Ubuntu
@@ -2400,12 +2417,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-580 (= 580.196.07-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-580 (>= 580.196.07)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-generic-hwe-26.04-edge_7.3.0-15.15_amd64.deb
-Size: 5392
-SHA512: cdd1bb8ffee8ad997cec510047102ce63d4e00e916a8f3feeca13d54111bc202b35fe70a017122470c1ab9d86cdb0d74b938ed93f79c09b7520d0ffdd7b69c41
+Depends: linux-modules-nvidia-580-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580 (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-generic-hwe-26.04-edge_7.3.0-23.23_amd64.deb
+Size: 5398
+SHA512: 8e1b60985c68876d10603976209de924f7d12b80deb3dbeeddfe4e8078425fecb77b901c7b162714a903ff1d5444b0934e78046b93ecebc26be27335f74db4af
 Description: Extra drivers for nvidia-580 for the generic-hwe-26.04-edge flavour
 Description-md5: 45aaf3489689a3c380884ed6f233a7be
 Origin: Ubuntu
@@ -2418,11 +2435,11 @@ Section: restricted/oldlibs
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-580-generic-hwe-26.04
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-oem-24.04_7.3.0-15.15_amd64.deb
-Size: 5304
-SHA512: cd8252c776cc33c9dcb047036277e58f9e4cd84ad540d2905be372faaaa97ced16d1ae484ecbf79cc881b5e96e17ec4a80def2ec772e38ffbad1535491d655f4
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-oem-24.04_7.3.0-23.23_amd64.deb
+Size: 5306
+SHA512: 512893bd3861dade59665f8d37f20f5181c09b2b8d0ef9675af894cc06f9cc7b58a3aa7dec2ee8bc8bb63235f3de10f9c2a8764ac03dbe0088364a0991073bcd
 Description: Extra drivers for nvidia-580-oem-24.04 (dummy transitional package)
 Description-md5: 4883face64077c65c9b8410a0987e0d5
 Origin: Ubuntu
@@ -2435,11 +2452,11 @@ Section: restricted/oldlibs
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-580-generic-hwe-26.04
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-oem-24.04d_7.3.0-15.15_amd64.deb
-Size: 5310
-SHA512: 2ccce879d90aa239db70df357ef65af4a27993b64eac850895e90912aecc714f6faf2a7c8050ae3dc8418b45657c4b20a5c84f78e7c0e084861b587d38175816
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-oem-24.04d_7.3.0-23.23_amd64.deb
+Size: 5306
+SHA512: 79b95a5193222cdf33cf0bc6ec6b95f3f8ae2fcb2868c761655b865a13c7cff85be989f43bbb4af4097e1d24df77edaeb4caab8bdbb7707e28ba5226ad71538e
 Description: Extra drivers for nvidia-580-oem-24.04d (dummy transitional package)
 Description-md5: 7080e207cba6521952df093ef5a21300
 Origin: Ubuntu
@@ -2751,6 +2768,24 @@ Built-Using: nvidia-dkms-580-open (= 580.196.07-0ubuntu0.26.10.1)
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-modules-nvidia-580-open-7.3.0-23-generic
+Source: linux-restricted-signatures
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 25081
+Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 7.3.0-23.23
+Depends: linux-image-7.3.0-23-generic | linux-image-unsigned-7.3.0-23-generic, nvidia-kernel-common-580 (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-signatures/linux-modules-nvidia-580-open-7.3.0-23-generic_7.3.0-23.23_amd64.deb
+Size: 7971650
+SHA512: e200d4a8daaf69c67232a0bbb83417d5533306d21d3bb60a7e8b8c8fe42255dc7c61eff955f81078df4a5bf9292e1296d2706cc376a44d22862619759bcbd351
+Description: Linux kernel nvidia modules for version 7.3.0-23
+Description-md5: 30ef483096e7dfdef21761c04540c205
+Built-Using: nvidia-dkms-580-open (= 580.196.07-0ubuntu0.26.10.1)
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-modules-nvidia-580-open-aws
 Source: linux-restricted-modules-aws
 Priority: optional
@@ -2902,12 +2937,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-580-open (= 580.196.07-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-open-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-580 (>= 580.196.07)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-generic_7.3.0-15.15_amd64.deb
-Size: 6280
-SHA512: 78ee8bed3412c44e51b5e3908d0c1166d560a2f1485c1beade089585972cda6ac04d05c1500096ac3b59462f67e677545af7ca4bc968f3eb366cd48174f3715f
+Depends: linux-modules-nvidia-580-open-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580 (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-generic_7.3.0-23.23_amd64.deb
+Size: 6296
+SHA512: 1ca46050b751365b3fb19f6a1a0f447cffa0c6c3cb6397147a3d8f7933fca1436f4912c680aaae0368e5b97a98a546869e64e08f6223390f91c4d90f7a7a2eb6
 Description: Extra drivers for nvidia-580-open for the generic flavour
 Description-md5: 5a3c756a35235844f004db185525769f
 Origin: Ubuntu
@@ -2920,12 +2955,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-580-open (= 580.196.07-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-open-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-580 (>= 580.196.07)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-generic-7.3_7.3.0-15.15_amd64.deb
-Size: 6304
-SHA512: b497e29d148ff6908134c11a3667ee8a138c8cf86c3b65e741161c0a1ff12b03368440fad4532afcb5705e1fbe4c3430b43f74e5d96430c45d90a4c867fe6970
+Depends: linux-modules-nvidia-580-open-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580 (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-generic-7.3_7.3.0-23.23_amd64.deb
+Size: 6310
+SHA512: 8867934555d6a7bb0e2a3e59b716de6b1a3297b8b89bcb256ea6f8d83784ff1df9d6560d2d7d0b353ddc08b3a398a3ea83fb812d69ae9765b784512a7d3d1e08
 Description: Extra drivers for nvidia-580-open for the generic-7.3 flavour
 Description-md5: 542c007ff37b0444d6b78cf1915e8a05
 Origin: Ubuntu
@@ -2938,11 +2973,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-580-open-generic-hwe-26.04
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-generic-hwe-24.04_7.3.0-15.15_amd64.deb
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-generic-hwe-24.04_7.3.0-23.23_amd64.deb
 Size: 5296
-SHA512: e3186e3d853d09092316e6cfa24a449e741b16aac881f890cd1309cc1feadb0cf9aee77de284f5d13ec7a9227ced1ed1310dad1a8fca5e8a339aa65cab1e237f
+SHA512: c568f6374eb426ade56db993040fd7c20149611aea60b36583e6cbebfe825a44f79acaabb691e1e2978801e37555d394474cfc42070cfeeab9a472a79853eb37
 Description: Extra drivers for nvidia-580-open-generic-hwe-24.04 (dummy transitional package)
 Description-md5: a28630cdb7cb0e095479bae24e0209ed
 Origin: Ubuntu
@@ -2955,11 +2990,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-580-open-generic-hwe-26.04
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-generic-hwe-24.04-edge_7.3.0-15.15_amd64.deb
-Size: 5304
-SHA512: ba6c88d17fcd210ded4735536d3b2b6ed9f5d5be8872e5c0428322355551b98a38ca4ac265ce4f3edce28d68a75e7e1a2853a6da80291b71c08d0a3fbcdb9123
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-generic-hwe-24.04-edge_7.3.0-23.23_amd64.deb
+Size: 5308
+SHA512: e154f34ee7632341527ddee4c1cca483760e06239538572dcd7e12c78f04e09a436f08dd29a05f134b937e6634bee9a886ca1592418ad8e81552595f4026adf5
 Description: Extra drivers for nvidia-580-open-generic-hwe-24.04-edge (dummy transitional package)
 Description-md5: 8dfdb691e687ad63203792aaa94a66f2
 Origin: Ubuntu
@@ -2972,12 +3007,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-580-open (= 580.196.07-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-open-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-580 (>= 580.196.07)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-generic-hwe-26.04_7.3.0-15.15_amd64.deb
-Size: 6326
-SHA512: e1ce5b7fe427b0b8f14b24612150ffadea96c582d03d7e1eb89602574a66480f631fa02dbb389e6ba452d385ab1ee2ed3ab15930e0d09ee7f7ed7bc8c3d94def
+Depends: linux-modules-nvidia-580-open-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580 (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-generic-hwe-26.04_7.3.0-23.23_amd64.deb
+Size: 6328
+SHA512: bc9319c0403c33d15162ce434504c6e78ecf8773260685c7b6e2958c5535df4900424f40ddaf866a05e8ab1e8b45baad65d566d9673e99520e71a01ff7914a6b
 Description: Extra drivers for nvidia-580-open for the generic-hwe-26.04 flavour
 Description-md5: 4b95d3d7d5ea97f1d70d8fe83267e49d
 Origin: Ubuntu
@@ -2990,12 +3025,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-580-open (= 580.196.07-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-open-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-580 (>= 580.196.07)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-generic-hwe-26.04-edge_7.3.0-15.15_amd64.deb
-Size: 6332
-SHA512: a982cd9c2722a4ffba2c9639f08dab326262b2a80a1ae784b3ff09354d9277feeaa759b3c7204e972a8a873b14dfcc40319d628e55d2dd39e799b5404342e57e
+Depends: linux-modules-nvidia-580-open-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580 (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-generic-hwe-26.04-edge_7.3.0-23.23_amd64.deb
+Size: 6340
+SHA512: 757d539b34142b80d81b00f16c80cec8a9074aca9ba1326d0e6def6cab831d149d21f3af93a572fd82ad7c963b158cd1781e13c53ac43e7f02f030ab4ecdb5f5
 Description: Extra drivers for nvidia-580-open for the generic-hwe-26.04-edge flavour
 Description-md5: 6471d82ec287b26c6e54e0677882c561
 Origin: Ubuntu
@@ -3008,11 +3043,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-580-open-generic
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-ibm_7.3.0-15.15_amd64.deb
-Size: 5294
-SHA512: 05b2a24e8faf4673aca5eae5258b34e6f680cca2d142941c8a8fab3d106c112f98e705c811457e54b4f440e507b754c0e6f3c893e2efb552fbf7d78c56873fb5
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-ibm_7.3.0-23.23_amd64.deb
+Size: 5296
+SHA512: a976395c24ba2536d0e673f386d2fea94207e002ce650dc7f27cd5db618979c5b8cd9aa5cd6197f60bbf3466946f9ca584ea495f2cd8be10e6ebf3af466246da
 Description: Extra drivers for nvidia-580-open-ibm (dummy transitional package)
 Description-md5: 234ab1e957ff54203f9d03e70f71b655
 Origin: Ubuntu
@@ -3025,11 +3060,11 @@ Section: restricted/oldlibs
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-580-open-generic-hwe-26.04
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-oem-24.04_7.3.0-15.15_amd64.deb
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-oem-24.04_7.3.0-23.23_amd64.deb
 Size: 5312
-SHA512: 5c91c176a5215df7e0f744533c54d6e71badaade05036d998c6eba0f837ae2b309c57a219524ae25064098c55facffe10d664ff66e89259e5631b64b51215c98
+SHA512: 205d0ed3f081dc1fb83ddc6311f29cc4351be2de2d47f0ed25ff821d7e29ea1a88d8e4d0c03431594558235b8141a400d9e3094caa4a927b32a0690f31255e0f
 Description: Extra drivers for nvidia-580-open-oem-24.04 (dummy transitional package)
 Description-md5: 8bb8ad4138f30fa32574ce2b2fe0c896
 Origin: Ubuntu
@@ -3042,11 +3077,11 @@ Section: restricted/oldlibs
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-580-open-generic-hwe-26.04
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-oem-24.04d_7.3.0-15.15_amd64.deb
-Size: 5316
-SHA512: 14e8a25efe86ad614243937850d873314879336f987d5b4ef18ec652be3bb37ea2fdf17eb246a6f1132e9b3b68ae8fd6dce98a28d1edb931f7866463f8ad103c
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-open-oem-24.04d_7.3.0-23.23_amd64.deb
+Size: 5320
+SHA512: 3e657712d65f319e290b2a0f80abcd819302590d0b541d4d2efa77f20f9aa7e93966690078f3ec4fbf0e067ed70071327e96a23fc547c3d6caf3dc4e628001d8
 Description: Extra drivers for nvidia-580-open-oem-24.04d (dummy transitional package)
 Description-md5: 0ec6e8e01dae1cf07f8aa46ede2a3e55
 Origin: Ubuntu
@@ -3413,6 +3448,23 @@ Description-md5: f0d8668e4e666e74e6ab84fe512f75ee
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-modules-nvidia-580-server-7.3.0-23-generic
+Source: linux-restricted-modules
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 31
+Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 7.3.0-23.23
+Depends: debconf (>= 0.5) | debconf-2.0, linux-image-7.3.0-23-generic | linux-image-unsigned-7.3.0-23-generic, linux-signatures-nvidia-7.3.0-23-generic (= 7.3.0-23.23), linux-objects-nvidia-580-server-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580-server (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-7.3.0-23-generic_7.3.0-23.23_amd64.deb
+Size: 7052
+SHA512: dac9a7ec916d471f2e72dd629adb923e4850f476fb7d4c23ba948ef72f3c4f30e4503b36869391af9acb1755ef4fe720d5ebe91df6f09a0cbcf7eebfc70e9704
+Description: Linux kernel nvidia modules for version 7.3.0-23
+Description-md5: 3ce14e861362c89215644db9930eee77
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-modules-nvidia-580-server-aws
 Source: linux-restricted-modules-aws
 Priority: optional
@@ -3564,12 +3616,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-580-server (= 580.196.07-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-server-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-580-server (>= 580.196.07)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-generic_7.3.0-15.15_amd64.deb
+Depends: linux-modules-nvidia-580-server-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580-server (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-generic_7.3.0-23.23_amd64.deb
 Size: 5378
-SHA512: 613340219557cdcf9435defa94b487e4c622cd9291218f268c26a4451fe02d59fe89b20e4d8a97a02d0fa6b0e3dd4d03abafa69eaf452b9c72debceccc160d4e
+SHA512: 096a279feec781a17c3d7b148e22e87d08279e7dab68a42651da4b381bcb25bcb99f687ccd75cd79ae1bc42c6d02ee37e9ae2a229a5123896f6b41b8da8d2339
 Description: Extra drivers for nvidia-580-server for the generic flavour
 Description-md5: f49fd239ff15cd453a3db5c0950eb89e
 Origin: Ubuntu
@@ -3582,12 +3634,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-580-server (= 580.196.07-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-server-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-580-server (>= 580.196.07)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-generic-7.3_7.3.0-15.15_amd64.deb
-Size: 5384
-SHA512: d03c7f56cb319e76da9fcb7bd73c8b5c333a55a65a30ebbcdcc0574497159ff3cbafb19c123610084d78adaba1feae9fed7407d49d2365850a149665319a1e0c
+Depends: linux-modules-nvidia-580-server-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580-server (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-generic-7.3_7.3.0-23.23_amd64.deb
+Size: 5386
+SHA512: dc21fee11cf3f5dce240e72718e539ef9f22ba61c09d07457d064292bce9346df5a0ef5441b14c0d5b4a1f353ddce23acf6929c21a2df560f9f2d41b99ca4cff
 Description: Extra drivers for nvidia-580-server for the generic-7.3 flavour
 Description-md5: 86282c459dc3f7608881cb6b11bd84df
 Origin: Ubuntu
@@ -3600,11 +3652,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-580-server-generic-hwe-26.04
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-generic-hwe-24.04_7.3.0-15.15_amd64.deb
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-generic-hwe-24.04_7.3.0-23.23_amd64.deb
 Size: 5300
-SHA512: b23b1b076ac927268ef004436fcd446002993c2c0a328d5c09d8f3faee71195084c3ce5cbc19be4afc52e9831a21742c7c1029af905892865a893a7b9a4c9a57
+SHA512: 1737903c407c14b81fedaaf11cb2cf571d9bd0be7222e2464cac5f1b1fc7fab6896946a4c062b6e23914e33b833b8fed51b53e1cb2b1d205e2d71775f7cb4494
 Description: Extra drivers for nvidia-580-server-generic-hwe-24.04 (dummy transitional package)
 Description-md5: c483c85e508eb917e8309a43e16c1927
 Origin: Ubuntu
@@ -3617,11 +3669,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-580-server-generic-hwe-26.04
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-generic-hwe-24.04-edge_7.3.0-15.15_amd64.deb
-Size: 5308
-SHA512: bcf7578d52370da0fa9cc0f5c7e912fc1405d7382f95e9b1dab7199810df3584b2eeff5aa527cfb6e9cb0654797ef156829301837cfdf504af57d652877cc71a
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-generic-hwe-24.04-edge_7.3.0-23.23_amd64.deb
+Size: 5312
+SHA512: e307329a65751e25bdb8ab35ef714f3999a569991cb69d21a0cadd27e25f78c2b97316892d41c320d1e271118343d7303d7c28dc26effff01178f999180f555b
 Description: Extra drivers for nvidia-580-server-generic-hwe-24.04-edge (dummy transitional package)
 Description-md5: 84d9c714cf40f55eae21ace88b993c0e
 Origin: Ubuntu
@@ -3634,12 +3686,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-580-server (= 580.196.07-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-server-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-580-server (>= 580.196.07)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-generic-hwe-26.04_7.3.0-15.15_amd64.deb
-Size: 5394
-SHA512: 5521bcfd4600b99cbb94d01e80036aee47c42a82af4ef35ad0555ae7074b2775ca18bb4c854736d588c39a5acee69e9b8f8a2605fee5f5f55e18dda8c97904c3
+Depends: linux-modules-nvidia-580-server-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580-server (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-generic-hwe-26.04_7.3.0-23.23_amd64.deb
+Size: 5396
+SHA512: 7db2d5ac4983b747f562f3e60e42a34a9718eef37a12139f117171270b549925476f20eba20e73301c6e014e561840172880c8cda35fe9c8070ac899946efc83
 Description: Extra drivers for nvidia-580-server for the generic-hwe-26.04 flavour
 Description-md5: 3d0a68184bed0f0f259187fff79cc1c8
 Origin: Ubuntu
@@ -3652,12 +3704,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-580-server (= 580.196.07-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-server-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-580-server (>= 580.196.07)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-generic-hwe-26.04-edge_7.3.0-15.15_amd64.deb
-Size: 5402
-SHA512: 4c68120af97c2c1604dbb1d97302bbc74f2eaf459d456e2579c374fd6943fbca7a8bfedb6f53e298ef015de09562cd08710995ecb9ee7e5d7faa718778bae5c5
+Depends: linux-modules-nvidia-580-server-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580-server (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-generic-hwe-26.04-edge_7.3.0-23.23_amd64.deb
+Size: 5400
+SHA512: 67de4314b6cacca284f252391ce1fc473c8ee6d056499946bea25cad4ec241ac9574b02354fc5b60d9d18cedd706275cb4f55845ce8a0c256e102c398c7a9086
 Description: Extra drivers for nvidia-580-server for the generic-hwe-26.04-edge flavour
 Description-md5: 4f0318fcd05f025b28f0a7b01033beed
 Origin: Ubuntu
@@ -3969,6 +4021,24 @@ Built-Using: nvidia-dkms-580-server-open (= 580.196.07-0ubuntu0.26.10.1)
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-modules-nvidia-580-server-open-7.3.0-23-generic
+Source: linux-restricted-signatures
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 25081
+Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 7.3.0-23.23
+Depends: linux-image-7.3.0-23-generic | linux-image-unsigned-7.3.0-23-generic, nvidia-kernel-common-580-server (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-signatures/linux-modules-nvidia-580-server-open-7.3.0-23-generic_7.3.0-23.23_amd64.deb
+Size: 7971828
+SHA512: 66cca7c316139e50b24dfad8b5be47ce7480a6d69d9ebb2bf9abedd59bd287e821e34114aac871266203598b703796fbf04e6443ee1f6383ee4ab50fcff5b61a
+Description: Linux kernel nvidia modules for version 7.3.0-23
+Description-md5: fea72f03dea63cadfa6c6c02632ebd4f
+Built-Using: nvidia-dkms-580-server-open (= 580.196.07-0ubuntu0.26.10.1)
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-modules-nvidia-580-server-open-aws
 Source: linux-restricted-modules-aws
 Priority: optional
@@ -4120,12 +4190,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-580-server-open (= 580.196.07-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-server-open-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-580-server (>= 580.196.07)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-open-generic_7.3.0-15.15_amd64.deb
-Size: 6306
-SHA512: 8b87b5377e68c6860a0880e2e21cd4064dab9b3097dcf29beb45de423fc4b3a2fa4f79ec255ffb215fcd6a0f6302402512e66be306e18c52ccfd14f68f9bf389
+Depends: linux-modules-nvidia-580-server-open-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580-server (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-open-generic_7.3.0-23.23_amd64.deb
+Size: 6314
+SHA512: 6abd55da8b910419c584b7dcaa79aeabfc931ee5805902fa62d2adaa12684f8723d6f538adb52acbf58533e5357c5fdfd8bfac244ff23e07c8638d780e828d8f
 Description: Extra drivers for nvidia-580-server-open for the generic flavour
 Description-md5: ebcefcf12b0ec108019f53669c321544
 Origin: Ubuntu
@@ -4138,12 +4208,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-580-server-open (= 580.196.07-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-server-open-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-580-server (>= 580.196.07)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-open-generic-7.3_7.3.0-15.15_amd64.deb
-Size: 6324
-SHA512: d010839d26c1fa1e6273b6d2b49038665c72f4149255e3e69b7dace237b8a7eae1efab9e3ef3d741c20b014d581644a468b738a68523c075e710314a6799db36
+Depends: linux-modules-nvidia-580-server-open-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580-server (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-open-generic-7.3_7.3.0-23.23_amd64.deb
+Size: 6330
+SHA512: 091dc637f72d6919e73ad7d34ef0741b7421b4f1e8d0cee3545886d64844b4afe9aa5762e7772abbea2c05dfa923607d784dedc2d943b8d859bfa9d5e96e9701
 Description: Extra drivers for nvidia-580-server-open for the generic-7.3 flavour
 Description-md5: c3be984564ebb1d43a83991a8e0f930f
 Origin: Ubuntu
@@ -4156,11 +4226,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-580-server-open-generic-hwe-26.04
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-open-generic-hwe-24.04_7.3.0-15.15_amd64.deb
-Size: 5308
-SHA512: 65e09eb0d6cabd99baa12337af01f102499aa33514dd1bd9fcdfc009be8883bf917fff060d513dff4df12a9e23012585a54a7023a5ff04dd43d41ffd7f5bfe13
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-open-generic-hwe-24.04_7.3.0-23.23_amd64.deb
+Size: 5302
+SHA512: 8797394ed1d885b38ecaba2528c6fac5963f4a277a10a9d0a01e823e1b5e543573bab767418a2b45cd38d25b501a9ca734521f0a1b830b0fc7c50dd01bd7fc02
 Description: Extra drivers for nvidia-580-server-open-generic-hwe-24.04 (dummy transitional package)
 Description-md5: 646575498724c1d04720054224965484
 Origin: Ubuntu
@@ -4173,11 +4243,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-580-server-open-generic-hwe-26.04
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-open-generic-hwe-24.04-edge_7.3.0-15.15_amd64.deb
-Size: 5324
-SHA512: ebd5771cd027b7231b994c2b1d65b6ba5a6c4ef4fbe15eb971c88b5fad2ce27f59bd818c26519b67c405326d405f6a280b1e197ccf2bdb2ee9ba6df92bd58ffb
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-open-generic-hwe-24.04-edge_7.3.0-23.23_amd64.deb
+Size: 5328
+SHA512: 8ceb73fae28b9be2058d4c93b6c1be9f1806999e57d73f18446fb45d1fcbd46e53a90089662019a3bf47bd8b151630642b70c946d2f40ad52a5bb300baf2ec49
 Description: Extra drivers for nvidia-580-server-open-generic-hwe-24.04-edge (dummy transitional package)
 Description-md5: cebf40881981ecdc28d9a9055b37661b
 Origin: Ubuntu
@@ -4190,12 +4260,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-580-server-open (= 580.196.07-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-server-open-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-580-server (>= 580.196.07)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-open-generic-hwe-26.04_7.3.0-15.15_amd64.deb
-Size: 6336
-SHA512: c611703b5cc5ee58361be797db17e5b4360e4f6bf6f0e6d66c32276e767ee0a6e2d34c422571387f71cfddedf63bd1bb6ddd6b18062051ba653fe9b9e7114046
+Depends: linux-modules-nvidia-580-server-open-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580-server (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-open-generic-hwe-26.04_7.3.0-23.23_amd64.deb
+Size: 6342
+SHA512: 5fb4263b791e893316fc3167f41bfd88d963188c5416d497c18df1c59f037d10f513974a64ea4c57c7a8814cce66f13c06187e601f9ebb65e7d5efd313093189
 Description: Extra drivers for nvidia-580-server-open for the generic-hwe-26.04 flavour
 Description-md5: 99bcc03b62aac85fe715f978fe2dfd05
 Origin: Ubuntu
@@ -4208,12 +4278,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-580-server-open (= 580.196.07-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-server-open-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-580-server (>= 580.196.07)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-open-generic-hwe-26.04-edge_7.3.0-15.15_amd64.deb
-Size: 6352
-SHA512: fc9564001c56c4fdd41513eac96e450e98f30c87be405bc8451f4920ef5794daae51cffcc5241c637908fdf212e35f5cb83e9bdb9c8fb050e58b0f7ee29bfbfb
+Depends: linux-modules-nvidia-580-server-open-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-580-server (>= 580.196.07)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-open-generic-hwe-26.04-edge_7.3.0-23.23_amd64.deb
+Size: 6350
+SHA512: 089435e2005892bc1823e3b6bf624e5993ec356b8f45c2dea06db4a43348bc789def718e548c968377c13704fca7f434f7866e623eb2271caccaa65850a275a6
 Description: Extra drivers for nvidia-580-server-open for the generic-hwe-26.04-edge flavour
 Description-md5: 0b2244f5ec5cb3b7892971b5d445daa1
 Origin: Ubuntu
@@ -4226,11 +4296,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-580-server-open-generic
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-open-ibm_7.3.0-15.15_amd64.deb
-Size: 5296
-SHA512: 37f557f2b5c66fdf93fc39fcec6ffe56e67b17cb549785cbd340c5bcc23d26c1a3123d467c2f53f3cb5ca072248e6c431b7513b1b1dd4499b6dfc9b6aad98ad8
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-580-server-open-ibm_7.3.0-23.23_amd64.deb
+Size: 5298
+SHA512: 4c1cf34902c24eaa60a968a601dc033e42d69c234c3cf1ba1b36a82d2cab018dca626e858b0755d548a6107e28db7c597caeee58b57f220ed16a85774ba69c08
 Description: Extra drivers for nvidia-580-server-open-ibm (dummy transitional package)
 Description-md5: b1d7fdc87a4f0262ef046691759020d3
 Origin: Ubuntu
@@ -4723,11 +4793,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-595-open-generic
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-595-open-ibm_7.3.0-15.15_amd64.deb
-Size: 6212
-SHA512: c332cd76b0fb48a5689a8e2cfd443a4ab888be0b794b3884515ef03f03c5a5a9fe29cf5428b4a28b44ff62884afe1f12a0be3aabd8a3b70218d8d1a81ebe8f8a
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-595-open-ibm_7.3.0-23.23_amd64.deb
+Size: 6218
+SHA512: 5678238da2570ec21a5254f40349cfe20bbdaca695ff72b03efd94398fd441453afd61d845728ec84276d08492a96387882e776d3fb88f001b11c62e52aea236
 Description: Extra drivers for nvidia-595-open-ibm (dummy transitional package)
 Description-md5: 0b82da90c5f3ec6e4d457056ddb21e77
 Origin: Ubuntu
@@ -5216,11 +5286,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-595-server-open-generic
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-595-server-open-ibm_7.3.0-15.15_amd64.deb
-Size: 6228
-SHA512: 37828bb0e522bb42cb088a0d56147c602e7c0e4ef11248918bc6b9d8e0c01a9144d6a3adbfe50b4ccccdfac5487a7e66f82d3e7ff558e1694a82f2498a81b2df
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-595-server-open-ibm_7.3.0-23.23_amd64.deb
+Size: 6234
+SHA512: cd29d129de472f0614aa409136bcab0b9a1edbed14203eca4eb5ce31f40174fc79c5e89eaa286a1838496b6242ea666829bbc5f28206c0b57fcfe331f9050903
 Description: Extra drivers for nvidia-595-server-open-ibm (dummy transitional package)
 Description-md5: b3863d0eb93f488bc5a72a7097db5685
 Origin: Ubuntu
@@ -6533,11 +6603,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-620-open-generic
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-615-open-generic_7.3.0-15.15_amd64.deb
-Size: 5292
-SHA512: a7f156702a22984f3d482bcb1c84bb60f154589a8d837a34eba273439dfac76f023c419d1f8ed78534f0dbf0661f4259daab58134b70bd3327def3a4d588bf38
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-615-open-generic_7.3.0-23.23_amd64.deb
+Size: 5296
+SHA512: 68b755a5b4b41ee3731e44eb44873b4ecf5fbbdebc9767b5c591c28eddcf8466fb7937b639b8026b5e2e2f61278613083a5b5af1801771fcce1a325b2254438a
 Description: Extra drivers for nvidia-615-open for the generic flavour (dummy transitional package)
 Description-md5: 83626cff41391b89c43ec708631f160a
 Origin: Ubuntu
@@ -6550,11 +6620,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-620-open-generic-7.3
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-615-open-generic-7.3_7.3.0-15.15_amd64.deb
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-615-open-generic-7.3_7.3.0-23.23_amd64.deb
 Size: 5302
-SHA512: 41e942401a71b77d5710357e93cd543f7506055f858626b6c0d129109a2a3d80a31a169078f1f3d2bb1763f18607402f0286685008ad493f4d6dbd7524b448b4
+SHA512: c74fb00a86c1f8dd64de760e9dbcd179669fd43f3d7799b5b4846ff976d44feb8202424e387e9a690b4972fd3b5192f196a3e981d5220444612e819afab40bac
 Description: Extra drivers for nvidia-615-open for the generic flavour (dummy transitional package)
 Description-md5: 83626cff41391b89c43ec708631f160a
 Origin: Ubuntu
@@ -6567,11 +6637,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-620-open-generic-hwe-26.04
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-615-open-generic-hwe-26.04_7.3.0-15.15_amd64.deb
-Size: 5310
-SHA512: 5231845ab2a5a3b5e98071d56ee2df07f1420231131c480c214ac313a4cdc3e756cfb731e317146f88981b8398e340771261daecbb444499eba4e23e4bc9204c
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-615-open-generic-hwe-26.04_7.3.0-23.23_amd64.deb
+Size: 5308
+SHA512: 2d03770b5c1ae5e6c03630ff77142d6f3de401a0725a5c6904bc17d44225b523b506914406351ee1858a8f0ed21f8e75be043de0eca8aa3ccefbf1d4a27236cb
 Description: Extra drivers for nvidia-615-open for the generic flavour (dummy transitional package)
 Description-md5: 83626cff41391b89c43ec708631f160a
 Origin: Ubuntu
@@ -6584,11 +6654,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-620-open-generic-hwe-26.04-edge
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-615-open-generic-hwe-26.04-edge_7.3.0-15.15_amd64.deb
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-615-open-generic-hwe-26.04-edge_7.3.0-23.23_amd64.deb
 Size: 5316
-SHA512: 3c4aecaa23e50df301cd27a87418fc2f76920fc4a9d9aed91663150561eba273af21a44b63ca3dce3cfc654144dbcd45868537637ce1020ef4281fce0055a019
+SHA512: 6736746360d598a8f5eebb06943eba9b8bad795b946d27aa75221c822f0aceff98b8f5c1d1ed287e75c2325ad79112858d55f0535b0312f18c3267bfc024f53e
 Description: Extra drivers for nvidia-615-open for the generic flavour (dummy transitional package)
 Description-md5: 83626cff41391b89c43ec708631f160a
 Origin: Ubuntu
@@ -6915,11 +6985,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-620-server-open-generic
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-615-server-open-generic_7.3.0-15.15_amd64.deb
-Size: 5306
-SHA512: 55e688327192fca458deebbfd1de8cd9a8c7c459bdfce3b92d0d89f564f576d9262ba8a5a43537cf9c51a7f449635b41e740ca49fbdd9b28c2c1ce3e086cbb38
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-615-server-open-generic_7.3.0-23.23_amd64.deb
+Size: 5308
+SHA512: 5a43ee002ad4d1b0c28b17ad9d825895c781d0125943b8a4d9bd1981ba93953afaf0bdeb000f00a46631e4234dbc092a817ee60f03c57ee7d3c113bfd734fe25
 Description: Extra drivers for nvidia-615-server-open for the generic flavour (dummy transitional package)
 Description-md5: 2ac8f822c24c149df041c4051fb94e27
 Origin: Ubuntu
@@ -6932,11 +7002,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-620-server-open-generic-7.3
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-615-server-open-generic-7.3_7.3.0-15.15_amd64.deb
-Size: 5306
-SHA512: 736311c2598815030a57a057944cc773129e0580fe27f8641bb9baeb2a073b4efe2f60d01cb36d955efe31d46fb01eaa4638d72ec6743cee863ba0f90e07fdff
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-615-server-open-generic-7.3_7.3.0-23.23_amd64.deb
+Size: 5310
+SHA512: 3ebd136d1774a9ceb2186917ce30c0619a5bec978d35eb4ec2062a0150bcf2fe08bd0e91ca219d2471ac5120a3167d5b674f5dc703161fb127affbdecbf66beb
 Description: Extra drivers for nvidia-615-server-open for the generic flavour (dummy transitional package)
 Description-md5: 2ac8f822c24c149df041c4051fb94e27
 Origin: Ubuntu
@@ -6949,11 +7019,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-620-server-open-generic-hwe-26.04
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-615-server-open-generic-hwe-26.04_7.3.0-15.15_amd64.deb
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-615-server-open-generic-hwe-26.04_7.3.0-23.23_amd64.deb
 Size: 5322
-SHA512: 18dee5da0c0245fd80ee0edd671573a68f66400855159195980cfab1f0e87af0ed83378840b50fad356017aafd1d47bdbf70763c3c004d335f5a48803d1d35c2
+SHA512: 5bce70b76b16f6bf86b11dadc0bb76d7982cc536bfd48e3bc20e3d021e32f4829bebb08b4a8adde8a1b58c95b357d84395dfb3d7e427eea0ac66756cc5fe9b14
 Description: Extra drivers for nvidia-615-server-open for the generic flavour (dummy transitional package)
 Description-md5: 2ac8f822c24c149df041c4051fb94e27
 Origin: Ubuntu
@@ -6966,11 +7036,11 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Depends: linux-modules-nvidia-620-server-open-generic-hwe-26.04-edge
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-615-server-open-generic-hwe-26.04-edge_7.3.0-15.15_amd64.deb
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-615-server-open-generic-hwe-26.04-edge_7.3.0-23.23_amd64.deb
 Size: 5340
-SHA512: 4f43507a2bf20093a259d9e3d978acda67cb9fb8c13603a5a9a50b0bddcf80cf4fc9410176b55a9c99cedd5efc3a902ee4d181d8c6ad3ad9c3a7d03f9d6b7585
+SHA512: d394ba36375f4bb7e702bc79dbb162d3c04a825c56fdfab491318ed89ef0d8620b08da369db088ab026ae86641c6f895cd394503bb8bf28ef9e1a8e851368cf2
 Description: Extra drivers for nvidia-615-server-open for the generic flavour (dummy transitional package)
 Description-md5: 2ac8f822c24c149df041c4051fb94e27
 Origin: Ubuntu
@@ -7208,6 +7278,24 @@ Built-Using: nvidia-dkms-620-open (= 620.73.04-0ubuntu0.26.10.1)
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-modules-nvidia-620-open-7.3.0-23-generic
+Source: linux-restricted-signatures
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 27050
+Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 7.3.0-23.23
+Depends: linux-image-7.3.0-23-generic | linux-image-unsigned-7.3.0-23-generic, nvidia-kernel-common-620 (>= 620.73.04)
+Filename: pool/restricted/l/linux-restricted-signatures/linux-modules-nvidia-620-open-7.3.0-23-generic_7.3.0-23.23_amd64.deb
+Size: 8880292
+SHA512: e35e3e2e7ae957942ee63ee68de2f6ef9c6e9b50c1704eb072c79e3c4677a72ba6e9818b6681233b9a2317239ace122f10a879d31853b3ca1ee99c9b877f4434
+Description: Linux kernel nvidia modules for version 7.3.0-23
+Description-md5: 7e02b02d12140df203a746756cc012d9
+Built-Using: nvidia-dkms-620-open (= 620.73.04-0ubuntu0.26.10.1)
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-modules-nvidia-620-open-aws
 Source: linux-restricted-modules-aws
 Priority: optional
@@ -7359,12 +7447,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-620-open (= 620.73.04-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-620-open-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-620 (>= 620.73.04)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-620-open-generic_7.3.0-15.15_amd64.deb
-Size: 6290
-SHA512: 947b3eb091d0f454d21e99f69f5311310d29c0ffc336bc4c3c0e29f93b7a6cc880127737e3ce066525270d064d8c04680b701703f0f6478892ed404830276b28
+Depends: linux-modules-nvidia-620-open-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-620 (>= 620.73.04)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-620-open-generic_7.3.0-23.23_amd64.deb
+Size: 6308
+SHA512: 767f7d95b98fd34851cbb995141ca0e83b2fc6aa9747069d27713ae87581f8dbb09c865c75afbf32dffdb8e3e92fd350e794ef1fd2bac676e3fc56753384ed48
 Description: Extra drivers for nvidia-620-open for the generic flavour
 Description-md5: e42b37498a51a5bda6d5743f5147bdfe
 Origin: Ubuntu
@@ -7377,12 +7465,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-620-open (= 620.73.04-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-620-open-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-620 (>= 620.73.04)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-620-open-generic-7.3_7.3.0-15.15_amd64.deb
-Size: 6306
-SHA512: ccc2c290ab8c779e9157284cebb43be7b56ffa6339ea7b401d729ef65a5edb899ff6066e846ad67815301ccd2d7855688f3b6641a22feaaf23eac0b5d91b21f1
+Depends: linux-modules-nvidia-620-open-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-620 (>= 620.73.04)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-620-open-generic-7.3_7.3.0-23.23_amd64.deb
+Size: 6312
+SHA512: 7caf8cd8f33aa07c6fc63c888e9e17a6ddb3cf60c9a731bb0c6a0b925f5c4ab714e48cd7cce6cd271af310bdc945766d1c02dc2c08b2942d6322e3cacfbb83de
 Description: Extra drivers for nvidia-620-open for the generic-7.3 flavour
 Description-md5: 303ba6fbd381562cde042ed47a4f8620
 Origin: Ubuntu
@@ -7395,12 +7483,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-620-open (= 620.73.04-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-620-open-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-620 (>= 620.73.04)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-620-open-generic-hwe-26.04_7.3.0-15.15_amd64.deb
-Size: 6324
-SHA512: 6c95e96d25f20015645df55ce1f053ed4897dc45bb1c69e3082784a9d5072db9bdc7aa2fe9156b47de20df52dcd24f97782701c908dd8bd4546dd424bc7fc7ad
+Depends: linux-modules-nvidia-620-open-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-620 (>= 620.73.04)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-620-open-generic-hwe-26.04_7.3.0-23.23_amd64.deb
+Size: 6334
+SHA512: bf583a043d62817d883ee14e6de6dc8a4685ea35eff8e28f4c08e1f003d51d042aff100f80c7f5987796bc5f23c7c6288c2cc72cdd8df62e41027aed7ee1ef39
 Description: Extra drivers for nvidia-620-open for the generic-hwe-26.04 flavour
 Description-md5: 82c2d8a72cb5a2284062a1f75b3c7773
 Origin: Ubuntu
@@ -7413,12 +7501,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-620-open (= 620.73.04-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-620-open-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-620 (>= 620.73.04)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-620-open-generic-hwe-26.04-edge_7.3.0-15.15_amd64.deb
-Size: 6328
-SHA512: e9e11cab9bbce3d66806f7e1a4fc7ca4b5f7da8248642b5b62e85889380d69a54cc870c77e471d56e76c920b3e0b6bb4927c059a9fef1f29d1dde91d5574a134
+Depends: linux-modules-nvidia-620-open-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-620 (>= 620.73.04)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-620-open-generic-hwe-26.04-edge_7.3.0-23.23_amd64.deb
+Size: 6338
+SHA512: 1726f5b79ebde064fa19a69c3a7ac202e77e29e58df31a58c25678847a3202e88d8b99bd6cb4b1d9815223eb16cbeb37d0295cbdf64142894a0f2f511183ca5b
 Description: Extra drivers for nvidia-620-open for the generic-hwe-26.04-edge flavour
 Description-md5: 14301d8d601e3985b9cbefc2abf73884
 Origin: Ubuntu
@@ -7658,6 +7746,24 @@ Built-Using: nvidia-dkms-620-server-open (= 620.70.06-0ubuntu0.26.10.1)
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-modules-nvidia-620-server-open-7.3.0-23-generic
+Source: linux-restricted-signatures
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 27037
+Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 7.3.0-23.23
+Depends: linux-image-7.3.0-23-generic | linux-image-unsigned-7.3.0-23-generic, nvidia-kernel-common-620-server (>= 620.70.06)
+Filename: pool/restricted/l/linux-restricted-signatures/linux-modules-nvidia-620-server-open-7.3.0-23-generic_7.3.0-23.23_amd64.deb
+Size: 8879052
+SHA512: 912df8cdf704030e2a568f059cb3dd861de836f9e16aab57330cdd6c46f0d6931d51a292800626d36cb115aa537c1fe84881d59f75c39edf3b317ad8bf96ebff
+Description: Linux kernel nvidia modules for version 7.3.0-23
+Description-md5: 4eb78de31188f4a571977145d0733976
+Built-Using: nvidia-dkms-620-server-open (= 620.70.06-0ubuntu0.26.10.1)
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-modules-nvidia-620-server-open-aws
 Source: linux-restricted-modules-aws
 Priority: optional
@@ -7809,12 +7915,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-620-server-open (= 620.70.06-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-620-server-open-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-620-server (>= 620.70.06)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-620-server-open-generic_7.3.0-15.15_amd64.deb
-Size: 6306
-SHA512: 34e36117dcc35a93711e2fd75773de24d41351f07535734039ecd27c1cfe01605f114edc94492c4e1d5642a29d92e2096c906185fa8d6ba310c7a243e4fff2d9
+Depends: linux-modules-nvidia-620-server-open-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-620-server (>= 620.70.06)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-620-server-open-generic_7.3.0-23.23_amd64.deb
+Size: 6312
+SHA512: 3cc0280e59ec133776f26598b1f785eab76c341c41ff7d77abebc77d21e143c5bec1d2b373a920a34613e57d2baf432b91cbdacb52a4eb0b1edb5a4f7f0f258f
 Description: Extra drivers for nvidia-620-server-open for the generic flavour
 Description-md5: 5219454b25ae8b5f737ce8263276d5ca
 Origin: Ubuntu
@@ -7827,12 +7933,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-620-server-open (= 620.70.06-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-620-server-open-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-620-server (>= 620.70.06)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-620-server-open-generic-7.3_7.3.0-15.15_amd64.deb
-Size: 6322
-SHA512: d2ad462c16bace858538ddc236709d16c9ea9f2999e8eb6859e436e181b9dc3b5f5809657e66f0563ec33fa4762cf7c2ca7435e30cebe289bf1d7105201c90d4
+Depends: linux-modules-nvidia-620-server-open-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-620-server (>= 620.70.06)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-620-server-open-generic-7.3_7.3.0-23.23_amd64.deb
+Size: 6326
+SHA512: ac368251eedad96555e061cbd114754db5b7a0672099a7f9ade8fff7cf7c61afa2baff1bc82a1998648476fe0269a0c68836e13d6b7c2e3f866a7e26ffef4904
 Description: Extra drivers for nvidia-620-server-open for the generic-7.3 flavour
 Description-md5: 75607189fc175de8c48171c303f567be
 Origin: Ubuntu
@@ -7845,12 +7951,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-620-server-open (= 620.70.06-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-620-server-open-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-620-server (>= 620.70.06)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-620-server-open-generic-hwe-26.04_7.3.0-15.15_amd64.deb
-Size: 6332
-SHA512: dd93660982f87c08ccc900fd754d821427e0d93e00b4516abed5bd1fc011dc1dac5c96d921dea32f01d08890eb79b9cdcb4099b488164384e2577def775f5eee
+Depends: linux-modules-nvidia-620-server-open-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-620-server (>= 620.70.06)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-620-server-open-generic-hwe-26.04_7.3.0-23.23_amd64.deb
+Size: 6338
+SHA512: fac988d0ad492221a7e08469f232a8eec4109d3853662930ab063fe1391ba13a3d9b361b2c326793ed7616f07752732bedd8d19846b6b9792eb6adac705f5185
 Description: Extra drivers for nvidia-620-server-open for the generic-hwe-26.04 flavour
 Description-md5: 4b4579951e5082f49a4e4c05853668f4
 Origin: Ubuntu
@@ -7863,12 +7969,12 @@ Section: restricted/kernel
 Installed-Size: 22
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: amd64
-Version: 7.3.0-15.15
+Version: 7.3.0-23.23
 Provides: nvidia-dkms-620-server-open (= 620.70.06-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-620-server-open-7.3.0-15-generic (= 7.3.0-15.15), nvidia-kernel-common-620-server (>= 620.70.06)
-Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-620-server-open-generic-hwe-26.04-edge_7.3.0-15.15_amd64.deb
-Size: 6348
-SHA512: e9f094c1b5392d11d1a175ea1babd0ffb5e36446b8267c0d873f14f7490502f1dd5b95016d6793fe40a0f3a0893b1236dba471ff3895e22a8bbfc97c1c9f8af3
+Depends: linux-modules-nvidia-620-server-open-7.3.0-23-generic (= 7.3.0-23.23), nvidia-kernel-common-620-server (>= 620.70.06)
+Filename: pool/restricted/l/linux-restricted-modules/linux-modules-nvidia-620-server-open-generic-hwe-26.04-edge_7.3.0-23.23_amd64.deb
+Size: 6350
+SHA512: c0dc9f1c48360f9b7ebcea42f09ba9cff0dc99129a1bdd86b48276ee00600316c73c3e7de491d8b9ee788660e61a102b821208de269bb65f5defe6aa2280cc73
 Description: Extra drivers for nvidia-620-server-open for the generic-hwe-26.04-edge flavour
 Description-md5: cbac642e57f593d1cab7c189eb5792a7
 Origin: Ubuntu
@@ -8199,6 +8305,23 @@ Description-md5: b733221ff9d6f014ff11e57522447533
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-objects-nvidia-580-7.3.0-23-generic
+Source: linux-restricted-modules
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 195715
+Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 7.3.0-23.23
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules/linux-objects-nvidia-580-7.3.0-23-generic_7.3.0-23.23_amd64.deb
+Size: 98072478
+SHA512: 7fc1ec4ec4b945bdac2e7e516dd22fbe061e9057c9c64502c8eec166f988dd6e0ff737f85e421ce73922e5c6fc04d2d6a3b1f9dbf8efe31f69e942489a5a74ab
+Description: Linux kernel nvidia modules for version 7.3.0-23 (objects)
+Description-md5: 26a484e2e90544cea4e552542883bb00
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-objects-nvidia-580-open-7.3.0-10-generic
 Source: linux-restricted-modules
 Priority: optional
@@ -8485,6 +8608,23 @@ Size: 7973420
 SHA512: fe565f7b292128296b3e4ca7204b09cc236410a150cb0a559125e1584e02a37aef713585a38afdffca10b1d6017892f2e4a4b5d74347b97b6213ccacc13eb588
 Description: Linux kernel nvidia modules for version 7.3.0-15 (objects)
 Description-md5: 8e1e738ea8ec0aebbf4f95877007f5c6
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-objects-nvidia-580-open-7.3.0-23-generic
+Source: linux-restricted-modules
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 25076
+Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 7.3.0-23.23
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules/linux-objects-nvidia-580-open-7.3.0-23-generic_7.3.0-23.23_amd64.deb
+Size: 7972812
+SHA512: 11a93010d302fe403a2ae292be0bc1b4e3d57877dc8c9aa6a7d3e83addc6323673ed76a1b151d2b21de36d6479bd873334e459f80478b43fe8ade94623287c6c
+Description: Linux kernel nvidia modules for version 7.3.0-23 (objects)
+Description-md5: 07b5af03429b6fbb8e24dadaca0e5c16
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
@@ -8777,6 +8917,23 @@ Description-md5: fd5b36491b7c0395f9629727eb92114d
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-objects-nvidia-580-server-7.3.0-23-generic
+Source: linux-restricted-modules
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 195719
+Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 7.3.0-23.23
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules/linux-objects-nvidia-580-server-7.3.0-23-generic_7.3.0-23.23_amd64.deb
+Size: 98072170
+SHA512: 06b53fa97cf05d106867130c41df33dcfc046de56fb8c553dd72ea2087a3aa346367182c95eb58925ecbb1859caf78c60e057bcef8f97054800531586e184dad
+Description: Linux kernel nvidia modules for version 7.3.0-23 (objects)
+Description-md5: e6acd3f2203dc5bc243951782c3c0099
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-objects-nvidia-580-server-open-7.3.0-10-generic
 Source: linux-restricted-modules
 Priority: optional
@@ -9063,6 +9220,23 @@ Size: 7973410
 SHA512: aa213dbd6c0da5da5e5cc28ca43898170518b9a0320d5937da037a048afe62626ed0eb72d67cc8bd29b0d07a7a17ad8f4bd3e416c62e5d5774814154ac2827d7
 Description: Linux kernel nvidia modules for version 7.3.0-15 (objects)
 Description-md5: a69aae38ab6926bd8aa941521e3fbed5
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-objects-nvidia-580-server-open-7.3.0-23-generic
+Source: linux-restricted-modules
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 25076
+Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 7.3.0-23.23
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules/linux-objects-nvidia-580-server-open-7.3.0-23-generic_7.3.0-23.23_amd64.deb
+Size: 7972758
+SHA512: 0ca93dec57e643f696637fec38de7715689b96c82a223f3a0a63f153548698e1b1e8b5ec6be818fbead9667286d910e1a71a5794a6a45a7b8c3a4db41f7ef7bc
+Description: Linux kernel nvidia modules for version 7.3.0-23 (objects)
+Description-md5: 479191b2c02f26ff2f9852241ba93203
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
@@ -9525,6 +9699,23 @@ Description-md5: a82c50811b075b7743d253fd51da6b7c
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-objects-nvidia-620-open-7.3.0-23-generic
+Source: linux-restricted-modules
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 27046
+Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 7.3.0-23.23
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules/linux-objects-nvidia-620-open-7.3.0-23-generic_7.3.0-23.23_amd64.deb
+Size: 8873234
+SHA512: 7c82be8610736dcd7eb6c3a0eeb2b95c80d799d9e9f5e1b65713aa33f2bcb0c1e2d98a0f515b6fdff0e1e94e30f61cbb0c57d6627ab25f78e9d07fd0766af976
+Description: Linux kernel nvidia modules for version 7.3.0-23 (objects)
+Description-md5: 5fc26c5120a25b2dd403aec4356a241c
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-objects-nvidia-620-server-open-7.3.0-1005-aws
 Source: linux-restricted-modules-aws
 Priority: optional
@@ -9709,6 +9900,23 @@ Size: 8871042
 SHA512: fbac8bc37c302901455fdb470cb949ce172de3588120bd71b8f63c67b0700af727701f1356290bba38ed46f312f6b12975eb8cc9b5c5c9a8d7d40550881e9389
 Description: Linux kernel nvidia modules for version 7.3.0-15 (objects)
 Description-md5: 244ce1299e0a6ed1b45e3f2d51da0509
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-objects-nvidia-620-server-open-7.3.0-23-generic
+Source: linux-restricted-modules
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 27032
+Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 7.3.0-23.23
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules/linux-objects-nvidia-620-server-open-7.3.0-23-generic_7.3.0-23.23_amd64.deb
+Size: 8871130
+SHA512: 891d232da8e1ea87055d000786a5a6fe03da7d6b2cd42f1bf3009764e1003a9e1d55b5115fb8de97f4aad939382c3a3a7afe91c6d077f6bfce3f70d1df6fb36a
+Description: Linux kernel nvidia modules for version 7.3.0-23 (objects)
+Description-md5: a96b7807dd2eb59477096dadc4140ec6
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
@@ -9998,6 +10206,23 @@ Size: 12084
 SHA512: cd626b20ea47be53d4cf72a32097aac56027eec2f691298588c45d66d2e4d56e03d765f37909877914e7a19cfb98454552079e930edd86b195e129cfcc986461
 Description: Linux kernel signatures for nvidia modules for version 7.3.0-15-generic
 Description-md5: bdae178b322c07bd4e0bb6c9d4949a16
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-signatures-nvidia-7.3.0-23-generic
+Source: linux-restricted-signatures
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 36
+Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: amd64
+Version: 7.3.0-23.23
+Depends: linux-image-7.3.0-23-generic | linux-image-unsigned-7.3.0-23-generic
+Filename: pool/restricted/l/linux-restricted-signatures/linux-signatures-nvidia-7.3.0-23-generic_7.3.0-23.23_amd64.deb
+Size: 12086
+SHA512: 053903cb9e468382676b37a0af43d58de8287979bff86bdff01e0f482e54be161ae46fc6eb6eaf91b217acfa9300c81b5350dbde73270840a11947eef2344eb0
+Description: Linux kernel signatures for nvidia modules for version 7.3.0-23-generic
+Description-md5: 8049a5237fd4f31c8e90e6ead43cfcc9
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 

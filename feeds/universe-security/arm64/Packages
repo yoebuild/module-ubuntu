@@ -466,6 +466,154 @@ Description-md5: cf64b2d72dcca1e78fe3587b4feedd95
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: condor
+Priority: optional
+Section: universe/science
+Installed-Size: 30124
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 25.12.2+dfsg-1ubuntu0.1
+Recommends: bash-completion, openssh-server
+Replaces: condor-upgrade-checks, htcondor
+Suggests: docker.io, coop-computing-tools, singularity-container, slurm-client
+Depends: adduser, libdate-manip-perl, python3, python3-cryptography, python3-requests, libcom-err2, libgssapi-krb5-2, libk5crypto3, libkrb5-3, libkrb5support0, libmunge2, net-tools, cryptsetup, libjs-bootstrap5, libjs-jquery, jq, libscitokens0t64, libssl4 (>= 4.0.0), libvomsapi1t64, perl:any, python3:any, libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.3.1), libgomp1 (>= 4.9), libpcre2-8-0 (>= 10.22), libsqlite3-0 (>= 3.7.6.1), libstdc++6 (>= 14), libuuid1 (>= 2.16)
+Conflicts: condor-upgrade-checks, htcondor
+Breaks: condor-upgrade-checks, htcondor
+Filename: pool/universe/c/condor/condor_25.12.2+dfsg-1ubuntu0.1_arm64.deb
+Size: 8524694
+SHA512: bf4dd62011b6776c74bb6bd33d6cf0922a1b9530b56d5d6b59660634c1783b8858949a9a4a4cbbdcf231a395e27f445eb19236c679647789e39db6be39b18d3f
+Homepage: https://htcondor.org/
+Description: distributed workload management system
+Description-md5: 903f297977fa999b1736134b3022d178
+Built-Using: glibc (= 2.44-1ubuntu2.3)
+Original-Maintainer: Debian HPC Team <debian-hpc@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: condor-annex-ec2
+Source: condor
+Priority: optional
+Section: universe/science
+Installed-Size: 61
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 25.12.2+dfsg-1ubuntu0.1
+Replaces: htcondor-annex-ec2
+Depends: condor (= 25.12.2+dfsg-1ubuntu0.1)
+Conflicts: htcondor-annex-ec2
+Breaks: htcondor-annex-ec2
+Filename: pool/universe/c/condor/condor-annex-ec2_25.12.2+dfsg-1ubuntu0.1_arm64.deb
+Size: 11472
+SHA512: 64075bd8503272b7c27c36d8f9843b14b205793b24be278a582eb9ce0a18f22d309f28f2caa7a9ebe81c87dc33b899c9803289dbf2a70dbbda3d94a3f48a5828
+Homepage: https://htcondor.org/
+Description: distributed workload management system - single node configuration
+Description-md5: 256d7ce677a31a23861328d118692acd
+Original-Maintainer: Debian HPC Team <debian-hpc@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: condor-dev
+Source: condor
+Priority: optional
+Section: universe/libdevel
+Installed-Size: 2537
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 25.12.2+dfsg-1ubuntu0.1
+Replaces: htcondor-dev
+Conflicts: htcondor-dev
+Breaks: htcondor-dev
+Filename: pool/universe/c/condor/condor-dev_25.12.2+dfsg-1ubuntu0.1_arm64.deb
+Size: 415130
+SHA512: 5e99063a8007e3f62564774622ee01195bd089a886929f795fafda22ac618f26eb3761dff37afd50a72da291866d3075dbde07c9810ed692d6d76c3b56e95cda
+Homepage: https://htcondor.org/
+Description: distributed workload management system - development files
+Description-md5: dc9a883b5eba811692b8493cb216896e
+Original-Maintainer: Debian HPC Team <debian-hpc@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: condor-doc
+Source: condor
+Priority: optional
+Section: universe/doc
+Installed-Size: 317
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: all
+Version: 25.12.2+dfsg-1ubuntu0.1
+Replaces: htcondor-doc
+Conflicts: htcondor-doc
+Breaks: htcondor-doc
+Filename: pool/universe/c/condor/condor-doc_25.12.2+dfsg-1ubuntu0.1_all.deb
+Size: 74790
+SHA512: 19329f06c2523fed91b622ed466abb7b602c90d7213009b4f4801818cba5f20d8f4f32148cd77aad886d7ad9f86424b6e57a298c03a2179bce14c7c8a60b3b2b
+Homepage: https://htcondor.org/
+Description: distributed workload management system - documentation
+Description-md5: 3488e078f56320a592df953086a4149a
+Original-Maintainer: Debian HPC Team <debian-hpc@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: condor-kbdd
+Source: condor
+Priority: optional
+Section: universe/science
+Installed-Size: 106
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 25.12.2+dfsg-1ubuntu0.1
+Depends: condor (= 25.12.2+dfsg-1ubuntu0.1), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libgcc-s1 (>= 3.3.1), libgomp1 (>= 4.2.1), libpcre2-8-0 (>= 10.22), libsqlite3-0 (>= 3.5.9), libssl4 (>= 4.0.0), libstdc++6 (>= 9), libsystemd0, libuuid1 (>= 2.16), libx11-6, libxss1
+Filename: pool/universe/c/condor/condor-kbdd_25.12.2+dfsg-1ubuntu0.1_arm64.deb
+Size: 23426
+SHA512: 72a18edb34af78894b1b92805329e6cb1fe2f0dce7ca5d94df10b3bdd962833485377ae047c4e3a8ea343d97fc6198810d7e13070196fa3abd5edfd540081602
+Homepage: https://htcondor.org/
+Description: distributed workload management system - single node configuration
+Description-md5: 34799ec840529814fe4f36c1d93cf0b4
+Original-Maintainer: Debian HPC Team <debian-hpc@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: condor-test
+Source: condor
+Priority: optional
+Section: universe/science
+Installed-Size: 1180
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 25.12.2+dfsg-1ubuntu0.1
+Replaces: htcondor-test
+Depends: condor (= 25.12.2+dfsg-1ubuntu0.1), python3:any, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libgomp1 (>= 4.2.1), libpcre2-8-0 (>= 10.22), libsqlite3-0 (>= 3.6.5), libssl4 (>= 4.0.0), libstdc++6 (>= 13.1), libuuid1 (>= 2.16)
+Conflicts: htcondor-test
+Breaks: htcondor-test
+Filename: pool/universe/c/condor/condor-test_25.12.2+dfsg-1ubuntu0.1_arm64.deb
+Size: 135954
+SHA512: eed98309cb86c125c69756034e69df5f1fbadba6fccb1027b50e3a52c2ba85a4322b9cfc66e9cde622251148ac597c4243bd04eb5238d344c4bf63b602feae17
+Homepage: https://htcondor.org/
+Description: distributed workload management system - single node configuration
+Description-md5: 23df4e2743d110a3edd84ae414566112
+Original-Maintainer: Debian HPC Team <debian-hpc@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: condor-vm-gahp
+Source: condor
+Priority: optional
+Section: universe/science
+Installed-Size: 238
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 25.12.2+dfsg-1ubuntu0.1
+Depends: condor (= 25.12.2+dfsg-1ubuntu0.1), libvirt0 (>= 0.5.0), passt, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libgomp1 (>= 4.2.1), libpcre2-8-0 (>= 10.22), libsqlite3-0 (>= 3.5.9), libssl4 (>= 4.0.0), libstdc++6 (>= 13), libuuid1 (>= 2.16)
+Filename: pool/universe/c/condor/condor-vm-gahp_25.12.2+dfsg-1ubuntu0.1_arm64.deb
+Size: 61820
+SHA512: e59de7a1eb6b2b2ab7f6075055abe125bc2ae993253deccb5a1a56c090e4eccbb708c7655b9f8476ac160f30ab292cac587b3f0f9a5b1affe526123c1c717fb8
+Homepage: https://htcondor.org/
+Description: distributed workload management system - single node configuration
+Description-md5: 3ff25c27edfd3342a2a73caf334ad300
+Original-Maintainer: Debian HPC Team <debian-hpc@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: dbus
 Priority: important
 Section: universe/devel
@@ -2558,6 +2706,26 @@ Original-Maintainer: Sam Hartman <hartmans@debian.org>
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: lemon
+Source: sqlite3
+Priority: optional
+Section: universe/devel
+Installed-Size: 489
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 3.53.4-2ubuntu0.2
+Depends: libc6 (>= 2.38)
+Filename: pool/universe/s/sqlite3/lemon_3.53.4-2ubuntu0.2_arm64.deb
+Size: 63108
+SHA512: 88535bce3d3467e6c8e8ea29fb0f97c34332c96c9c4842cf7b470a97917920beed31d8c68a05a40dff54a46250f96d80f815e9799ef31258edd72f227cfb1bc8
+Homepage: https://www.sqlite.org/
+Description: LALR(1) Parser Generator for C or C++
+Description-md5: 867ddd6dcabf45fb31853e332c544f1f
+Multi-Arch: foreign
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: leptonica-progs
 Source: leptonlib
 Priority: optional
@@ -2780,6 +2948,49 @@ Original-Vcs-Git: https://salsa.debian.org/glibc-team/glibc.git
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: libcharls-dev
+Source: charls
+Priority: optional
+Section: universe/libdevel
+Installed-Size: 154
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 2.4.2-2ubuntu0.26.10.1
+Replaces: libdcmtk-dev (<< 3.6.5-1~)
+Depends: libcharls2 (= 2.4.2-2ubuntu0.26.10.1)
+Breaks: libdcmtk-dev (<< 3.6.5-1~)
+Filename: pool/universe/c/charls/libcharls-dev_2.4.2-2ubuntu0.26.10.1_arm64.deb
+Size: 23536
+SHA512: 29ee267684a9b882c937254fb2df7c50bf456d4b03493b56db7a773ac0c895df6f1c6b1fee8c2f8d16e371b7287619cfb69f08cf2985e5a7f8d444f07ea30af6
+Homepage: https://github.com/team-charls/charls
+Description: Implementation of the JPEG-LS standard (development libraries)
+Description-md5: 6cc1704433851fe1c0588bd63fbdfaf5
+Multi-Arch: same
+Original-Maintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libcharls2
+Source: charls
+Priority: optional
+Section: universe/libs
+Installed-Size: 340
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 2.4.2-2ubuntu0.26.10.1
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 5.2)
+Filename: pool/universe/c/charls/libcharls2_2.4.2-2ubuntu0.26.10.1_arm64.deb
+Size: 87512
+SHA512: 406442de48c4cac39eb3479f32c6160f763fac48318dcbfadf349a64670583c3273fce357f8e664eee73d9464d8f9e786d4c0a3292ac72ac8a17c4f9953151a7
+Homepage: https://github.com/team-charls/charls
+Description: Implementation of the JPEG-LS standard
+Description-md5: fee402577c081dce8b9ea54835e9c42a
+Multi-Arch: same
+Original-Maintainer: Debian Med Packaging Team <debian-med-packaging@lists.alioth.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Task: ubuntustudio-desktop, ubuntukylin-desktop, ubuntukylin-desktop, ubuntukylin-desktop-minimal
+
 Package: libcommons-fileupload-java
 Priority: optional
 Section: universe/libs
@@ -2898,15 +3109,15 @@ Package: libjpegxl-java
 Source: jpeg-xl
 Priority: optional
 Section: universe/java
-Installed-Size: 1051
+Installed-Size: 987
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 0.11.2-5.1ubuntu1.1
+Version: 0.11.2-5.1ubuntu1.2
 Suggests: java-virtual-machine
 Depends: libbrotli1 (>= 0.6.0), libc6 (>= 2.43), libgcc-s1 (>= 3.0), libhwy1t64 (>= 1.0.3), libjxl0.11 (>= 0.6.1), libstdc++6 (>= 5.2)
-Filename: pool/universe/j/jpeg-xl/libjpegxl-java_0.11.2-5.1ubuntu1.1_arm64.deb
-Size: 356266
-SHA512: 2f73b4bc03e53ec2389562ae0e268bd5f820db2f213b5d5af65dd3abe7d7e70ed3f0e6b8a3e4c0829f5a8042ba17dc5beab7988e425549fd58f92a4311e036d6
+Filename: pool/universe/j/jpeg-xl/libjpegxl-java_0.11.2-5.1ubuntu1.2_arm64.deb
+Size: 356054
+SHA512: 8e88bc1be188382146dab0a675ee0e3f7957bad3cb05f2532e8020bc296cb289880d6ae738502e2350a51f8bf46121537faf7dcf547fd039726e409c3ea57766
 Homepage: https://github.com/libjxl/libjxl
 Description: JPEG XL Image Coding System - "JXL" (java bindings)
 Description-md5: c51794c19b445cd6518e7bf0d77256df
@@ -2922,12 +3133,12 @@ Section: universe/utils
 Installed-Size: 18136
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 0.11.2-5.1ubuntu1.1
+Version: 0.11.2-5.1ubuntu1.2
 Suggests: libavif-bin
 Depends: libavif16 (>= 1.4.2), libbrotli1 (>= 0.6.0), libc6 (>= 2.43), libgcc-s1 (>= 3.3.1), libgif7 (>= 5.1), libhwy1t64 (>= 1.0.3), libjpeg8 (>= 1:3.1.3), libjxl0.11 (>= 0.9.2), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 13.1), libtcmalloc-minimal4t64 (>= 2.18.1)
-Filename: pool/universe/j/jpeg-xl/libjxl-devtools_0.11.2-5.1ubuntu1.1_arm64.deb
-Size: 2709960
-SHA512: 5f58ccbc8b9b60af018eb09c37c2d12409e084c981703b45f9a40fcd24e7a7f86c60c9c922ea57935279cba529e13ae17385ac41ce6acbcb7297247caf88c54a
+Filename: pool/universe/j/jpeg-xl/libjxl-devtools_0.11.2-5.1ubuntu1.2_arm64.deb
+Size: 2709644
+SHA512: 4e2a1c5557eabaf53cd13c2a7e53900b3a046f62a1716d39276427e88f1bfd53511c02796f67a26324473ca238d2fd516997af60623c0574ca836c0c8ac70078
 Homepage: https://github.com/libjxl/libjxl
 Description: JPEG XL Image Coding System - "JXL" (dev command line utility)
 Description-md5: 4131ad2529597fba7a2dcddb8b5f1c1f
@@ -2942,13 +3153,13 @@ Section: universe/utils
 Installed-Size: 550
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 0.11.2-5.1ubuntu1.1
+Version: 0.11.2-5.1ubuntu1.2
 Recommends: libjpeg-turbo-progs
 Suggests: netpbm
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libgif7 (>= 5.1), libhwy1t64 (>= 1.0.3), libjpeg8 (>= 1:3.1.3), libjxl0.11 (>= 0.10.3), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 13.1), libtcmalloc-minimal4t64 (>= 2.18.1)
-Filename: pool/universe/j/jpeg-xl/libjxl-tools_0.11.2-5.1ubuntu1.1_arm64.deb
-Size: 187538
-SHA512: 9db48b61e835fea9ea0bf2eface8d0df28c8f153bf74233436eb2ff58e9a9671d61999d23549c506dc3ae20dce16196bab679c398a0427dc916301bed11a5704
+Filename: pool/universe/j/jpeg-xl/libjxl-tools_0.11.2-5.1ubuntu1.2_arm64.deb
+Size: 187548
+SHA512: 9d2b1d1d029267fa2b4f7b683a359b2332f54f7f15dc668a0d173a33307405260748d72f81fdeb9010c620f91cb1a10fb06c6caec20bbe7f694c6b66c2685f66
 Homepage: https://github.com/libjxl/libjxl
 Description: JPEG XL Image Coding System - "JXL" (command line utility)
 Description-md5: c789e316cb9fb5ca256c59b68643b721
@@ -3756,6 +3967,68 @@ Original-Maintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: libsqlite3-ext-csv
+Source: sqlite3
+Priority: optional
+Section: universe/libs
+Installed-Size: 335
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 3.53.4-2ubuntu0.2
+Suggests: sqlite3-doc
+Depends: libc6 (>= 2.38), libsqlite3-0 (= 3.53.4-2ubuntu0.2)
+Filename: pool/universe/s/sqlite3/libsqlite3-ext-csv_3.53.4-2ubuntu0.2_arm64.deb
+Size: 8582
+SHA512: 626a94ad85afd8976deb7e03934dac0065c0dbba4e349c4b0d9d5c40a934cdf8931c73cae84d03bd742ac6b2b553387e77a39f0d56fea2fca149641885a6f0b1
+Homepage: https://www.sqlite.org/
+Description: SQLite 3 CSV extension
+Description-md5: 441afe39b2c54fcd3a6357b0c39f0cb6
+Multi-Arch: same
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libsqlite3-ext-icu
+Source: sqlite3
+Priority: optional
+Section: universe/libs
+Installed-Size: 335
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 3.53.4-2ubuntu0.2
+Suggests: sqlite3-doc
+Depends: libc6 (>= 2.17), libicu78 (>= 78.1-1~), libsqlite3-0 (= 3.53.4-2ubuntu0.2)
+Filename: pool/universe/s/sqlite3/libsqlite3-ext-icu_3.53.4-2ubuntu0.2_arm64.deb
+Size: 7158
+SHA512: 9af38fb599c4c8e02d63e934c81a9ff929e23912df59e20ae7bf3892414fc8ac1d3ef7d1858cdc205e69cf7e69635d3090183e47235fc875de2d59d8d8cc1235
+Homepage: https://www.sqlite.org/
+Description: SQLite 3 ICU extension
+Description-md5: 6868957f7498f49e32a6cff179e204d7
+Multi-Arch: same
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libsqlite3-tcl
+Source: sqlite3
+Priority: optional
+Section: universe/interpreters
+Installed-Size: 1954
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 3.53.4-2ubuntu0.2
+Suggests: sqlite3-doc
+Depends: libc6 (>= 2.44)
+Filename: pool/universe/s/sqlite3/libsqlite3-tcl_3.53.4-2ubuntu0.2_arm64.deb
+Size: 758418
+SHA512: 647f5466005c272ca24adee23b3c63b77cb440c2eccd5652a4e0bea6a8fe22d491224821683db43aeea16daacced8d599148aca4f05e0c1c3214a43c356e7bc7
+Homepage: https://www.sqlite.org/
+Description: SQLite 3 Tcl bindings
+Description-md5: cb33fef2641311d660662ee9d18d437c
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: libsss-sudo
 Source: sssd
 Priority: extra
@@ -4146,6 +4419,28 @@ Homepage: https://opendev.org/openstack/manila
 Description: OpenStack shared file system as a service - Share server
 Description-md5: 53598b9980cb21643d8d022115bf9638
 Original-Maintainer: Chuck Short <zulcss@ubuntu.com>, Debian OpenStack <openstack-devel@lists.alioth.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: minicondor
+Source: condor
+Priority: optional
+Section: universe/science
+Installed-Size: 41
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 25.12.2+dfsg-1ubuntu0.1
+Replaces: minihtcondor
+Depends: condor (= 25.12.2+dfsg-1ubuntu0.1)
+Conflicts: minihtcondor
+Breaks: minihtcondor
+Filename: pool/universe/c/condor/minicondor_25.12.2+dfsg-1ubuntu0.1_arm64.deb
+Size: 7586
+SHA512: 49098063de7cce3ee339d391de0a94b598237c0fbbebdf604ec39c610c6e64345489a75523fa68cf5c8e44abea5a5d32a242b37243ddd96693a4eedfcaff7f16
+Homepage: https://htcondor.org/
+Description: distributed workload management system - single node configuration
+Description-md5: 64a5f1d5e54aaf43c721148c4382cfd3
+Original-Maintainer: Debian HPC Team <debian-hpc@lists.debian.org>
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
@@ -9643,6 +9938,30 @@ Homepage: https://www.speex.org/
 Description: Command-line tools for Speex codec
 Description-md5: c2d41f69467af36b7d3ef3d6b16fed57
 Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: sqlite3-tools
+Source: sqlite3
+Priority: optional
+Section: universe/database
+Installed-Size: 3715
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 3.53.4-2ubuntu0.2
+Replaces: sqlite3 (<< 3.46.1-3)
+Suggests: sqlite3-doc
+Depends: libc6 (>= 2.44), libsqlite3-0 (>= 3.38.0), libtcl8.6 (>= 8.6.0)
+Conflicts: emboss
+Breaks: sqlite3 (<< 3.46.1-3)
+Filename: pool/universe/s/sqlite3/sqlite3-tools_3.53.4-2ubuntu0.2_arm64.deb
+Size: 919688
+SHA512: 0d46e286d1ed825f2b7a8bdf48461c0430f4ac746e124f1b4c1725b37036b594487e64161f4a338297906ca171a07a14783881989e8a774e86914df53254eb73
+Homepage: https://www.sqlite.org/
+Description: Command line interface for SQLite 3 (tools)
+Description-md5: 196e0870c4640570edd3fa71f71c0c13
+Multi-Arch: foreign
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 

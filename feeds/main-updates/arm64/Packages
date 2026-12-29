@@ -3306,11 +3306,11 @@ Section: doc
 Installed-Size: 3679
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: all
-Version: 0.11.2-5.1ubuntu1.1
+Version: 0.11.2-5.1ubuntu1.2
 Depends: doc-base
-Filename: pool/main/j/jpeg-xl/jpeg-xl-doc_0.11.2-5.1ubuntu1.1_all.deb
-Size: 1053934
-SHA512: c7ae18892de6b4bfad8dd7e9ff576c34457649cec826aaa67e77ee743137af001072bfa0edd796af9201123035bab6259cdde9eb0254dd0657728bb0af29787c
+Filename: pool/main/j/jpeg-xl/jpeg-xl-doc_0.11.2-5.1ubuntu1.2_all.deb
+Size: 1053824
+SHA512: 86db8cec68c8ff508e617c93012aad8b233fcbb86470e6a8a99fb20b1a07763dc0421df827623079083abe6800e6a82aa7f81d1a7ebf6a04bba3e1db619d1c7a
 Homepage: https://github.com/libjxl/libjxl
 Description: JPEG XL Image Coding System - "JXL" (documentation)
 Description-md5: 44d36dcb17e9f8a2f9d692a76aa7613e
@@ -5786,11 +5786,11 @@ Section: libdevel
 Installed-Size: 805
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 0.11.2-5.1ubuntu1.1
-Depends: libbrotli-dev, libhwy-dev, libjxl0.11 (= 0.11.2-5.1ubuntu1.1), liblcms-dev
-Filename: pool/main/j/jpeg-xl/libjxl-dev_0.11.2-5.1ubuntu1.1_arm64.deb
-Size: 178806
-SHA512: 7f080a2cc69eaba2a05da6b656535b9df8b4d9fdb200b1848ac47e4287412a549c1a01dd8df84985902b0c7dde4bd7f4d424c20457c5967c70ca835c49e0a434
+Version: 0.11.2-5.1ubuntu1.2
+Depends: libbrotli-dev, libhwy-dev, libjxl0.11 (= 0.11.2-5.1ubuntu1.2), liblcms-dev
+Filename: pool/main/j/jpeg-xl/libjxl-dev_0.11.2-5.1ubuntu1.2_arm64.deb
+Size: 178844
+SHA512: 1c298463c9237bf56cb4e456e9cf87da887ad91cbc81e68b7064917e14dd535c9e7092530becd44caaf3e0938c7f0ce766d6ec89d4e5cb0f7b1690bba93c2ece
 Homepage: https://github.com/libjxl/libjxl
 Description: JPEG XL Image Coding System - "JXL" (development files)
 Description-md5: b0f8476f7b2325774208e2505204f826
@@ -5806,11 +5806,11 @@ Section: libs
 Installed-Size: 88
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 0.11.2-5.1ubuntu1.1
+Version: 0.11.2-5.1ubuntu1.2
 Depends: libc6 (>= 2.38), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.80.0), libjxl0.11 (>= 0.9.2)
-Filename: pool/main/j/jpeg-xl/libjxl-gdk-pixbuf_0.11.2-5.1ubuntu1.1_arm64.deb
-Size: 10062
-SHA512: 2a4e457b62bc541e67687500db179c9e849cf1a84be1be77fa54435a6f31a9e78441b9ebf96baff10b544dfe853068a447364c5c969ca26a66ba9c90e21fc17e
+Filename: pool/main/j/jpeg-xl/libjxl-gdk-pixbuf_0.11.2-5.1ubuntu1.2_arm64.deb
+Size: 10056
+SHA512: 8101465be9810861d19f1f6ef8e2e9ef97e5daec4e8b4b49ea4d9d4333b1a2f70c07b7b6062b79faaffe106c3c91654b1e24df0ca59b9260e1e6677c5f624fa1
 Homepage: https://github.com/libjxl/libjxl
 Description: JPEG XL Plugin for gdk-pixbuf
 Description-md5: 722e7530081fdffff675569ce23e4a40
@@ -5827,11 +5827,11 @@ Section: libs
 Installed-Size: 2659
 Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 0.11.2-5.1ubuntu1.1
+Version: 0.11.2-5.1ubuntu1.2
 Depends: libbrotli1 (>= 0.6.0), libc6 (>= 2.43), libhwy1t64 (>= 1.0.3), liblcms2-2 (>= 2.13), libstdc++6 (>= 12)
-Filename: pool/main/j/jpeg-xl/libjxl0.11_0.11.2-5.1ubuntu1.1_arm64.deb
-Size: 903718
-SHA512: 79ed7de88c5a3cb76d92e658ffc7d6bda9546fdba0508ebb44848243b84e4ebb8248513c115daff9d7a327964ae07aa06eb16365a3bce272e8be30e5f0b4a983
+Filename: pool/main/j/jpeg-xl/libjxl0.11_0.11.2-5.1ubuntu1.2_arm64.deb
+Size: 903486
+SHA512: 2c5821921577510a4566d19c423691d5d6fb1a2fef5b51c24c734a895043589cac52833b8756013624c8dd96c88f9fd1cba2957834c08067a9c95f944b727be0
 Homepage: https://github.com/libjxl/libjxl
 Description: JPEG XL Image Coding System - "JXL" (shared libraries)
 Description-md5: 944b209f63240a6ed87a3f696edc166e
