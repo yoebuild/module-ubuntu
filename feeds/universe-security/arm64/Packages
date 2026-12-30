@@ -614,6 +614,49 @@ Original-Maintainer: Debian HPC Team <debian-hpc@lists.debian.org>
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: cryptsetup-ssh
+Source: cryptsetup
+Priority: optional
+Section: universe/admin
+Installed-Size: 186
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 2:2.8.7-1ubuntu3.1
+Recommends: cryptsetup-bin (>= 2:2.8.7-1ubuntu3.1)
+Replaces: cryptsetup (<< 2:2.5.0~rc1-3), cryptsetup-bin (<< 2:2.5.0~rc1-3)
+Depends: libc6 (>= 2.38), libcryptsetup12 (>= 2:2.7), libjson-c5 (>= 0.15), libssh-4 (>= 0.8.0)
+Breaks: cryptsetup (<< 2:2.5.0~rc1-3), cryptsetup-bin (<< 2:2.5.0~rc1-3)
+Filename: pool/universe/c/cryptsetup/cryptsetup-ssh_2.8.7-1ubuntu3.1_arm64.deb
+Size: 22308
+SHA512: 26ecb1551de3a86f6be7d1ec63c8e0166f3f588045088fb5c794bd619a97858c8a844ea4d30761ce6e6c73ede400addbc7ba616127350753140676843a9b50ef
+Homepage: https://gitlab.com/cryptsetup/cryptsetup
+Description: disk encryption support - experimental SSH token handler
+Description-md5: 2da5a17c380bf0b79a11ebac69047c2b
+Multi-Arch: foreign
+Original-Maintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: cryptsetup-suspend
+Source: cryptsetup
+Priority: optional
+Section: universe/admin
+Installed-Size: 141
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 2:2.8.7-1ubuntu3.1
+Depends: cryptsetup-initramfs (>= 2:2.8.7-1ubuntu3.1), initramfs-tools-core, kbd, systemd, libc6 (>= 2.38), libcryptsetup12 (>= 2:2.1)
+Filename: pool/universe/c/cryptsetup/cryptsetup-suspend_2.8.7-1ubuntu3.1_arm64.deb
+Size: 19608
+SHA512: 0b91fdab0c36f8491a2772ce72d52cad57060f534685fb9e702e422b07bc869a49395f85d10ed0fba287545547dfd1d310c0bd427211bca9b344eb74c9fd9ec1
+Homepage: https://gitlab.com/cryptsetup/cryptsetup
+Description: disk encryption support - suspend mode integration
+Description-md5: d9058ae0716be5818faf97597b305348
+Multi-Arch: foreign
+Original-Maintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: dbus
 Priority: important
 Section: universe/devel
@@ -4305,6 +4348,69 @@ Description: simple display manager (Vala files)
 Description-md5: 29ca9382961ee309d0a4a102aab5d35f
 Multi-Arch: same
 Original-Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: liquidsoap
+Priority: optional
+Section: universe/sound
+Installed-Size: 110107
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 2.4.2-1ubuntu1.1
+Recommends: logrotate, vorbis-tools, vorbisgain
+Suggests: festival, icecast2, liquidsoap-docs, mplayer, yt-dlp
+Depends: adduser, curl, libcamomile-ocaml-data (>= 1.0.0), ocaml-base, libbase-ocaml-e7ls9, libdune-ocaml-wo5c3, libgen-ocaml-6a3h1, libppx-hash-ocaml-n0xb8, libppx-string-ocaml-lobs1, libsedlex-ocaml-745e0, libsexplib0-ocaml-glwc7, libstdlib-ocaml-1ltp0, libxml-light-ocaml-04lg5, libao4 (>= 1.1.0), libasound2t64 (>= 1.0.16), libavcodec62 (>= 7:8.1.2), libavdevice62 (>= 7:8.1.2), libavfilter11 (>= 7:8.1.2), libavformat62 (>= 7:8.1.2), libavutil60 (>= 7:8.1.2), libc6 (>= 2.44), libcurl3t64-gnutls (>= 7.83.0), libfaad2 (>= 2.7), libflac14 (>= 1.5.0), libgcc-s1 (>= 3.0), libgd3 (>= 2.1.0~alpha~), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, liblo7 (>= 0.26~repack), libmad0 (>= 0.15.1b), libmp3lame0 (>= 3.100), libogg0 (>= 1.0rc3), libopus0 (>= 1.1), libportaudio2 (>= 19+svn20101113), libpulse0 (>= 0.99.1), libsamplerate0 (>= 0.1.9), libshine3 (>= 3.1.0), libsoundtouch1 (>= 2.0.0), libspeex1 (>= 1.2~), libssl4 (>= 4.0.0), libstdc++6 (>= 12), libswresample6 (>= 7:8.1.2), libswscale9 (>= 7:8.1.2), libtheoradec2 (>= 1.2), libtheoraenc2 (>= 1.2), libvorbis0a (>= 1.1.2), libvorbisenc2 (>= 1.1.2), libvorbisfile3 (>= 1.1.2), libx11-6, libxft2 (>> 2.1.1)
+Filename: pool/universe/l/liquidsoap/liquidsoap_2.4.2-1ubuntu1.1_arm64.deb
+Size: 22574046
+SHA512: 328b15851322be2bfb2a55bc04f69fa1b1e342a5e046adc772e6c81339e6cee3ecaaff290693a8fa7bcf718a61cd61070c74b4e83d8be0fcf7b05e60b2d03eb3
+Homepage: https://www.liquidsoap.info/
+Description: audio streaming language
+Description-md5: fc328717eb3b7dd025b3d404c85fc375
+Original-Maintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: liquidsoap-doc
+Source: liquidsoap
+Priority: optional
+Section: universe/doc
+Installed-Size: 9671
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: all
+Version: 2.4.2-1ubuntu1.1
+Replaces: liquidsoap (<< 2.2.2)
+Suggests: liquidsoap
+Breaks: liquidsoap (<< 2.2.2)
+Filename: pool/universe/l/liquidsoap/liquidsoap-doc_2.4.2-1ubuntu1.1_all.deb
+Size: 2352214
+SHA512: 6f32eca5d05a44c7c5ed6c4edcadea2877a09ce8abc5c63a6ca63863372e48b22edb1891b99742a5a299b6916b94ba641d3ecb65ac13f8133b7dc642ccdc3a5e
+Homepage: https://www.liquidsoap.info/
+Description: Documentation for Liquidsoap
+Description-md5: 7e7a62a559d93692d981f218e05f4f9e
+Multi-Arch: foreign
+Original-Maintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: liquidsoap-mode
+Source: liquidsoap
+Priority: optional
+Section: universe/editors
+Installed-Size: 645
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: all
+Version: 2.4.2-1ubuntu1.1
+Recommends: emacs (>= 46.0)
+Suggests: liquidsoap
+Enhances: emacs, emacs24, emacs25
+Filename: pool/universe/l/liquidsoap/liquidsoap-mode_2.4.2-1ubuntu1.1_all.deb
+Size: 73282
+SHA512: f29e9daa9b3e2ae44a6208efd7436e4c689cdeea50931d24b7c0addae6e01be13addb653096d9a743141cd644a9a7fdbd3781868179d3a531259ca292180ad65
+Homepage: https://www.liquidsoap.info/
+Description: Emacs mode for editing Liquidsoap code
+Description-md5: 2f409ad96550ec4a40fbb458fcaceb00
+Original-Maintainer: Debian OCaml Maintainers <debian-ocaml-maint@lists.debian.org>
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 

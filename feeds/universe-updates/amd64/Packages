@@ -603,6 +603,153 @@ Description-md5: cf64b2d72dcca1e78fe3587b4feedd95
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: condor
+Priority: optional
+Section: universe/science
+Installed-Size: 28263
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 25.12.2+dfsg-1ubuntu0.1
+Recommends: bash-completion, openssh-server
+Replaces: condor-upgrade-checks, htcondor
+Suggests: docker.io, coop-computing-tools, singularity-container, slurm-client
+Depends: adduser, libdate-manip-perl, python3, python3-cryptography, python3-requests, libcom-err2, libgssapi-krb5-2, libk5crypto3, libkrb5-3, libkrb5support0, libmunge2, net-tools, cryptsetup, libjs-bootstrap5, libjs-jquery, jq, libscitokens0t64, libssl4 (>= 4.0.0), libvomsapi1t64, perl:any, python3:any, libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.3.1), libgomp1 (>= 4.9), libpcre2-8-0 (>= 10.22), libsqlite3-0 (>= 3.7.6.1), libstdc++6 (>= 14), libuuid1 (>= 2.16)
+Conflicts: condor-upgrade-checks, htcondor
+Breaks: condor-upgrade-checks, htcondor
+Filename: pool/universe/c/condor/condor_25.12.2+dfsg-1ubuntu0.1_amd64.deb
+Size: 9206466
+SHA512: db6d0cc562711c52031919c8d96a71da9cf53e5147c348151140234cb2e5eb5320eececfe9f85200fb07a24bd87f220f934681f6c75b81d3c36b93a43adf2133
+Homepage: https://htcondor.org/
+Description: distributed workload management system
+Description-md5: 903f297977fa999b1736134b3022d178
+Original-Maintainer: Debian HPC Team <debian-hpc@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: condor-annex-ec2
+Source: condor
+Priority: optional
+Section: universe/science
+Installed-Size: 61
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 25.12.2+dfsg-1ubuntu0.1
+Replaces: htcondor-annex-ec2
+Depends: condor (= 25.12.2+dfsg-1ubuntu0.1)
+Conflicts: htcondor-annex-ec2
+Breaks: htcondor-annex-ec2
+Filename: pool/universe/c/condor/condor-annex-ec2_25.12.2+dfsg-1ubuntu0.1_amd64.deb
+Size: 11472
+SHA512: 685fda03cfebbdd4eaeca9347db6b395579b5569c468a0d4cd351633676143b366ded5a19a9c189792a0682605e0fcdcc4efe600f10c049b983b1abd9da479fb
+Homepage: https://htcondor.org/
+Description: distributed workload management system - single node configuration
+Description-md5: 256d7ce677a31a23861328d118692acd
+Original-Maintainer: Debian HPC Team <debian-hpc@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: condor-dev
+Source: condor
+Priority: optional
+Section: universe/libdevel
+Installed-Size: 2576
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 25.12.2+dfsg-1ubuntu0.1
+Replaces: htcondor-dev
+Conflicts: htcondor-dev
+Breaks: htcondor-dev
+Filename: pool/universe/c/condor/condor-dev_25.12.2+dfsg-1ubuntu0.1_amd64.deb
+Size: 439010
+SHA512: a1ac7372fe1b26c4b355ccf12a9a0b961c6b9c871d528dc74ba9503fb5ca44bb4339303f7bb7e61906fbbc106c1720a887898a409f5ae605c1b24441ae7ed1a4
+Homepage: https://htcondor.org/
+Description: distributed workload management system - development files
+Description-md5: dc9a883b5eba811692b8493cb216896e
+Original-Maintainer: Debian HPC Team <debian-hpc@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: condor-doc
+Source: condor
+Priority: optional
+Section: universe/doc
+Installed-Size: 317
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: all
+Version: 25.12.2+dfsg-1ubuntu0.1
+Replaces: htcondor-doc
+Conflicts: htcondor-doc
+Breaks: htcondor-doc
+Filename: pool/universe/c/condor/condor-doc_25.12.2+dfsg-1ubuntu0.1_all.deb
+Size: 74790
+SHA512: 19329f06c2523fed91b622ed466abb7b602c90d7213009b4f4801818cba5f20d8f4f32148cd77aad886d7ad9f86424b6e57a298c03a2179bce14c7c8a60b3b2b
+Homepage: https://htcondor.org/
+Description: distributed workload management system - documentation
+Description-md5: 3488e078f56320a592df953086a4149a
+Original-Maintainer: Debian HPC Team <debian-hpc@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: condor-kbdd
+Source: condor
+Priority: optional
+Section: universe/science
+Installed-Size: 90
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 25.12.2+dfsg-1ubuntu0.1
+Depends: condor (= 25.12.2+dfsg-1ubuntu0.1), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libgcc-s1 (>= 3.3.1), libgomp1 (>= 4.2.1), libpcre2-8-0 (>= 10.22), libsqlite3-0 (>= 3.5.9), libssl4 (>= 4.0.0), libstdc++6 (>= 9), libsystemd0, libuuid1 (>= 2.16), libx11-6, libxss1
+Filename: pool/universe/c/condor/condor-kbdd_25.12.2+dfsg-1ubuntu0.1_amd64.deb
+Size: 24254
+SHA512: 2ad5f44d55e26d17cfb5149c22c3e286a7fa7156c61eef509018a6fda1cd26de8448c086111d491790af0ff00c981baf5527d67c4c2afe97a336065298fbe62a
+Homepage: https://htcondor.org/
+Description: distributed workload management system - single node configuration
+Description-md5: 34799ec840529814fe4f36c1d93cf0b4
+Original-Maintainer: Debian HPC Team <debian-hpc@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: condor-test
+Source: condor
+Priority: optional
+Section: universe/science
+Installed-Size: 588
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 25.12.2+dfsg-1ubuntu0.1
+Replaces: htcondor-test
+Depends: condor (= 25.12.2+dfsg-1ubuntu0.1), python3:any, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libgomp1 (>= 4.2.1), libpcre2-8-0 (>= 10.22), libsqlite3-0 (>= 3.6.5), libssl4 (>= 4.0.0), libstdc++6 (>= 13.1), libuuid1 (>= 2.16)
+Conflicts: htcondor-test
+Breaks: htcondor-test
+Filename: pool/universe/c/condor/condor-test_25.12.2+dfsg-1ubuntu0.1_amd64.deb
+Size: 147112
+SHA512: 3b9ea066bcb4bbff48b2e17394566002c1c8e0356c2f492cca7d83ad5fa430500d513dfcfe1c89aeb071b59a5e64839ecb13f0f73fc1c69ee6eb944b69374241
+Homepage: https://htcondor.org/
+Description: distributed workload management system - single node configuration
+Description-md5: 23df4e2743d110a3edd84ae414566112
+Original-Maintainer: Debian HPC Team <debian-hpc@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: condor-vm-gahp
+Source: condor
+Priority: optional
+Section: universe/science
+Installed-Size: 190
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 25.12.2+dfsg-1ubuntu0.1
+Depends: condor (= 25.12.2+dfsg-1ubuntu0.1), libvirt0 (>= 0.5.0), passt, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libgomp1 (>= 4.2.1), libpcre2-8-0 (>= 10.22), libsqlite3-0 (>= 3.5.9), libssl4 (>= 4.0.0), libstdc++6 (>= 13), libuuid1 (>= 2.16)
+Filename: pool/universe/c/condor/condor-vm-gahp_25.12.2+dfsg-1ubuntu0.1_amd64.deb
+Size: 64752
+SHA512: 0018d3e9f002e94ba925be0efd29514eef2f3c61bed549fe6155e3fab6a47c33ff6a1a5f667d2d917e9fd441d9209991fa72ef6046496334aafa446c12570055
+Homepage: https://htcondor.org/
+Description: distributed workload management system - single node configuration
+Description-md5: 3ff25c27edfd3342a2a73caf334ad300
+Original-Maintainer: Debian HPC Team <debian-hpc@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: crac-criu
 Priority: optional
 Section: universe/admin
@@ -619,6 +766,49 @@ Homepage: https://openjdk.org/projects/crac/
 Description: Derivative of checkpoint restore in userspace (criu)
 Description-md5: 342422a7b5e33f132ae25a760314d5d6
 Original-Maintainer: Pushkar Kulkarni <pushkar.kulkarni@canonical.com>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: cryptsetup-ssh
+Source: cryptsetup
+Priority: optional
+Section: universe/admin
+Installed-Size: 102
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 2:2.8.7-1ubuntu3.1
+Recommends: cryptsetup-bin (>= 2:2.8.7-1ubuntu3.1)
+Replaces: cryptsetup (<< 2:2.5.0~rc1-3), cryptsetup-bin (<< 2:2.5.0~rc1-3)
+Depends: libc6 (>= 2.38), libcryptsetup12 (>= 2:2.7), libjson-c5 (>= 0.15), libssh-4 (>= 0.8.0)
+Breaks: cryptsetup (<< 2:2.5.0~rc1-3), cryptsetup-bin (<< 2:2.5.0~rc1-3)
+Filename: pool/universe/c/cryptsetup/cryptsetup-ssh_2.8.7-1ubuntu3.1_amd64.deb
+Size: 22134
+SHA512: 5f6f757360dd36de54f907b8d2a03063ef4581c53d47fe73b1ebdc6e721086e4f18b296944ef57efc8afb822688ab4d662350009a4d3fabf7141e8579ce636c7
+Homepage: https://gitlab.com/cryptsetup/cryptsetup
+Description: disk encryption support - experimental SSH token handler
+Description-md5: 2da5a17c380bf0b79a11ebac69047c2b
+Multi-Arch: foreign
+Original-Maintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: cryptsetup-suspend
+Source: cryptsetup
+Priority: optional
+Section: universe/admin
+Installed-Size: 89
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 2:2.8.7-1ubuntu3.1
+Depends: cryptsetup-initramfs (>= 2:2.8.7-1ubuntu3.1), initramfs-tools-core, kbd, systemd, libc6 (>= 2.38), libcryptsetup12 (>= 2:2.1)
+Filename: pool/universe/c/cryptsetup/cryptsetup-suspend_2.8.7-1ubuntu3.1_amd64.deb
+Size: 19642
+SHA512: 00f01b5f2d27d3b019441d8737b8bb2580a12e04d73f8ee00fb590d22bd411d888383819391f1cb7d59ade1641ef0e73bcffa748f234192c5d541bac9e98444c
+Homepage: https://gitlab.com/cryptsetup/cryptsetup
+Description: disk encryption support - suspend mode integration
+Description-md5: d9058ae0716be5818faf97597b305348
+Multi-Arch: foreign
+Original-Maintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
@@ -2913,6 +3103,26 @@ Description: basic programs to authenticate using MIT Kerberos
 Description-md5: b10599fa748131166d0b1a01617ee6ce
 Multi-Arch: foreign
 Original-Maintainer: Sam Hartman <hartmans@debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: lemon
+Source: sqlite3
+Priority: optional
+Section: universe/devel
+Installed-Size: 437
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 3.53.4-2ubuntu0.2
+Depends: libc6 (>= 2.38)
+Filename: pool/universe/s/sqlite3/lemon_3.53.4-2ubuntu0.2_amd64.deb
+Size: 63444
+SHA512: 3b75f922251d858e08f34a0f0078252e44f329d120167831853a749814b6767edbe23557c8c048a5623411949e2946d33e2131b0a43a866ab4b62f6d6ec2a67c
+Homepage: https://www.sqlite.org/
+Description: LALR(1) Parser Generator for C or C++
+Description-md5: 867ddd6dcabf45fb31853e332c544f1f
+Multi-Arch: foreign
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
@@ -5617,6 +5827,68 @@ Original-Maintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: libsqlite3-ext-csv
+Source: sqlite3
+Priority: optional
+Section: universe/libs
+Installed-Size: 287
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 3.53.4-2ubuntu0.2
+Suggests: sqlite3-doc
+Depends: libc6 (>= 2.38), libsqlite3-0 (= 3.53.4-2ubuntu0.2)
+Filename: pool/universe/s/sqlite3/libsqlite3-ext-csv_3.53.4-2ubuntu0.2_amd64.deb
+Size: 8634
+SHA512: 86fe68b3b5b6c94b2c463340a0fbf87d35c735fb9961259cb722183297bb2b63b5e669c0f517247b35628c73e191f8a55353f9483df3ef0534c277b9f265d15e
+Homepage: https://www.sqlite.org/
+Description: SQLite 3 CSV extension
+Description-md5: 441afe39b2c54fcd3a6357b0c39f0cb6
+Multi-Arch: same
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libsqlite3-ext-icu
+Source: sqlite3
+Priority: optional
+Section: universe/libs
+Installed-Size: 287
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 3.53.4-2ubuntu0.2
+Suggests: sqlite3-doc
+Depends: libc6 (>= 2.4), libicu78 (>= 78.1-1~), libsqlite3-0 (= 3.53.4-2ubuntu0.2)
+Filename: pool/universe/s/sqlite3/libsqlite3-ext-icu_3.53.4-2ubuntu0.2_amd64.deb
+Size: 6982
+SHA512: ec11872404f5904fa889c60224834ac9a47fca6e52b7ba2af2402c9122797d5447665f2cf679a465ebd1bfcaaaaca3ca08b0bb4e6cd3a437766bfaa5ee1fef30
+Homepage: https://www.sqlite.org/
+Description: SQLite 3 ICU extension
+Description-md5: 6868957f7498f49e32a6cff179e204d7
+Multi-Arch: same
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libsqlite3-tcl
+Source: sqlite3
+Priority: optional
+Section: universe/interpreters
+Installed-Size: 1897
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 3.53.4-2ubuntu0.2
+Suggests: sqlite3-doc
+Depends: libc6 (>= 2.44)
+Filename: pool/universe/s/sqlite3/libsqlite3-tcl_3.53.4-2ubuntu0.2_amd64.deb
+Size: 774350
+SHA512: 9d71b88937e68b4d1a7270563af81aaa2c7e0293053380eaabf06b5e98606ad29abae5b2e653eb55790d03e5417f179ebebfad45020938efc060d35189914124
+Homepage: https://www.sqlite.org/
+Description: SQLite 3 Tcl bindings
+Description-md5: cb33fef2641311d660662ee9d18d437c
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: libsss-sudo
 Source: sssd
 Priority: extra
@@ -6480,6 +6752,28 @@ Homepage: https://opendev.org/openstack/manila
 Description: OpenStack shared file system as a service - Share server
 Description-md5: 53598b9980cb21643d8d022115bf9638
 Original-Maintainer: Chuck Short <zulcss@ubuntu.com>, Debian OpenStack <openstack-devel@lists.alioth.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: minicondor
+Source: condor
+Priority: optional
+Section: universe/science
+Installed-Size: 41
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 25.12.2+dfsg-1ubuntu0.1
+Replaces: minihtcondor
+Depends: condor (= 25.12.2+dfsg-1ubuntu0.1)
+Conflicts: minihtcondor
+Breaks: minihtcondor
+Filename: pool/universe/c/condor/minicondor_25.12.2+dfsg-1ubuntu0.1_amd64.deb
+Size: 7586
+SHA512: 9dd4bb213299c64d5e2ff1afe9c69bde48353509187451be63332822a25e93cf24d7d69107a59a2e515d0596e305c0a5957c6754be19b3d01b587d3fe7d7d3c2
+Homepage: https://htcondor.org/
+Description: distributed workload management system - single node configuration
+Description-md5: 64a5f1d5e54aaf43c721148c4382cfd3
+Original-Maintainer: Debian HPC Team <debian-hpc@lists.debian.org>
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
@@ -12856,6 +13150,30 @@ Homepage: https://www.speex.org/
 Description: Command-line tools for Speex codec
 Description-md5: c2d41f69467af36b7d3ef3d6b16fed57
 Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: sqlite3-tools
+Source: sqlite3
+Priority: optional
+Section: universe/database
+Installed-Size: 3577
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 3.53.4-2ubuntu0.2
+Replaces: sqlite3 (<< 3.46.1-3)
+Suggests: sqlite3-doc
+Depends: libc6 (>= 2.44), libsqlite3-0 (>= 3.38.0), libtcl8.6 (>= 8.6.0)
+Conflicts: emboss
+Breaks: sqlite3 (<< 3.46.1-3)
+Filename: pool/universe/s/sqlite3/sqlite3-tools_3.53.4-2ubuntu0.2_amd64.deb
+Size: 917482
+SHA512: dccd2a24dde48d4e16fafc538ba2f3c2bcb6ae4ad07a4075bd7ae20f39f837202ebf2c43cc73172892005d271486a63d8c75670c526e0a1ba06a90900516b6d7
+Homepage: https://www.sqlite.org/
+Description: Command line interface for SQLite 3 (tools)
+Description-md5: 196e0870c4640570edd3fa71f71c0c13
+Multi-Arch: foreign
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 

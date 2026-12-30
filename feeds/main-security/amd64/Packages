@@ -792,6 +792,74 @@ Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 Task: cloud-minimal, ubuntu-desktop-minimal, ubuntu-desktop, cloud-image, server-minimal, ubuntu-wsl, ubuntu-desktop-raspi, xubuntu-minimal, xubuntu-desktop, ubuntustudio-desktop, ubuntustudio-desktop-core, ubuntu-mate-core, ubuntu-mate-desktop, edubuntu-desktop-gnome-minimal, edubuntu-desktop-gnome, edubuntu-desktop-gnome-raspi
 
+Package: cryptsetup
+Priority: optional
+Section: admin
+Installed-Size: 476
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 2:2.8.7-1ubuntu3.1
+Recommends: dracut | cryptsetup-initramfs
+Suggests: dosfstools, keyutils, liblocale-gettext-perl
+Depends: cryptsetup-bin (>= 2:2.7.2-1), dmsetup, debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.38)
+Conflicts: cryptsetup-nuke-password (<< 5~)
+Filename: pool/main/c/cryptsetup/cryptsetup_2.8.7-1ubuntu3.1_amd64.deb
+Size: 228446
+SHA512: 117c3b1d0ae4a8c2bc9c5ccceae1a1e78cbc02f28fa35ba4dfd6f3bcf33fd0ad19c69e4227fe31180805df0ca2ec7bf89aa6859580ce330267a02b269090e393
+Homepage: https://gitlab.com/cryptsetup/cryptsetup
+Description: disk encryption support - startup scripts
+Description-md5: 109c1fbecc9a2c070cf7023e889b3839
+Multi-Arch: foreign
+Original-Maintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Task: ubuntu-live, cloud-image, cloud-image, server-minimal, server, ubuntu-server-raspi, kubuntu-desktop, kubuntu-full, xubuntu-live, lubuntu-desktop-minimal, lubuntu-desktop, ubuntustudio-desktop, ubuntustudio-desktop-core, ubuntukylin-live, ubuntu-mate-live, ubuntu-budgie-live, ubuntu-unity-desktop, edubuntu-live, ubuntucinnamon-live
+
+Package: cryptsetup-bin
+Source: cryptsetup
+Priority: optional
+Section: admin
+Installed-Size: 652
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 2:2.8.7-1ubuntu3.1
+Depends: libblkid1 (>= 2.24.2), libc6 (>= 2.38), libcryptsetup12 (>= 2:2.8), libpopt0 (>= 1.14), libuuid1 (>= 2.16)
+Filename: pool/main/c/cryptsetup/cryptsetup-bin_2.8.7-1ubuntu3.1_amd64.deb
+Size: 230242
+SHA512: 16091ba5da0765b7da6a3109497779bdf639d427e4ca294e89e29e5de2631b28e4a5f0895c9c158009f87aba334172b20bd9480d694cf14e69235fe3046e87c0
+Homepage: https://gitlab.com/cryptsetup/cryptsetup
+Description: disk encryption support - command line tools
+Description-md5: f246d77fd4a53179a8cc7416283d0181
+Multi-Arch: foreign
+Original-Maintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Task: ubuntu-live, cloud-image, cloud-image, server-minimal, server, ubuntu-server-raspi, kubuntu-desktop, kubuntu-full, xubuntu-live, lubuntu-desktop-minimal, lubuntu-desktop, ubuntustudio-desktop, ubuntustudio-desktop-core, ubuntukylin-live, ubuntu-mate-live, ubuntu-budgie-live, ubuntu-unity-desktop, edubuntu-live, ubuntucinnamon-live
+
+Package: cryptsetup-initramfs
+Source: cryptsetup
+Priority: optional
+Section: admin
+Installed-Size: 116
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: all
+Version: 2:2.8.7-1ubuntu3.1
+Recommends: console-setup, kbd, plymouth
+Replaces: cryptsetup (<< 2:2.0.3-1)
+Depends: busybox, cryptsetup (>= 2:2.8.7-1ubuntu3.1), initramfs-tools (>= 0.137) | linux-initramfs-tool, debconf (>= 0.5) | debconf-2.0
+Conflicts: lvm2 (<< 2.03.15-1)
+Breaks: cryptsetup (<< 2:2.0.3-1), libcryptsetup12 (<< 2:2.7.2-1)
+Filename: pool/main/c/cryptsetup/cryptsetup-initramfs_2.8.7-1ubuntu3.1_all.deb
+Size: 35130
+SHA512: 0fd09c0f49d76d3a9ea7f8bcbef9a71165ad9f6dac82c6c89d44761c8cdd1a7ccc737f9aa7c0574ba39817b6e005a287bcba263c69bacde241657f9534911bcd
+Homepage: https://gitlab.com/cryptsetup/cryptsetup
+Description: disk encryption support - initramfs integration
+Description-md5: cac39fb1e64bce69f201398c1e1e437a
+Original-Maintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Task: ubuntu-live, kubuntu-desktop, kubuntu-full, xubuntu-live, lubuntu-live, ubuntustudio-dvd-live, ubuntustudio-live, ubuntu-mate-live, ubuntu-budgie-live, ubuntu-unity-desktop
+
 Package: cups
 Priority: optional
 Section: net
@@ -3889,6 +3957,47 @@ Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 Task: xubuntu-desktop, ubuntu-unity-desktop, ubuntucinnamon-desktop, ubuntucinnamon-desktop-raspi
 
+Package: libcryptsetup-dev
+Source: cryptsetup
+Priority: optional
+Section: libdevel
+Installed-Size: 175
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 2:2.8.7-1ubuntu3.1
+Depends: libblkid-dev, libcryptsetup12 (= 2:2.8.7-1ubuntu3.1), libdevmapper-dev, libjson-c-dev, libssl-dev, uuid-dev
+Filename: pool/main/c/cryptsetup/libcryptsetup-dev_2.8.7-1ubuntu3.1_amd64.deb
+Size: 32482
+SHA512: 1205bc5c9fbb47cbbd470cac51abe3458db0f33948498d131f0085ea4ca759bf296e2e2b4766da9892f526d419215b22fe7770abbff2dab1160383db9ad9cf54
+Homepage: https://gitlab.com/cryptsetup/cryptsetup
+Description: disk encryption support - development files
+Description-md5: f9f5cbe91fe7a25a22798d2891748370
+Multi-Arch: same
+Original-Maintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libcryptsetup12
+Source: cryptsetup
+Priority: important
+Section: libs
+Installed-Size: 665
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 2:2.8.7-1ubuntu3.1
+Depends: libblkid1 (>= 2.17.2), libc6 (>= 2.38), libdevmapper1.02.1 (>= 2:1.02.197), libjson-c5 (>= 0.15), libssl4 (>= 4.0.0), libuuid1 (>= 2.16)
+Filename: pool/main/c/cryptsetup/libcryptsetup12_2.8.7-1ubuntu3.1_amd64.deb
+Size: 272892
+SHA512: e98ae345a9cc242cd8c323441b9aefeed27418903f9bc6069d3351ce0ff4ad1bb87e4f6901471b93858e4d8b0d782ab58e84fe1251dc1f1d12d2ef0d1adc5f48
+Homepage: https://gitlab.com/cryptsetup/cryptsetup
+Description: disk encryption support - shared library
+Description-md5: 4d51c661b0adee027561376db6e58853
+Multi-Arch: same
+Original-Maintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Task: minimal, server-minimal
+
 Package: libcups2-dev
 Source: cups
 Priority: optional
@@ -6858,6 +6967,49 @@ Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debi
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 Task: ubuntu-desktop-minimal, ubuntu-desktop, ubuntu-desktop-raspi, kubuntu-desktop, kubuntu-full, xubuntu-minimal, xubuntu-desktop, lubuntu-desktop-minimal, lubuntu-desktop, ubuntustudio-desktop, ubuntustudio-desktop-core, ubuntukylin-desktop, ubuntukylin-desktop, ubuntukylin-desktop-minimal, ubuntu-mate-core, ubuntu-mate-desktop, ubuntu-budgie-desktop-minimal, ubuntu-budgie-desktop, ubuntu-budgie-desktop-raspi, ubuntu-unity-desktop, edubuntu-desktop-gnome-minimal, edubuntu-desktop-gnome, edubuntu-desktop-gnome-raspi, ubuntucinnamon-desktop-minimal, ubuntucinnamon-desktop, ubuntucinnamon-desktop, ubuntucinnamon-desktop-raspi
+
+Package: libsqlite3-0
+Source: sqlite3
+Priority: important
+Section: libs
+Installed-Size: 1872
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 3.53.4-2ubuntu0.2
+Depends: libc6 (>= 2.44)
+Breaks: crowdsec (<< 1.4), python-migrate (<< 0.11.0-4~), python3-migrate (<< 0.11.0-4~)
+Filename: pool/main/s/sqlite3/libsqlite3-0_3.53.4-2ubuntu0.2_amd64.deb
+Size: 751116
+SHA512: ebdfee7d5317137c760d93539e1d1620f4bb47c678c9a0f8f6c578f87b5316d145ad1a12ee97a9df950defa5d729d44ba10434dc0a15d9a490a400046ea46ce8
+Homepage: https://www.sqlite.org/
+Description: SQLite 3 shared library
+Description-md5: 701b171ca60f3c96227ee4783a35419c
+Multi-Arch: same
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Task: cloud-minimal, minimal, server-minimal
+
+Package: libsqlite3-dev
+Source: sqlite3
+Priority: optional
+Section: libdevel
+Installed-Size: 3531
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 3.53.4-2ubuntu0.2
+Suggests: sqlite3-doc
+Depends: libsqlite3-0 (= 3.53.4-2ubuntu0.2), libc-dev
+Filename: pool/main/s/sqlite3/libsqlite3-dev_3.53.4-2ubuntu0.2_amd64.deb
+Size: 962562
+SHA512: b821f2030f8b6096ca4ba7e6821b17ac0b2b735957a9d5fc9a920c7490d345c42867aaa0d814f54c353ce7502dcd087d32e7211d79844b586507d81b9e044977
+Homepage: https://www.sqlite.org/
+Description: SQLite 3 development files
+Description-md5: 6387c6fc4f6fed646a1e0a793253786e
+Multi-Arch: same
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
 Package: libsss-certmap-dev
 Source: sssd
@@ -20480,6 +20632,46 @@ Description: Documentation for speex
 Description-md5: 781c28c25cd4fa72bbb3a3a126d089f3
 Multi-Arch: foreign
 Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: sqlite3
+Priority: optional
+Section: misc
+Installed-Size: 2261
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Version: 3.53.4-2ubuntu0.2
+Suggests: sqlite3-doc
+Depends: libc6 (>= 2.44), libreadline8t64 (>= 6.0), zlib1g (>= 1:1.2.0), libsqlite3-0 (= 3.53.4-2ubuntu0.2)
+Filename: pool/main/s/sqlite3/sqlite3_3.53.4-2ubuntu0.2_amd64.deb
+Size: 947602
+SHA512: 6670b8c7d6d72e7ca4f7a53abcec0e1b403dc9181f7a88259ca3cecbfcc6b4e06222d853a16c9bb4ef35fd225c5220b145eeeaa1b0826ec7f364040eee873929
+Homepage: https://www.sqlite.org/
+Description: Command line interface for SQLite 3
+Description-md5: 60cd5a660be500525f955c43bd7981cf
+Multi-Arch: foreign
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: sqlite3-doc
+Source: sqlite3
+Priority: optional
+Section: doc
+Installed-Size: 30633
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: all
+Version: 3.53.4-2ubuntu0.2
+Recommends: sqlite3
+Filename: pool/main/s/sqlite3/sqlite3-doc_3.53.4-2ubuntu0.2_all.deb
+Size: 7792906
+SHA512: b168db15da173983a226c409f56414ad34ff4c4720d50616ba06703b067eedec4f28b515073f321fecee03b004658453d023e82b1b1368ff850b135187c33c8d
+Homepage: https://www.sqlite.org/
+Description: SQLite 3 documentation
+Description-md5: 012466e9aa8467597bb2ec5a942a4472
+Multi-Arch: foreign
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 

@@ -792,6 +792,74 @@ Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 Task: cloud-minimal, ubuntu-desktop-minimal, ubuntu-desktop, cloud-image, server-minimal, ubuntu-wsl, ubuntu-desktop-raspi, xubuntu-minimal, xubuntu-desktop, ubuntustudio-desktop, ubuntustudio-desktop-core, ubuntu-mate-core, ubuntu-mate-desktop, edubuntu-desktop-gnome-minimal, edubuntu-desktop-gnome, edubuntu-desktop-gnome-raspi
 
+Package: cryptsetup
+Priority: optional
+Section: admin
+Installed-Size: 572
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 2:2.8.7-1ubuntu3.1
+Recommends: dracut | cryptsetup-initramfs
+Suggests: dosfstools, keyutils, liblocale-gettext-perl
+Depends: cryptsetup-bin (>= 2:2.7.2-1), dmsetup, debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.38)
+Conflicts: cryptsetup-nuke-password (<< 5~)
+Filename: pool/main/c/cryptsetup/cryptsetup_2.8.7-1ubuntu3.1_arm64.deb
+Size: 228286
+SHA512: 9db39c2fb8b460ebcf888552d389ff86272c06f6a125be68111209772f97ae2a8df41b4ebfebff5aa809b0893a5b9ff8976a1d028b8723be83b68a6a5192ff04
+Homepage: https://gitlab.com/cryptsetup/cryptsetup
+Description: disk encryption support - startup scripts
+Description-md5: 109c1fbecc9a2c070cf7023e889b3839
+Multi-Arch: foreign
+Original-Maintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Task: ubuntu-live, cloud-image, cloud-image, server-minimal, server, ubuntu-server-raspi, kubuntu-desktop, kubuntu-full, xubuntu-live, lubuntu-desktop-minimal, lubuntu-desktop, ubuntustudio-desktop, ubuntustudio-desktop-core, ubuntukylin-live, ubuntu-mate-live, ubuntu-budgie-live, ubuntu-unity-desktop, edubuntu-live, ubuntucinnamon-live
+
+Package: cryptsetup-bin
+Source: cryptsetup
+Priority: optional
+Section: admin
+Installed-Size: 720
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 2:2.8.7-1ubuntu3.1
+Depends: libblkid1 (>= 2.24.2), libc6 (>= 2.38), libcryptsetup12 (>= 2:2.8), libpopt0 (>= 1.14), libuuid1 (>= 2.16)
+Filename: pool/main/c/cryptsetup/cryptsetup-bin_2.8.7-1ubuntu3.1_arm64.deb
+Size: 229158
+SHA512: 02439325b627641922f95d932c985adf2a1d7dd08c307fa955faa3ee33691d316595883a035d31bcf721614b548ec863c0f95705d48929e5e195f1d7acdc631e
+Homepage: https://gitlab.com/cryptsetup/cryptsetup
+Description: disk encryption support - command line tools
+Description-md5: f246d77fd4a53179a8cc7416283d0181
+Multi-Arch: foreign
+Original-Maintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Task: ubuntu-live, cloud-image, cloud-image, server-minimal, server, ubuntu-server-raspi, kubuntu-desktop, kubuntu-full, xubuntu-live, lubuntu-desktop-minimal, lubuntu-desktop, ubuntustudio-desktop, ubuntustudio-desktop-core, ubuntukylin-live, ubuntu-mate-live, ubuntu-budgie-live, ubuntu-unity-desktop, edubuntu-live, ubuntucinnamon-live
+
+Package: cryptsetup-initramfs
+Source: cryptsetup
+Priority: optional
+Section: admin
+Installed-Size: 116
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: all
+Version: 2:2.8.7-1ubuntu3.1
+Recommends: console-setup, kbd, plymouth
+Replaces: cryptsetup (<< 2:2.0.3-1)
+Depends: busybox, cryptsetup (>= 2:2.8.7-1ubuntu3.1), initramfs-tools (>= 0.137) | linux-initramfs-tool, debconf (>= 0.5) | debconf-2.0
+Conflicts: lvm2 (<< 2.03.15-1)
+Breaks: cryptsetup (<< 2:2.0.3-1), libcryptsetup12 (<< 2:2.7.2-1)
+Filename: pool/main/c/cryptsetup/cryptsetup-initramfs_2.8.7-1ubuntu3.1_all.deb
+Size: 35130
+SHA512: 0fd09c0f49d76d3a9ea7f8bcbef9a71165ad9f6dac82c6c89d44761c8cdd1a7ccc737f9aa7c0574ba39817b6e005a287bcba263c69bacde241657f9534911bcd
+Homepage: https://gitlab.com/cryptsetup/cryptsetup
+Description: disk encryption support - initramfs integration
+Description-md5: cac39fb1e64bce69f201398c1e1e437a
+Original-Maintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Task: ubuntu-live, kubuntu-desktop, kubuntu-full, xubuntu-live, lubuntu-live, ubuntustudio-dvd-live, ubuntustudio-live, ubuntu-mate-live, ubuntu-budgie-live, ubuntu-unity-desktop
+
 Package: cups
 Priority: optional
 Section: net
@@ -3776,6 +3844,47 @@ Original-Maintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 Task: xubuntu-desktop, ubuntu-unity-desktop, ubuntucinnamon-desktop, ubuntucinnamon-desktop-raspi
+
+Package: libcryptsetup-dev
+Source: cryptsetup
+Priority: optional
+Section: libdevel
+Installed-Size: 175
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 2:2.8.7-1ubuntu3.1
+Depends: libblkid-dev, libcryptsetup12 (= 2:2.8.7-1ubuntu3.1), libdevmapper-dev, libjson-c-dev, libssl-dev, uuid-dev
+Filename: pool/main/c/cryptsetup/libcryptsetup-dev_2.8.7-1ubuntu3.1_arm64.deb
+Size: 32476
+SHA512: 2d844b30e1ca2f099e4b6514c42c6ce985e86715d971d556c9311c49373ce8a76cb9b1d27e68b042ff4f7d6d91348ec20ab808c8f8af7df71c6a2f2b72c92f46
+Homepage: https://gitlab.com/cryptsetup/cryptsetup
+Description: disk encryption support - development files
+Description-md5: f9f5cbe91fe7a25a22798d2891748370
+Multi-Arch: same
+Original-Maintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: libcryptsetup12
+Source: cryptsetup
+Priority: important
+Section: libs
+Installed-Size: 705
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 2:2.8.7-1ubuntu3.1
+Depends: libblkid1 (>= 2.17.2), libc6 (>= 2.38), libdevmapper1.02.1 (>= 2:1.02.197), libjson-c5 (>= 0.15), libssl4 (>= 4.0.0), libuuid1 (>= 2.16)
+Filename: pool/main/c/cryptsetup/libcryptsetup12_2.8.7-1ubuntu3.1_arm64.deb
+Size: 264772
+SHA512: 348e3425346918c8f40417524dea546ba4914fa338269e305c6413337c458ffebac81f40c43f4a2ba09dc64d310cd9e4bc5fb36bdf4b0b12e1c74ed36b6adac6
+Homepage: https://gitlab.com/cryptsetup/cryptsetup
+Description: disk encryption support - shared library
+Description-md5: 4d51c661b0adee027561376db6e58853
+Multi-Arch: same
+Original-Maintainer: Debian Cryptsetup Team <pkg-cryptsetup-devel@alioth-lists.debian.net>
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+Task: minimal, server-minimal
 
 Package: libcups2-dev
 Source: cups
