@@ -2880,6 +2880,40 @@ Description-md5: 3c8d140f252ad7ce39d78cd5a8a3032a
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-modules-nvidia-580-7.3.0-1012-oracle
+Source: linux-restricted-modules-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 30
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: debconf (>= 0.5) | debconf-2.0, linux-image-7.3.0-1012-oracle | linux-image-unsigned-7.3.0-1012-oracle, linux-signatures-nvidia-7.3.0-1012-oracle (= 7.3.0-1012.12), linux-objects-nvidia-580-7.3.0-1012-oracle (= 7.3.0-1012.12), nvidia-kernel-common-580 (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 7038
+SHA512: 5deda7a3f238e7d77235c89dc05c0d6bf377c0b156a0924d2e3ca9e62ab99863d6765e2fec2eb06d7bcd43443d65f072af8e54cce30dc08868bf9976e764946b
+Description: Linux kernel nvidia modules for version 7.3.0-1012
+Description-md5: 4eb7d819a9ad752b081ea68ea3394464
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-modules-nvidia-580-7.3.0-1012-oracle-64k
+Source: linux-restricted-modules-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 30
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: debconf (>= 0.5) | debconf-2.0, linux-image-7.3.0-1012-oracle-64k | linux-image-unsigned-7.3.0-1012-oracle-64k, linux-signatures-nvidia-7.3.0-1012-oracle-64k (= 7.3.0-1012.12), linux-objects-nvidia-580-7.3.0-1012-oracle-64k (= 7.3.0-1012.12), nvidia-kernel-common-580 (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 7046
+SHA512: 09671f9af9b195ba98168217eeffc408ffbaf39f3a09a0b63ac4abeeb0032a3334078ce46cbb9e387a021b5c3a13dddd51cc0c69321da941f699f7b1a387ab0a
+Description: Linux kernel nvidia modules for version 7.3.0-1012
+Description-md5: 2ed5833cde7b1bf0d85a80c58746ee71
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-modules-nvidia-580-7.3.0-11-generic
 Source: linux-restricted-modules
 Priority: optional
@@ -4056,6 +4090,42 @@ Built-Using: nvidia-dkms-580-open (= 580.196.11-0ubuntu0.26.10.1)
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-modules-nvidia-580-open-7.3.0-1012-oracle
+Source: linux-restricted-signatures-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 24394
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: linux-image-7.3.0-1012-oracle | linux-image-unsigned-7.3.0-1012-oracle, nvidia-kernel-common-580 (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-signatures-oracle/linux-modules-nvidia-580-open-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 7903532
+SHA512: c6d4fd546244beba802f75164775bcf7abe7db9a5830a98067e9167e0436ea77fb67bb5ae6fa745c65eea17d02a8d3f63bb8e2283790bde56ff6e74a63fce2c7
+Description: Linux kernel nvidia modules for version 7.3.0-1012
+Description-md5: 749451514c8dd60f3adb370e645557f6
+Built-Using: nvidia-dkms-580-open (= 580.196.11-0ubuntu0.26.10.1)
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-modules-nvidia-580-open-7.3.0-1012-oracle-64k
+Source: linux-restricted-signatures-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 24400
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: linux-image-7.3.0-1012-oracle-64k | linux-image-unsigned-7.3.0-1012-oracle-64k, nvidia-kernel-common-580 (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-signatures-oracle/linux-modules-nvidia-580-open-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 7904224
+SHA512: 1a9ec0561f5072461e60f272e94f427ac65717d96b5de091c2a1b03dca6098e9a061dd430c5c8ab1cf10f99cc6dc3ac52c49d2f285bcf7ed66575ca334ef9862
+Description: Linux kernel nvidia modules for version 7.3.0-1012
+Description-md5: 2ebdfdfae5ab6a199790e92fd768730b
+Built-Using: nvidia-dkms-580-open (= 580.196.11-0ubuntu0.26.10.1)
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-modules-nvidia-580-open-7.3.0-11-generic
 Source: linux-restricted-signatures
 Priority: optional
@@ -4632,15 +4702,15 @@ Package: linux-modules-nvidia-580-open-oracle
 Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
-Installed-Size: 20
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Installed-Size: 21
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-580-open (= 580.196.11-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-open-7.3.0-1011-oracle (= 7.3.0-1011.11+1), nvidia-kernel-common-580 (>= 580.196.11)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-open-oracle_7.3.0-1011.11+1_arm64.deb
-Size: 8768
-SHA512: beaf6ff947898827eb4b1b54465e1aa88a3c48d8ac94361a18f269fa4e448d7ce501cb9dfa2b6edfe8532edb3669cc51b40b0b49eccb36ae3062cffd2a5a39d5
+Depends: linux-modules-nvidia-580-open-7.3.0-1012-oracle (= 7.3.0-1012.12), nvidia-kernel-common-580 (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-open-oracle_7.3.0-1012.12_arm64.deb
+Size: 8812
+SHA512: a220fb0f7d95958bfc975b46dc0ee8f9bad49bba39deb80aebbff2b49543d2208a57454cc8c7053c798980b1602fff6c1cdd5460469e23e67803e841ff5d6265
 Description: Extra drivers for nvidia-580-open for the oracle flavour
 Description-md5: a16f0b4f2dce7f2f08e1cdcb665f98b7
 Origin: Ubuntu
@@ -4651,14 +4721,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-580-open (= 580.196.11-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-open-7.3.0-1011-oracle-64k (= 7.3.0-1011.11+1), nvidia-kernel-common-580 (>= 580.196.11)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-open-oracle-64k_7.3.0-1011.11+1_arm64.deb
-Size: 8792
-SHA512: 7a99d5961559969410b782229317d903b89dc501df03d12d2f0e3cc4af1d92a785ace4dd340629f4227c3ec57fcfde912fa955f89d4af4be8f3cc03afc094590
+Depends: linux-modules-nvidia-580-open-7.3.0-1012-oracle-64k (= 7.3.0-1012.12), nvidia-kernel-common-580 (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-open-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 8832
+SHA512: 6219ccf95175a7980a9f271975f1fd392d7ef1dd6e9d169518368c5e1705643319a5a83038c9d923327046a90a7798914da08d4a085deba404e7552bdd366821
 Description: Extra drivers for nvidia-580-open for the oracle-64k flavour
 Description-md5: da9abecf09a6bffeb85b15cccd0683d1
 Origin: Ubuntu
@@ -4669,14 +4739,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-580-open (= 580.196.11-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-open-7.3.0-1011-oracle-64k (= 7.3.0-1011.11+1), nvidia-kernel-common-580 (>= 580.196.11)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-open-oracle-64k-7.3_7.3.0-1011.11+1_arm64.deb
-Size: 8802
-SHA512: 6581996fda08deb845b76d140563e423284fe817f1aa811d0c65ba96fc671028be6193df8964ba8747a76fd455bc39bdd7e3c04f5f0d94eb71b0e356a3862185
+Depends: linux-modules-nvidia-580-open-7.3.0-1012-oracle-64k (= 7.3.0-1012.12), nvidia-kernel-common-580 (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-open-oracle-64k-7.3_7.3.0-1012.12_arm64.deb
+Size: 8838
+SHA512: 6ee181ea3c50ec558a56557b4135141fdd94a4beb91d8cf81790c2f0f591181c05b7066d26d417154d2c0aba7f40714884375fd5515e8ad1c2ab89c08523aedd
 Description: Extra drivers for nvidia-580-open for the oracle-64k-7.3 flavour
 Description-md5: afeb9e52693fd3d8c820d8aef410670c
 Origin: Ubuntu
@@ -4687,14 +4757,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-580-open (= 580.196.11-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-open-7.3.0-1011-oracle (= 7.3.0-1011.11+1), nvidia-kernel-common-580 (>= 580.196.11)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-open-oracle-7.3_7.3.0-1011.11+1_arm64.deb
-Size: 8792
-SHA512: 339e703f4044ea4ebc796aa8ee96c3208f82b39d09010371be6d0b6323a3a2b83426a8c1e3940904959aaf62045b6b4feed0bf705d0826a0963f81f6dc3f8b35
+Depends: linux-modules-nvidia-580-open-7.3.0-1012-oracle (= 7.3.0-1012.12), nvidia-kernel-common-580 (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-open-oracle-7.3_7.3.0-1012.12_arm64.deb
+Size: 8822
+SHA512: a9f13d6fef3ac15c6889c974d452f522e675fbd3a13b35c95e484312a1c8d7b19c3b9cd134930a02d3563f38289410d5b0266cbbad560681ccb6535718e11e27
 Description: Extra drivers for nvidia-580-open for the oracle-7.3 flavour
 Description-md5: c0cf1f8fbbc0f7614a14b65ad92fabd7
 Origin: Ubuntu
@@ -4704,15 +4774,15 @@ Package: linux-modules-nvidia-580-oracle
 Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
-Installed-Size: 20
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Installed-Size: 21
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-580 (= 580.196.11-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-7.3.0-1011-oracle (= 7.3.0-1011.11+1), nvidia-kernel-common-580 (>= 580.196.11)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-oracle_7.3.0-1011.11+1_arm64.deb
-Size: 8754
-SHA512: 50612a2ed35af0986ef928b3a0ccf2a26978b993c839f7819b34fa647d83614c225b62906474dc1dd648ee6b46dd7d4167aebc2c3978a5052dbdab82ee74465e
+Depends: linux-modules-nvidia-580-7.3.0-1012-oracle (= 7.3.0-1012.12), nvidia-kernel-common-580 (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-oracle_7.3.0-1012.12_arm64.deb
+Size: 5366
+SHA512: adde7c642a55d9e7cb64866782d755fb3aa8c9b152cd36eb67c5ca62a112b5b17ed4a3d06f18e35c2d531c2049be5ca4dedab6782df4f4e2987ed30957a0665e
 Description: Extra drivers for nvidia-580 for the oracle flavour
 Description-md5: 69b233f4819a4e165a979830ac4f748b
 Origin: Ubuntu
@@ -4722,15 +4792,15 @@ Package: linux-modules-nvidia-580-oracle-64k
 Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
-Installed-Size: 20
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Installed-Size: 21
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-580 (= 580.196.11-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-7.3.0-1011-oracle-64k (= 7.3.0-1011.11+1), nvidia-kernel-common-580 (>= 580.196.11)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-oracle-64k_7.3.0-1011.11+1_arm64.deb
-Size: 8770
-SHA512: e0383a0d6fc766918fb33c790433fa9664cfd1571ea6604e98bb1253034ff91255539f32d8e67031a2abda317cb65a4aa0c823daa88b89c1fd7177de8c4af818
+Depends: linux-modules-nvidia-580-7.3.0-1012-oracle-64k (= 7.3.0-1012.12), nvidia-kernel-common-580 (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 5366
+SHA512: 5f8404e4f8f54a74d5cddbda55e777f5fbe28f8a348706ce0c642a2a51520d3527d62ae4a399498a1c216337499144200d8af3406569ff4d8c5028ae774ed136
 Description: Extra drivers for nvidia-580 for the oracle-64k flavour
 Description-md5: 85273825dcc683a50b7c11f58d6203ef
 Origin: Ubuntu
@@ -4741,14 +4811,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-580 (= 580.196.11-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-7.3.0-1011-oracle-64k (= 7.3.0-1011.11+1), nvidia-kernel-common-580 (>= 580.196.11)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-oracle-64k-7.3_7.3.0-1011.11+1_arm64.deb
-Size: 8788
-SHA512: d629500fa28286a08832d373406bd06cefb810760ecc4e75971aa1842a0c85fd2f9c56887b80d1bc9c9f9a9ad0b2bb80cb68e7dfbd65618bb8a4baa463f021f1
+Depends: linux-modules-nvidia-580-7.3.0-1012-oracle-64k (= 7.3.0-1012.12), nvidia-kernel-common-580 (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-oracle-64k-7.3_7.3.0-1012.12_arm64.deb
+Size: 5384
+SHA512: 15d4afb1381cbbea66cfe68a84a16de8a1b893247b6fa2873eeb75e755c094f456a9a794870877a5db5fe7e5a256a9723e9e9bf65427f0e246503de55a340370
 Description: Extra drivers for nvidia-580 for the oracle-64k-7.3 flavour
 Description-md5: bec60dc021652a45601cf0356309d053
 Origin: Ubuntu
@@ -4758,15 +4828,15 @@ Package: linux-modules-nvidia-580-oracle-7.3
 Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
-Installed-Size: 20
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Installed-Size: 21
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-580 (= 580.196.11-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-7.3.0-1011-oracle (= 7.3.0-1011.11+1), nvidia-kernel-common-580 (>= 580.196.11)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-oracle-7.3_7.3.0-1011.11+1_arm64.deb
-Size: 8766
-SHA512: 48f094abbea872cdcb806a57cf03cabf4bc6744a45d4966932af30fb1ff4320ebab0a76dfb89537971b75815e433f72bbfcc8a8590b0ce34ed03c26bc8ba5cb7
+Depends: linux-modules-nvidia-580-7.3.0-1012-oracle (= 7.3.0-1012.12), nvidia-kernel-common-580 (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-oracle-7.3_7.3.0-1012.12_arm64.deb
+Size: 5370
+SHA512: 33fc68bf0e859c57d39b099b6617e29c526059e80f4ac09ebd74207b78b50fce763cb0d4fc0cffeab7d7bdc5a6deaf789797467a1f9f45288c58ece8ba890997
 Description: Extra drivers for nvidia-580 for the oracle-7.3 flavour
 Description-md5: 96092bd3d4eacb5f899cc5e63d38a715
 Origin: Ubuntu
@@ -5347,6 +5417,40 @@ Size: 10766
 SHA512: 48fdf8f9ccd22d7bebdafcf20dd1df92c3333f80c811a7aa6ea2b463403e58d78fbdc27ddbab1bc58a71bd84dd91e5107c2f0e90178dda61c95a42f3a2cd0068
 Description: Linux kernel nvidia modules for version 7.3.0-1012
 Description-md5: 6b7900aa3c41ceb14489c305e5e9ac38
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-modules-nvidia-580-server-7.3.0-1012-oracle
+Source: linux-restricted-modules-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 30
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: debconf (>= 0.5) | debconf-2.0, linux-image-7.3.0-1012-oracle | linux-image-unsigned-7.3.0-1012-oracle, linux-signatures-nvidia-7.3.0-1012-oracle (= 7.3.0-1012.12), linux-objects-nvidia-580-server-7.3.0-1012-oracle (= 7.3.0-1012.12), nvidia-kernel-common-580-server (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 7052
+SHA512: aae4f499d0c83a7562a4de9b80815e491f1b2e32a7d1be7678fa745242749ba7e1c53abe31748f3e30944e1adf44f6e028ddab44b53fc656fb27e91fa40cb54c
+Description: Linux kernel nvidia modules for version 7.3.0-1012
+Description-md5: 208be7e094b94c8e9263df38c778987b
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-modules-nvidia-580-server-7.3.0-1012-oracle-64k
+Source: linux-restricted-modules-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 30
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: debconf (>= 0.5) | debconf-2.0, linux-image-7.3.0-1012-oracle-64k | linux-image-unsigned-7.3.0-1012-oracle-64k, linux-signatures-nvidia-7.3.0-1012-oracle-64k (= 7.3.0-1012.12), linux-objects-nvidia-580-server-7.3.0-1012-oracle-64k (= 7.3.0-1012.12), nvidia-kernel-common-580-server (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 7058
+SHA512: 98147c40a22f425903f97488c93844ab9d2ee2bff1213cf79bdc67c3619683e14ecd15c8e251b56c7a582f7494d6b5b9367f427c6a0581dc8ee92266f12dc5a2
+Description: Linux kernel nvidia modules for version 7.3.0-1012
+Description-md5: e135dd31e9e4520952dff12b804edd9e
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
@@ -6526,6 +6630,42 @@ Built-Using: nvidia-dkms-580-server-open (= 580.196.11-0ubuntu0.26.10.1)
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-modules-nvidia-580-server-open-7.3.0-1012-oracle
+Source: linux-restricted-signatures-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 24394
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: linux-image-7.3.0-1012-oracle | linux-image-unsigned-7.3.0-1012-oracle, nvidia-kernel-common-580-server (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-signatures-oracle/linux-modules-nvidia-580-server-open-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 7903552
+SHA512: 148c1187dd0aa26ef61bd07d2d28a1eacfd6216214e5c78e28f94959bd0a2cfebea505621e6b1266a5b31421c121840c457d2521bfeb39f555e1d00b2690e7d1
+Description: Linux kernel nvidia modules for version 7.3.0-1012
+Description-md5: 347315f2cebeceb3b705c83d4894e5fe
+Built-Using: nvidia-dkms-580-server-open (= 580.196.11-0ubuntu0.26.10.1)
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-modules-nvidia-580-server-open-7.3.0-1012-oracle-64k
+Source: linux-restricted-signatures-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 24400
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: linux-image-7.3.0-1012-oracle-64k | linux-image-unsigned-7.3.0-1012-oracle-64k, nvidia-kernel-common-580-server (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-signatures-oracle/linux-modules-nvidia-580-server-open-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 7904230
+SHA512: afd37808f533a402821633f435c90b60123d20a88460d9bf24a6d3b4e1f9b97133267cc2325f571b145cf0c188548197a0f3df0681243b489f2850bab33ddae7
+Description: Linux kernel nvidia modules for version 7.3.0-1012
+Description-md5: 7fa8dc08a4ebc0638d0904438a4bce24
+Built-Using: nvidia-dkms-580-server-open (= 580.196.11-0ubuntu0.26.10.1)
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-modules-nvidia-580-server-open-7.3.0-11-generic
 Source: linux-restricted-signatures
 Priority: optional
@@ -7103,14 +7243,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-580-server-open (= 580.196.11-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-server-open-7.3.0-1011-oracle (= 7.3.0-1011.11+1), nvidia-kernel-common-580-server (>= 580.196.11)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-open-oracle_7.3.0-1011.11+1_arm64.deb
-Size: 8796
-SHA512: 51d58c445f7ff70fe983e537bc6db1831de68a6ca8ac6f3f4b2d87c7ef0f93d144c6ee717fbfe8631ff22fd87ee451515cb5a6e7aa1d8dd1f2d7ce5292f4f8f5
+Depends: linux-modules-nvidia-580-server-open-7.3.0-1012-oracle (= 7.3.0-1012.12), nvidia-kernel-common-580-server (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-open-oracle_7.3.0-1012.12_arm64.deb
+Size: 8828
+SHA512: 63cb431a434e4ad27a1d339c6e836d54bd85639178416453bd8144bb8461de0387542b1890c877d84bcb3294e8d9256493be2388eb19d66d198e98c9536f997e
 Description: Extra drivers for nvidia-580-server-open for the oracle flavour
 Description-md5: ac2d674d07dae0f1c2550ffb5c47bc86
 Origin: Ubuntu
@@ -7121,14 +7261,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-580-server-open (= 580.196.11-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-server-open-7.3.0-1011-oracle-64k (= 7.3.0-1011.11+1), nvidia-kernel-common-580-server (>= 580.196.11)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-open-oracle-64k_7.3.0-1011.11+1_arm64.deb
-Size: 8808
-SHA512: 532f3f0f8b30eeb708017fc4de0c11c9bfb33bf3c1a451339e7d96331f8101bb88a8b4aa364837fbf34b18607d33f54947ce5d9bf1f8fc84b0428364df649c21
+Depends: linux-modules-nvidia-580-server-open-7.3.0-1012-oracle-64k (= 7.3.0-1012.12), nvidia-kernel-common-580-server (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-open-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 8838
+SHA512: 77d20f5f6a53f4b30b8d629bed3ee90df8de7e5fc4607b7bd655522f39b47757b295f62bcd74e99479bee0e669dac00b13a7bc0bcdeb53d2210cf5629d144b40
 Description: Extra drivers for nvidia-580-server-open for the oracle-64k flavour
 Description-md5: 3db851423066b4a563d852dc119215aa
 Origin: Ubuntu
@@ -7139,14 +7279,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-580-server-open (= 580.196.11-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-server-open-7.3.0-1011-oracle-64k (= 7.3.0-1011.11+1), nvidia-kernel-common-580-server (>= 580.196.11)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-open-oracle-64k-7.3_7.3.0-1011.11+1_arm64.deb
-Size: 8822
-SHA512: dd7d2bdfe9d27d60e3254e8662ab1dd518e6c8a52c3060f51738e579e334a50fb5c50e152cadd30a61353a4c8407b24fb158d2474f77cc7d874c45c443fb08ff
+Depends: linux-modules-nvidia-580-server-open-7.3.0-1012-oracle-64k (= 7.3.0-1012.12), nvidia-kernel-common-580-server (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-open-oracle-64k-7.3_7.3.0-1012.12_arm64.deb
+Size: 8856
+SHA512: 3c15b4d7efc2753ae27c1318c16b31bcd49f22ef8d4bf008de7951dd3cb374c77e1c1fe0e9a9d85faddb73d803143d4d8cbe29e1d2f149f4d7142d1f3a3240ed
 Description: Extra drivers for nvidia-580-server-open for the oracle-64k-7.3 flavour
 Description-md5: 5bd8d21af8c3f07074adc7433319b404
 Origin: Ubuntu
@@ -7157,14 +7297,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-580-server-open (= 580.196.11-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-server-open-7.3.0-1011-oracle (= 7.3.0-1011.11+1), nvidia-kernel-common-580-server (>= 580.196.11)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-open-oracle-7.3_7.3.0-1011.11+1_arm64.deb
-Size: 8804
-SHA512: bb9d2ee030a387ca81cd9535126f70d989d495f5a52164c2e00c03d5c3454b8f84a67306314063fac6a61f602b27e3f5ce93f6a0844eb4c1c1e2a2cc69d4dee7
+Depends: linux-modules-nvidia-580-server-open-7.3.0-1012-oracle (= 7.3.0-1012.12), nvidia-kernel-common-580-server (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-open-oracle-7.3_7.3.0-1012.12_arm64.deb
+Size: 8842
+SHA512: 3b59d4f6f84afd0c3bab3b2392a1490471d56338f48c1bb697153123fa9ff6c02d39a432bb68fc428eacd620e16dd41641d0cd239d0c0c0b27e0f0fcb479afe7
 Description: Extra drivers for nvidia-580-server-open for the oracle-7.3 flavour
 Description-md5: 63cd955bd7159e43d51983da13832cdb
 Origin: Ubuntu
@@ -7174,15 +7314,15 @@ Package: linux-modules-nvidia-580-server-oracle
 Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
-Installed-Size: 20
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Installed-Size: 21
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-580-server (= 580.196.11-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-server-7.3.0-1011-oracle (= 7.3.0-1011.11+1), nvidia-kernel-common-580-server (>= 580.196.11)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-oracle_7.3.0-1011.11+1_arm64.deb
-Size: 8770
-SHA512: c2335869955ceeef1bf8bb1b41e798871ed5001a2cff0a7ff27012b27daf5e3897900132978f1652fc9af7b19c20bdca9ebcc3bcac0e54a4d654fc3ac6160ed0
+Depends: linux-modules-nvidia-580-server-7.3.0-1012-oracle (= 7.3.0-1012.12), nvidia-kernel-common-580-server (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-oracle_7.3.0-1012.12_arm64.deb
+Size: 5374
+SHA512: 17abc2459c8df2b187f3d070a94ffbf3383f7c58d3172e810946058083795c0f887a4476cc51e0e663981b78fe3602c921ce6cc706f33093ce629febd8cb8dd6
 Description: Extra drivers for nvidia-580-server for the oracle flavour
 Description-md5: b6a3551db188070d99b1f9a706d18200
 Origin: Ubuntu
@@ -7193,14 +7333,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-580-server (= 580.196.11-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-server-7.3.0-1011-oracle-64k (= 7.3.0-1011.11+1), nvidia-kernel-common-580-server (>= 580.196.11)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-oracle-64k_7.3.0-1011.11+1_arm64.deb
-Size: 8790
-SHA512: 74155807d6ec940e8df461bf9867b2ffbb6f71c768cf892e5bd5511bb975e9d8fdcfda8b990aca49ee277662a9bd8466b6b6732032c548bf33cce1636367ee5a
+Depends: linux-modules-nvidia-580-server-7.3.0-1012-oracle-64k (= 7.3.0-1012.12), nvidia-kernel-common-580-server (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 5380
+SHA512: 2c795976f78b8e58860de8bcd9b92c49638d14d966de6226387e1bde7a0f55ce28935d29339d6a021d1e75ee5aec4549ff5718d33f1ed307ec40e7e13f0430e0
 Description: Extra drivers for nvidia-580-server for the oracle-64k flavour
 Description-md5: dc24f0b1ae3f2171f03780a2e3c7a91f
 Origin: Ubuntu
@@ -7211,14 +7351,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-580-server (= 580.196.11-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-server-7.3.0-1011-oracle-64k (= 7.3.0-1011.11+1), nvidia-kernel-common-580-server (>= 580.196.11)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-oracle-64k-7.3_7.3.0-1011.11+1_arm64.deb
-Size: 8806
-SHA512: bff4202c7931b2acd218bac93a73ac4704dae6f6cd24c195cc710ff6894f9739624df40bc7aff134976158ceca2e6f3b83843dd2f9d7b614ed6abccfc0063c38
+Depends: linux-modules-nvidia-580-server-7.3.0-1012-oracle-64k (= 7.3.0-1012.12), nvidia-kernel-common-580-server (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-oracle-64k-7.3_7.3.0-1012.12_arm64.deb
+Size: 5390
+SHA512: 0d2710e3569679a0a5c43762aea3bffb5110c85a3faf0d433dc201c054ba7214a3e6606ad0417faec4b9d3b73d6851d6153312d283e6f65c1304e074d3acd312
 Description: Extra drivers for nvidia-580-server for the oracle-64k-7.3 flavour
 Description-md5: d15d686004decc4859beb729b57dbf06
 Origin: Ubuntu
@@ -7229,14 +7369,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-580-server (= 580.196.11-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-580-server-7.3.0-1011-oracle (= 7.3.0-1011.11+1), nvidia-kernel-common-580-server (>= 580.196.11)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-oracle-7.3_7.3.0-1011.11+1_arm64.deb
-Size: 8794
-SHA512: 332e58c4fb3de0b81af4461d160a7c8db91d4794e4988fa8f98d83cc02488b0118effaf6e0f400e215a963951eb80a2d5270d8b3a7bbcb0c07be7a7c157cfbac
+Depends: linux-modules-nvidia-580-server-7.3.0-1012-oracle (= 7.3.0-1012.12), nvidia-kernel-common-580-server (>= 580.196.11)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-580-server-oracle-7.3_7.3.0-1012.12_arm64.deb
+Size: 5390
+SHA512: 54e4e74506af6ac8b9fadafa3e73f4cc21b55e1e032e49270053f1b5e6c09717cfeebbe7f18d4a218d179a32a815253771b81bef94e87e2b9a580b4a09f186a2
 Description: Extra drivers for nvidia-580-server for the oracle-7.3 flavour
 Description-md5: 8f4ef286e096c348f5a6ca6526006de7
 Origin: Ubuntu
@@ -11210,14 +11350,14 @@ Package: linux-modules-nvidia-615-open-oracle
 Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
-Installed-Size: 20
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Installed-Size: 21
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Depends: linux-modules-nvidia-620-open-oracle
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-615-open-oracle_7.3.0-1011.11+1_arm64.deb
-Size: 8704
-SHA512: 70970c51f84cdfa73658e6607179a8df6d93de9654c57c38625282d585157fba8958b449d5a7a78074fc66479e516afea77efd97a8ffa15351e218f48f0e16ef
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-615-open-oracle_7.3.0-1012.12_arm64.deb
+Size: 5286
+SHA512: f525871ebb62ba4e5e66cf714e08fc2c67640618abe372edef67d594c596a3fefda4be5c79808530487eb55c4810c3e672cbf359509127062db646b83d5aeed3
 Description: Extra drivers for nvidia-615-open for the oracle flavour (dummy transitional package)
 Description-md5: ef98b9ed79df10ba730432005a91da91
 Origin: Ubuntu
@@ -11228,13 +11368,13 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Depends: linux-modules-nvidia-620-open-oracle-64k
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-615-open-oracle-64k_7.3.0-1011.11+1_arm64.deb
-Size: 8724
-SHA512: 6996b51242fa87432a4d6153e0a9a404f1581303955a9d7b31ef01e5afdac0c682690f7fd98fda98b522cedd27c0e1a0b121e73fc1bd7411063816dee545ae13
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-615-open-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 5302
+SHA512: cf3d6028a992ea65fd23ee97dc1a3a32879248d74fd90241f39b364a8c5ee6ce79f1ddbeb75545523cbcbf246665d4f7075b8178a5d1a08fc60dbbd2b19bb375
 Description: Extra drivers for nvidia-615-open for the oracle-64k flavour (dummy transitional package)
 Description-md5: 437a30d101216ace83a5f1ddbb03f9a9
 Origin: Ubuntu
@@ -11245,13 +11385,13 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Depends: linux-modules-nvidia-620-open-oracle-64k-7.3
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-615-open-oracle-64k-7.3_7.3.0-1011.11+1_arm64.deb
-Size: 8728
-SHA512: ee33b032040d1e4846b25604d466cb3995ba8eac07225e8cbcd6b842efbbc254e62b6457db72a89abf6bec95eab36ef3affb6e6ed9ac8f8dda76113d61d007be
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-615-open-oracle-64k-7.3_7.3.0-1012.12_arm64.deb
+Size: 5304
+SHA512: 5fdb56e3503adc0a3baf525e8e35fd34d69feec391028018b704a527144f38f5e0c98386234c17835ca3c6e74c7510c49cd4d9ee7970062271d2dbdd9d8a4ba8
 Description: Extra drivers for nvidia-615-open for the oracle-64k flavour (dummy transitional package)
 Description-md5: 437a30d101216ace83a5f1ddbb03f9a9
 Origin: Ubuntu
@@ -11262,13 +11402,13 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Depends: linux-modules-nvidia-620-open-oracle-7.3
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-615-open-oracle-7.3_7.3.0-1011.11+1_arm64.deb
-Size: 8724
-SHA512: df38221719ebf12e793f06cec95ac4bba4765706d1df4252eec8f7f787082484cb35b6d9a742ec146d6622dc385d0117b7984ffc570ec6725ea8f5fde84346a9
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-615-open-oracle-7.3_7.3.0-1012.12_arm64.deb
+Size: 5298
+SHA512: 6892d1fa255e1f1d069dbbe99f535f585c73ff3a3c87eff1fcb7719a7a99eb80de82ec8f4d27dc645d97e26f3acbea1e758491444232f2d6688718e99da3cb15
 Description: Extra drivers for nvidia-615-open for the oracle flavour (dummy transitional package)
 Description-md5: ef98b9ed79df10ba730432005a91da91
 Origin: Ubuntu
@@ -11979,13 +12119,13 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Depends: linux-modules-nvidia-620-server-open-oracle
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-615-server-open-oracle_7.3.0-1011.11+1_arm64.deb
-Size: 8726
-SHA512: 777f5d311e5e3828ffb37e9ce3283790def14c333445d5f3374d6066d68db36d1b5b18ff3a3fbc46cbe560525d335dc85987f48c12ba5d860d50bd9fe2b9b406
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-615-server-open-oracle_7.3.0-1012.12_arm64.deb
+Size: 5302
+SHA512: 1dcafabf3fcface4092fb7a595bc07761e4c2a3b7aac9f3d8ff53817ad62628ca7853eb995082bbe1bf75b438ff88982c1d4f2c81c26f39d75883b62427e96e1
 Description: Extra drivers for nvidia-615-server-open for the oracle flavour (dummy transitional package)
 Description-md5: 1c4b3e2a5904b4f52272cf9ef30e5ddc
 Origin: Ubuntu
@@ -11996,13 +12136,13 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Depends: linux-modules-nvidia-620-server-open-oracle-64k
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-615-server-open-oracle-64k_7.3.0-1011.11+1_arm64.deb
-Size: 8736
-SHA512: 8963792076a30e40bbe30f6d9d5ae8d87721a2773b913c4caed38c2c023977537924edc5b559d91d67df29564ded7fbc45f4b1de67caca8d9c5d137cd1f79674
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-615-server-open-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 5306
+SHA512: 39f04e93a94818f0e76ba93a88d935a4f9744c54790321febf742b568492a3ad596774950abb7950c2aad607744158b113abb531ba74f33c0cf1f642dfb61413
 Description: Extra drivers for nvidia-615-server-open for the oracle-64k flavour (dummy transitional package)
 Description-md5: 984a6bcc44bb6401b955d65c807dd1d0
 Origin: Ubuntu
@@ -12013,13 +12153,13 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Depends: linux-modules-nvidia-620-server-open-oracle-64k-7.3
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-615-server-open-oracle-64k-7.3_7.3.0-1011.11+1_arm64.deb
-Size: 8758
-SHA512: a874a1702998d1c7b1b88958b061825195ac160a9cb5f26077afcf18def2ade0f65ea9e0f75fc6f5a63630c9068c5bce7a7ec87b318afdd70c24429dcf797a52
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-615-server-open-oracle-64k-7.3_7.3.0-1012.12_arm64.deb
+Size: 5316
+SHA512: 59b964acf8ab005f4b7536641832cf0f31627e42e92f33c7cd82293da1217606ad74554939dafa179faaa6e10592ecc848d3a9ce86e37250a6f6b536dd4d3f7b
 Description: Extra drivers for nvidia-615-server-open for the oracle-64k flavour (dummy transitional package)
 Description-md5: 984a6bcc44bb6401b955d65c807dd1d0
 Origin: Ubuntu
@@ -12030,13 +12170,13 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Depends: linux-modules-nvidia-620-server-open-oracle-7.3
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-615-server-open-oracle-7.3_7.3.0-1011.11+1_arm64.deb
-Size: 8738
-SHA512: c38664ec490b8c3ab401f7c73d2802788487d967921b9d49ec8b36a1047dcbacbad1b29db14b2042e2cf74bb8d87cc419fa5a418fb33a5522e5135f415132571
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-615-server-open-oracle-7.3_7.3.0-1012.12_arm64.deb
+Size: 5310
+SHA512: 8faac564d653b3efca5f3030d08ab1b8eda5c1053414f2881fd28164e5d975fe33226d653962c8fdc56434cb5d120e4c9503519f05e1d983ef986154ce655196
 Description: Extra drivers for nvidia-615-server-open for the oracle flavour (dummy transitional package)
 Description-md5: 1c4b3e2a5904b4f52272cf9ef30e5ddc
 Origin: Ubuntu
@@ -12470,6 +12610,42 @@ Size: 8835466
 SHA512: 80f2e815343e9696dc5107676b0b0a9f0ab8795b6fd671d8351f49582e385af6f43340a78a32d728d319150df29ca1cb2e45830cc2eb5d5538c25a57c672e4d7
 Description: Linux kernel nvidia modules for version 7.3.0-1012
 Description-md5: b49185c278f6e520ff74529b34f5d2f8
+Built-Using: nvidia-dkms-620-open (= 620.85.02-0ubuntu0.26.10.1)
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-modules-nvidia-620-open-7.3.0-1012-oracle
+Source: linux-restricted-signatures-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 26368
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: linux-image-7.3.0-1012-oracle | linux-image-unsigned-7.3.0-1012-oracle, nvidia-kernel-common-620 (>= 620.85.02)
+Filename: pool/restricted/l/linux-restricted-signatures-oracle/linux-modules-nvidia-620-open-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 8832828
+SHA512: 723d0f4b0aa012900bbf077622caa02619b276d941591b81f11fa7d96a426552ac8c946401702d0569b56409f9307987f1c0c1aed3dec91bc0b1c2efa5ec9d4d
+Description: Linux kernel nvidia modules for version 7.3.0-1012
+Description-md5: f7317ee9fbfdae914ae8f4cd3fd4ee12
+Built-Using: nvidia-dkms-620-open (= 620.85.02-0ubuntu0.26.10.1)
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-modules-nvidia-620-open-7.3.0-1012-oracle-64k
+Source: linux-restricted-signatures-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 26374
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: linux-image-7.3.0-1012-oracle-64k | linux-image-unsigned-7.3.0-1012-oracle-64k, nvidia-kernel-common-620 (>= 620.85.02)
+Filename: pool/restricted/l/linux-restricted-signatures-oracle/linux-modules-nvidia-620-open-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 8826826
+SHA512: 5c007d01831ab5d7db6938edf2c2d8e54c469af106747adac649ca14cb24ee38216626002834fc3e86452a4512557fbb22bb1a74af1aa163d7eec059b8731bb9
+Description: Linux kernel nvidia modules for version 7.3.0-1012
+Description-md5: ed94971580c3c5820972e48964080d52
 Built-Using: nvidia-dkms-620-open (= 620.85.02-0ubuntu0.26.10.1)
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
@@ -12982,15 +13158,15 @@ Package: linux-modules-nvidia-620-open-oracle
 Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
-Installed-Size: 20
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Installed-Size: 21
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-620-open (= 620.85.02-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-620-open-7.3.0-1011-oracle (= 7.3.0-1011.11+1), nvidia-kernel-common-620 (>= 620.85.02)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-620-open-oracle_7.3.0-1011.11+1_arm64.deb
-Size: 8768
-SHA512: 7e0d8d181d0f18b5d3fd3e8645731333f8f4bae45d8dbbfd9f31e306f8c517b28cf56fe3ced3b63a7cc70951c3b0eaa282b7d8bf167de7395bae8bde536ce1d0
+Depends: linux-modules-nvidia-620-open-7.3.0-1012-oracle (= 7.3.0-1012.12), nvidia-kernel-common-620 (>= 620.85.02)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-620-open-oracle_7.3.0-1012.12_arm64.deb
+Size: 8804
+SHA512: 8b3ef555362457d825ff1b47e9e904966d9488661d16e1a2000d8342a3e946ce9443745f41bea49ae0960053ae8545960140549ae5562f481fa9d43657abe2f4
 Description: Extra drivers for nvidia-620-open for the oracle flavour
 Description-md5: f3b0701286491d641a37b9d217de5941
 Origin: Ubuntu
@@ -13001,14 +13177,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-620-open (= 620.85.02-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-620-open-7.3.0-1011-oracle-64k (= 7.3.0-1011.11+1), nvidia-kernel-common-620 (>= 620.85.02)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-620-open-oracle-64k_7.3.0-1011.11+1_arm64.deb
-Size: 8792
-SHA512: 4e25a64b059d71f1cea530377c26ea43aa2b65aa4385d23c22f7360a14e7b51c977d5ac4146c36da4c2fe8ad349f95de5cc686f1feb1a9736db91b633ccdfe0e
+Depends: linux-modules-nvidia-620-open-7.3.0-1012-oracle-64k (= 7.3.0-1012.12), nvidia-kernel-common-620 (>= 620.85.02)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-620-open-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 8826
+SHA512: 7d3148d73ab819f2a7274f9a05e1b5b6c4fcc0e913fb4c50ce97d0e40bbbdf7ad979bda2f16e4353e287bc1879d2eb3ea40dc53d040226714c51fe5b03d34edb
 Description: Extra drivers for nvidia-620-open for the oracle-64k flavour
 Description-md5: f205e1c7e2ebd2b92622253f7f0ccb65
 Origin: Ubuntu
@@ -13019,14 +13195,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-620-open (= 620.85.02-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-620-open-7.3.0-1011-oracle-64k (= 7.3.0-1011.11+1), nvidia-kernel-common-620 (>= 620.85.02)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-620-open-oracle-64k-7.3_7.3.0-1011.11+1_arm64.deb
-Size: 8802
-SHA512: 34c3b317183dd8cc3fee5db8dad36473cdcdc93b4a86fe85b6f80341db8d6195c8e08f2f9da9b638d53917ab4464feec7e2ce961d9196c4bd807ad3563e7778f
+Depends: linux-modules-nvidia-620-open-7.3.0-1012-oracle-64k (= 7.3.0-1012.12), nvidia-kernel-common-620 (>= 620.85.02)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-620-open-oracle-64k-7.3_7.3.0-1012.12_arm64.deb
+Size: 8842
+SHA512: c6f5c47e4c5df8c3e85e9e14e3b8c957eac329d61ccf3f220023301d14f5b0351b6f380c5d0c05d311ac9827adb274ea21ad8d65d1d9b700744360c6e874092f
 Description: Extra drivers for nvidia-620-open for the oracle-64k-7.3 flavour
 Description-md5: b8cda37df51dfa816d87f546c7ed3817
 Origin: Ubuntu
@@ -13037,14 +13213,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-620-open (= 620.85.02-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-620-open-7.3.0-1011-oracle (= 7.3.0-1011.11+1), nvidia-kernel-common-620 (>= 620.85.02)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-620-open-oracle-7.3_7.3.0-1011.11+1_arm64.deb
-Size: 8792
-SHA512: 86e49c2a04270fb2bac0e72a2c2a0bf2d5bce54ee715de391af5693507dd4385876d97f49c8955029d4d0b569de6d822f410d1853d42417a2d5ef83d235329ce
+Depends: linux-modules-nvidia-620-open-7.3.0-1012-oracle (= 7.3.0-1012.12), nvidia-kernel-common-620 (>= 620.85.02)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-620-open-oracle-7.3_7.3.0-1012.12_arm64.deb
+Size: 8828
+SHA512: 09827005cd5e8ec70407ff06e450a8a7dd28a4b81a37d7bd547c3971685c9bb09111051577a73aa8dc2eb9f7799c40c983b095527678bff3ac4f58a791b814a9
 Description: Extra drivers for nvidia-620-open for the oracle-7.3 flavour
 Description-md5: 389874e5820d0d52ee380d3f789906f1
 Origin: Ubuntu
@@ -13478,6 +13654,42 @@ Size: 8821804
 SHA512: 05c7331ad406a82463145f147a68dd7502db2b62bfe73466d364348b86aa64c8127d1eb068bb82792a89e3d967956f725d3a5628af0533b05065f020980eaa71
 Description: Linux kernel nvidia modules for version 7.3.0-1012
 Description-md5: 049abc955fb0b077f254e223d0c3f0b9
+Built-Using: nvidia-dkms-620-server-open (= 620.70.10-0ubuntu0.26.10.1)
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-modules-nvidia-620-server-open-7.3.0-1012-oracle
+Source: linux-restricted-signatures-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 26359
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: linux-image-7.3.0-1012-oracle | linux-image-unsigned-7.3.0-1012-oracle, nvidia-kernel-common-620-server (>= 620.70.10)
+Filename: pool/restricted/l/linux-restricted-signatures-oracle/linux-modules-nvidia-620-server-open-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 8820996
+SHA512: c0976916395d6e3ece7d3d7c491e968f668bfaaf2b895ae309d889169548fe7f05a1161b234dd20ecc12bc39787fcf69264b98b102b12faa42c15a4a2f589d16
+Description: Linux kernel nvidia modules for version 7.3.0-1012
+Description-md5: 1ac766b8f9fcadab0470d34a7240a25b
+Built-Using: nvidia-dkms-620-server-open (= 620.70.10-0ubuntu0.26.10.1)
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-modules-nvidia-620-server-open-7.3.0-1012-oracle-64k
+Source: linux-restricted-signatures-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 26364
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: linux-image-7.3.0-1012-oracle-64k | linux-image-unsigned-7.3.0-1012-oracle-64k, nvidia-kernel-common-620-server (>= 620.70.10)
+Filename: pool/restricted/l/linux-restricted-signatures-oracle/linux-modules-nvidia-620-server-open-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 8828342
+SHA512: c84e16369f3a5e3bb3b2a77f42f2ddc25ce34c43165beabba43fa1712ff2fd73865a266ace05afad3b31c01b2136454c4143f462dff45625f293f129a254caae
+Description: Linux kernel nvidia modules for version 7.3.0-1012
+Description-md5: 7ffe519435906bc6a999c70f9580cdff
 Built-Using: nvidia-dkms-620-server-open (= 620.70.10-0ubuntu0.26.10.1)
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
@@ -13991,14 +14203,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-620-server-open (= 620.70.10-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-620-server-open-7.3.0-1011-oracle (= 7.3.0-1011.11+1), nvidia-kernel-common-620-server (>= 620.70.10)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-620-server-open-oracle_7.3.0-1011.11+1_arm64.deb
-Size: 8794
-SHA512: d360772808293278ebc726610848c568149252b2204aa1e7a736d2f35872dfbbee69c0bd9f2598934fa109aa2491b71af110cfbd52934c24b5bbe1819598cb53
+Depends: linux-modules-nvidia-620-server-open-7.3.0-1012-oracle (= 7.3.0-1012.12), nvidia-kernel-common-620-server (>= 620.70.10)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-620-server-open-oracle_7.3.0-1012.12_arm64.deb
+Size: 8828
+SHA512: ba56abd9a0398c852fd7f51f99813c6aebeb77a0fb1a4bb09010e84c492ed4d15d8a80321783b732c6d26e76d155ad4450d1e6257a362c482be6fdd894e6cccf
 Description: Extra drivers for nvidia-620-server-open for the oracle flavour
 Description-md5: 0e335c9e340beec1a71deabab39c3eb8
 Origin: Ubuntu
@@ -14009,14 +14221,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-620-server-open (= 620.70.10-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-620-server-open-7.3.0-1011-oracle-64k (= 7.3.0-1011.11+1), nvidia-kernel-common-620-server (>= 620.70.10)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-620-server-open-oracle-64k_7.3.0-1011.11+1_arm64.deb
-Size: 8806
-SHA512: 134d438ea6d4bc6c03ba1ee5af91850c57984f12db08d430aa88ad0ddbf44109fa806d6b28ffd2bb9f9e44e6eead122e9bfc553ad6580e9440f7f6bacd509f81
+Depends: linux-modules-nvidia-620-server-open-7.3.0-1012-oracle-64k (= 7.3.0-1012.12), nvidia-kernel-common-620-server (>= 620.70.10)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-620-server-open-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 8836
+SHA512: 394b29ae13f9d501bec2c7b438705dbc3840ae335bdff5ae0542b5f2e640ee953dec39adc9868816c0131ee2771b9a9fdca5c8da0c2ea4216393c4c511858b4c
 Description: Extra drivers for nvidia-620-server-open for the oracle-64k flavour
 Description-md5: 6968b75ac9dda724a9e03cd206ec4913
 Origin: Ubuntu
@@ -14027,14 +14239,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-620-server-open (= 620.70.10-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-620-server-open-7.3.0-1011-oracle-64k (= 7.3.0-1011.11+1), nvidia-kernel-common-620-server (>= 620.70.10)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-620-server-open-oracle-64k-7.3_7.3.0-1011.11+1_arm64.deb
-Size: 8818
-SHA512: d6986da9b40a32a98732c478bb8a5740ceb6b9bf5a4f550ccaf46f866af32be7261e52cbb71ef90d95fbcaf4d89b2ff54d120648a6dee3a38d2d77348d412909
+Depends: linux-modules-nvidia-620-server-open-7.3.0-1012-oracle-64k (= 7.3.0-1012.12), nvidia-kernel-common-620-server (>= 620.70.10)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-620-server-open-oracle-64k-7.3_7.3.0-1012.12_arm64.deb
+Size: 8852
+SHA512: 73a49b181a7523ed92952fbbbf548e14f94bd674602f4f0c48583ebb572e58929bd339fc8299d00bb7add9b2975c6cd48d6284359627a60975ee2d56706a8daa
 Description: Extra drivers for nvidia-620-server-open for the oracle-64k-7.3 flavour
 Description-md5: 728ab93e90d2db1a632de322b108d085
 Origin: Ubuntu
@@ -14045,14 +14257,14 @@ Source: linux-restricted-modules-oracle
 Priority: optional
 Section: restricted/kernel
 Installed-Size: 21
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11+1
+Version: 7.3.0-1012.12
 Provides: nvidia-dkms-620-server-open (= 620.70.10-0ubuntu0.26.10.1), nvidia-prebuilt-kernel
-Depends: linux-modules-nvidia-620-server-open-7.3.0-1011-oracle (= 7.3.0-1011.11+1), nvidia-kernel-common-620-server (>= 620.70.10)
-Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-620-server-open-oracle-7.3_7.3.0-1011.11+1_arm64.deb
-Size: 8804
-SHA512: 3ac60b99000629f6ab1208ae14f2b50b7cc21a1e58873b88eae88692764f3cf0e0ababd913c6b590701d675f694f7e31fb46a46216ecdff5d2119f50308d76a7
+Depends: linux-modules-nvidia-620-server-open-7.3.0-1012-oracle (= 7.3.0-1012.12), nvidia-kernel-common-620-server (>= 620.70.10)
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-modules-nvidia-620-server-open-oracle-7.3_7.3.0-1012.12_arm64.deb
+Size: 8838
+SHA512: 74159b09dbb429c208efb2d2a8ba8b651a2bb488faa1863b8f965b36869121dccf9c8c25e2e37c91c4ce3c18431b0df049667d5ab9d194869521e3d9bd2913f0
 Description: Extra drivers for nvidia-620-server-open for the oracle-7.3 flavour
 Description-md5: 25b1a52069e70ef5071ca8dc9d91df70
 Origin: Ubuntu
@@ -14633,6 +14845,40 @@ Size: 97531758
 SHA512: 60ae4ca08f363c8aafaf7b0afca733a1af5070461d85bf0f53ab68ea368da9b204736f50d222506045c74f784f764cc904dd4c54dc5150a68d53e6f1a85423bb
 Description: Linux kernel nvidia modules for version 7.3.0-1012 (objects)
 Description-md5: fecc9a4904cfa934a54850460da51303
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-objects-nvidia-580-7.3.0-1012-oracle
+Source: linux-restricted-modules-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 192340
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-objects-nvidia-580-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 97552006
+SHA512: 73f905397b33897a061279a488c4e5e195eeca512aef2d6d18730d3f3d8dfa38c6d2f300326025f0f60f772f223837b1bdf2f6fbb83cbf9db3abd0ba1ea1be49
+Description: Linux kernel nvidia modules for version 7.3.0-1012 (objects)
+Description-md5: 8446328af4734058762c2a9a12edf62d
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-objects-nvidia-580-7.3.0-1012-oracle-64k
+Source: linux-restricted-modules-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 192450
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-objects-nvidia-580-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 97566222
+SHA512: 9ce6ae09def48e90d0a1b79a35b99d62423c5ef07e95ab1bc1ea0fda307d23fa74be3972f9a1f48b8ba9f19acd8e90caec81445ff1272bbf534b116883d1c175
+Description: Linux kernel nvidia modules for version 7.3.0-1012 (objects)
+Description-md5: 458e510afe1148f491ee38362236b0f8
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
@@ -15350,6 +15596,40 @@ Description-md5: 9139a07b5085b804b4160f4c72aac0ae
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-objects-nvidia-580-open-7.3.0-1012-oracle
+Source: linux-restricted-modules-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 24389
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-objects-nvidia-580-open-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 7901822
+SHA512: 4899fd221d78f84b397d4a16b6af217dd7ab3e6787f9607c47e93647ca7570eea3d51e38cb119c9a2fa6c47a33c730df56a9ad3e43a84687325d73120d5b286f
+Description: Linux kernel nvidia modules for version 7.3.0-1012 (objects)
+Description-md5: ece74b2843e2bc1bc05359a885510779
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-objects-nvidia-580-open-7.3.0-1012-oracle-64k
+Source: linux-restricted-modules-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 24394
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-objects-nvidia-580-open-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 7902206
+SHA512: 36600f9685424ded24400244e82661bd35f3d9c07c75ca09f48667313f6157483c0d99e3084182f00e470545867d8a77c316b167e9989a39f7fcc1851ec1a0da
+Description: Linux kernel nvidia modules for version 7.3.0-1012 (objects)
+Description-md5: 01d6fce44b7097e03d7a000c6b78cc8e
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-objects-nvidia-580-open-7.3.0-11-generic
 Source: linux-restricted-modules
 Priority: optional
@@ -16064,6 +16344,40 @@ Description-md5: 620980af24dd276070610f408b11336e
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-objects-nvidia-580-server-7.3.0-1012-oracle
+Source: linux-restricted-modules-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 192342
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-objects-nvidia-580-server-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 97554174
+SHA512: 38f8cccf7127946ec44c52eb55bba1e3748a36a35b312b240b479a7b88c91a8b11fc57767746c8f0317b8c31b27b78766ed96431492e42f63e3591e6d80de69b
+Description: Linux kernel nvidia modules for version 7.3.0-1012 (objects)
+Description-md5: 8db203190d1744d0459a34fcc152abea
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-objects-nvidia-580-server-7.3.0-1012-oracle-64k
+Source: linux-restricted-modules-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 192452
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-objects-nvidia-580-server-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 97570218
+SHA512: 7a73020d159d3b923edf9d09a21b57104768f9972445ff39ed2d91a77ce258eb34d824e114c17ec718222c6ba672e3abeb669063de5a40834406b25a42c47f15
+Description: Linux kernel nvidia modules for version 7.3.0-1012 (objects)
+Description-md5: bd4ad942a1712034b1200fb71a5e2cbc
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-objects-nvidia-580-server-7.3.0-11-generic
 Source: linux-restricted-modules
 Priority: optional
@@ -16775,6 +17089,40 @@ Size: 7899840
 SHA512: 39b6bffdba94a2abc5e79d9ef01603e488e7d6db5243422164ae69e8f5717459cf870f6f3be5ac12aac9d5fced3d56ca9d32bcac8a172fda3281425808a942ab
 Description: Linux kernel nvidia modules for version 7.3.0-1012 (objects)
 Description-md5: ffb20a331de4f6b6685fe7889e353202
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-objects-nvidia-580-server-open-7.3.0-1012-oracle
+Source: linux-restricted-modules-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 24389
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-objects-nvidia-580-server-open-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 7901550
+SHA512: f72ca7560d70da0fad6c99a6eb642028d0c5adb518594dfcd34cccd3f27c23cefdb9558881ff736225824ded0fc67e4981d22dd9840ad0d8ff5512699c08a899
+Description: Linux kernel nvidia modules for version 7.3.0-1012 (objects)
+Description-md5: 1af2655b0d5f7519efecf1163322851a
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-objects-nvidia-580-server-open-7.3.0-1012-oracle-64k
+Source: linux-restricted-modules-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 24394
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-objects-nvidia-580-server-open-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 7901852
+SHA512: 73fa327e7c5492a3c305840d0cfa3c7c01b209c330001408ea73c413b7a58898e08fd70ce539bbb931129a25c58a36719aaf9f267dfe379c1156f9ccba543e9f
+Description: Linux kernel nvidia modules for version 7.3.0-1012 (objects)
+Description-md5: 210b2195a8c0f13d13df250f989ea2a7
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
@@ -18002,6 +18350,40 @@ Description-md5: 41f21cad03209b40986755b050121e7f
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-objects-nvidia-620-open-7.3.0-1012-oracle
+Source: linux-restricted-modules-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 26364
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-objects-nvidia-620-open-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 8828608
+SHA512: 6a37ccc031cc93a36daa6811221df1477666a5e13df5d776ddb458388324e14442f1825eff48522fdcde62e90d5a79ceacfd13e2b951708403e2a3ea83114aa6
+Description: Linux kernel nvidia modules for version 7.3.0-1012 (objects)
+Description-md5: 5fb4612f2e6e635bc4ea1ae3716c688f
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-objects-nvidia-620-open-7.3.0-1012-oracle-64k
+Source: linux-restricted-modules-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 26368
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-objects-nvidia-620-open-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 8829796
+SHA512: c5c6e2a95631c323fc2a372b1cdf1280c3c0c3b3b3fb121c101c1cb2008e51dd0a1a7683f9bc3097229300f4d356e8e659dfb3a1196d58bc73476aaf9f0d93fa
+Description: Linux kernel nvidia modules for version 7.3.0-1012 (objects)
+Description-md5: 9ee3a8c49e7e0c0796dcdcad63e0be58
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-objects-nvidia-620-open-7.3.0-11-generic
 Source: linux-restricted-modules
 Priority: optional
@@ -18543,6 +18925,40 @@ Size: 8822692
 SHA512: 8ecf8d4e2d4e5e1d0c3d95368826ed175b557bb9f4377b937eb1ab62b8c3b7d68bb78704abea136ef66f2a732878f3c14e71c8063ddce4f5e2ce7390ad648afc
 Description: Linux kernel nvidia modules for version 7.3.0-1012 (objects)
 Description-md5: 8573c0e3854ebe1cfe51bfd5d178fc0e
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-objects-nvidia-620-server-open-7.3.0-1012-oracle
+Source: linux-restricted-modules-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 26355
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-objects-nvidia-620-server-open-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 8820686
+SHA512: 8aea18944be15b2e2c745b5268dd28be86db413c652d82e693f8b7254363a06e6003006d9cff51a150508d53ef30d5291f3aab956c28293190937071876d055b
+Description: Linux kernel nvidia modules for version 7.3.0-1012 (objects)
+Description-md5: 9d76c9ccee1c66689cdd1bf04d3694f6
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-objects-nvidia-620-server-open-7.3.0-1012-oracle-64k
+Source: linux-restricted-modules-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 26359
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: binutils
+Filename: pool/restricted/l/linux-restricted-modules-oracle/linux-objects-nvidia-620-server-open-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 8822012
+SHA512: 2a72a01e451649741fa29512160bf93c3a038ed8c98a935b8d4657e59b243a2d7a8284abfefed189897bb6ef513ace9c8560c28efff31e87b3e14fa93c1069b6
+Description: Linux kernel nvidia modules for version 7.3.0-1012 (objects)
+Description-md5: 022cee406a7141478fb77da9a0aa3dfe
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
@@ -19257,6 +19673,40 @@ Size: 12290
 SHA512: b4748d2ce79d6912e73188b286c46a4b34e9a622dd6f89ada6a9f1e8e1a07a52ae3610558b199c1df8edb49caf6227311db1b8691ab035c338c0674aeb56351e
 Description: Linux kernel signatures for nvidia modules for version 7.3.0-1012-aws-64k
 Description-md5: 6c3e7ba95e7106d9a2724ec8fdc1e5a8
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-signatures-nvidia-7.3.0-1012-oracle
+Source: linux-restricted-signatures-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 36
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: linux-image-7.3.0-1012-oracle | linux-image-unsigned-7.3.0-1012-oracle
+Filename: pool/restricted/l/linux-restricted-signatures-oracle/linux-signatures-nvidia-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 12284
+SHA512: fb91c3910b1c9a19f7d101708780d6854cae260f1bf0beed117564a95a85992f31548570df50bac86d56b0ad873b7134889d2f2a920f8764ecfcef98de80a6fc
+Description: Linux kernel signatures for nvidia modules for version 7.3.0-1012-oracle
+Description-md5: c31a0e6d5aafacaf14c3707c10b72279
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-signatures-nvidia-7.3.0-1012-oracle-64k
+Source: linux-restricted-signatures-oracle
+Priority: optional
+Section: restricted/kernel
+Installed-Size: 36
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: linux-image-7.3.0-1012-oracle-64k | linux-image-unsigned-7.3.0-1012-oracle-64k
+Filename: pool/restricted/l/linux-restricted-signatures-oracle/linux-signatures-nvidia-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 12296
+SHA512: f8e2eadebbd3226c67de959361d83f6ffcbe98d0d4ecaa1b276d723fb782b3b932f1a5a387bc239876b91d94e92ac6f2ea42aa86a0bdda16e2e45f0b517ce720
+Description: Linux kernel signatures for nvidia modules for version 7.3.0-1012-oracle-64k
+Description-md5: c83328677df3ff8be5e93bc39a4892da
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 

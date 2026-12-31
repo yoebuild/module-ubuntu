@@ -13781,6 +13781,40 @@ Description-md5: 1a4a0a2730a7cbaabc94c6c1db9f132b
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-buildinfo-7.3.0-1012-oracle
+Source: linux-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 3470
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: zstd
+Filename: pool/main/l/linux-oracle/linux-buildinfo-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 1034122
+SHA512: 99b5e4870a94eb8929bca81a8aa2d717cc6640f7dea397c55ab42bcfa208f7979795c1f3bbf8f5371fff114a081421a1bc92c4dff3472bddd6b56396cd108ee5
+Description: Linux kernel buildinfo for version 7.3.0
+Description-md5: 1a4a0a2730a7cbaabc94c6c1db9f132b
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-buildinfo-7.3.0-1012-oracle-64k
+Source: linux-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 3456
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: zstd
+Filename: pool/main/l/linux-oracle/linux-buildinfo-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 1031658
+SHA512: 670383d86ec330799d69f23fb06f8c68c6be53afb5bcea13a7d6cf585d2f29db83752d1f09590b290a51dd47b04957dc25c006e7cc507462afb485df178d97ea
+Description: Linux kernel buildinfo for version 7.3.0
+Description-md5: 1a4a0a2730a7cbaabc94c6c1db9f132b
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-buildinfo-7.3.0-11-generic
 Source: linux
 Priority: optional
@@ -15653,6 +15687,42 @@ Description-md5: 2e84a81c99e9b3ebc54e68dfbedae405
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-headers-7.3.0-1012-oracle
+Source: linux-oracle
+Priority: optional
+Section: devel
+Installed-Size: 26842
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Provides: linux-headers, linux-headers-3.0
+Depends: linux-oracle-headers-7.3.0-1012, libc6 (>= 2.38), libdw1t64 (>= 0.171), libelf1t64 (>= 0.144), libssl4 (>= 4.0.0), zlib1g (>= 1:1.2.3.4)
+Filename: pool/main/l/linux-oracle/linux-headers-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 3961716
+SHA512: 6badcf88289e83568d241d1d2aba809a19356431a5315b3e3e03b8c871efb0b7f47bead068f04a5d7ad44fbb6af21ad2f4d53f92ca8987bd3cb37285ca610966
+Description: Oracle Linux kernel headers for version 7.3.0 on DESC
+Description-md5: 865e3478209086f9a89c9dad54964c60
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-headers-7.3.0-1012-oracle-64k
+Source: linux-oracle
+Priority: optional
+Section: devel
+Installed-Size: 26820
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Provides: linux-headers, linux-headers-3.0
+Depends: linux-oracle-headers-7.3.0-1012, libc6 (>= 2.38), libdw1t64 (>= 0.171), libelf1t64 (>= 0.144), libssl4 (>= 4.0.0), zlib1g (>= 1:1.2.3.4)
+Filename: pool/main/l/linux-oracle/linux-headers-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 3995790
+SHA512: ef06e353cf27c217f6e0067508a8140afb597da269426872781d174a63107cdf8509c3fed1f40a60aa877e30ce1beaf41fb8f4eb656d95b30d875a84c1ce7fc7
+Description: Oracle Linux kernel headers for version 7.3.0 on DESC
+Description-md5: 865e3478209086f9a89c9dad54964c60
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-headers-7.3.0-11
 Source: linux
 Priority: optional
@@ -16250,13 +16320,13 @@ Source: linux-meta-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: linux-headers-7.3.0-1011-oracle
-Filename: pool/main/l/linux-meta-oracle/linux-headers-oracle_7.3.0-1011.11_arm64.deb
-Size: 4492
-SHA512: 98639cb0f933e2c62fbfad950d9f66b0d9efee65b623b92b09c5c039182b8257a6779f7c95d01ad744fa005c99845c5bd796b42a11ae0fbc34933652a8d7cebc
+Version: 7.3.0-1012.12
+Depends: linux-headers-7.3.0-1012-oracle
+Filename: pool/main/l/linux-meta-oracle/linux-headers-oracle_7.3.0-1012.12_arm64.deb
+Size: 4566
+SHA512: 4f744610f7248064fac90eea6ce57e0717bc04c73447a66b6dc70eb1eaec2b27cfe8f541f558777affb4466e683a37f8b57e1cf7189d5bf0ff1d72714dc34e31
 Description: Linux kernel headers for Oracle systems.
 Description-md5: 741bcaa487f48f8860558f12a15d4f3e
 Origin: Ubuntu
@@ -16267,13 +16337,13 @@ Source: linux-meta-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: linux-headers-7.3.0-1011-oracle-64k
-Filename: pool/main/l/linux-meta-oracle/linux-headers-oracle-64k_7.3.0-1011.11_arm64.deb
-Size: 4496
-SHA512: 667eb74cc9457f84a843f065026dae3469b055da10977577a8a3799928d72e4f459653059d5fdfa40cd92d2a8182ff40efb891513fdbd2c6365858914e670ae8
+Version: 7.3.0-1012.12
+Depends: linux-headers-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-meta-oracle/linux-headers-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 4574
+SHA512: f712b51187429f179b07546df86c860943ed314b6ff973d1de06cce055051afdfe241fbab7b82260ad7fc7adc7d927a3b75b98f9b74c1a8a3db01b54562ced70
 Description: Linux kernel headers for Oracle systems.
 Description-md5: 741bcaa487f48f8860558f12a15d4f3e
 Origin: Ubuntu
@@ -16284,13 +16354,13 @@ Source: linux-meta-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: linux-headers-7.3.0-1011-oracle-64k
-Filename: pool/main/l/linux-meta-oracle/linux-headers-oracle-64k-7.3_7.3.0-1011.11_arm64.deb
-Size: 4514
-SHA512: 70b3f50c274d695090b30c34626ebc0b8e3ea1034848b093e5d420d8866fed9b0f61fa54195bb90eb8ba4b1d2b706d86b2c9f975e75f3e5aec7e00d581cbc34a
+Version: 7.3.0-1012.12
+Depends: linux-headers-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-meta-oracle/linux-headers-oracle-64k-7.3_7.3.0-1012.12_arm64.deb
+Size: 4590
+SHA512: 6273c5952ba53b9a4a4d958c045238994a2d80705f06f9bd5703761e2b0ccd1aee6f22efc7483e3129fe182d956869b69bd4df84f08bff51ba8f6f95ebeede57
 Description: Linux kernel headers for Oracle systems.
 Description-md5: 741bcaa487f48f8860558f12a15d4f3e
 Origin: Ubuntu
@@ -16301,13 +16371,13 @@ Source: linux-meta-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: linux-headers-7.3.0-1011-oracle
-Filename: pool/main/l/linux-meta-oracle/linux-headers-oracle-7.3_7.3.0-1011.11_arm64.deb
-Size: 4500
-SHA512: ee1935411789d38d2ae0f8db859651d6b50af1f407d1f0e976a62a5ed0e8b92d94ae200cf6facc84ab291306201b0a30db5c5f61921abb12fd586e3d8a04511f
+Version: 7.3.0-1012.12
+Depends: linux-headers-7.3.0-1012-oracle
+Filename: pool/main/l/linux-meta-oracle/linux-headers-oracle-7.3_7.3.0-1012.12_arm64.deb
+Size: 4578
+SHA512: 19f6b569e6c66ce61b1b45c1a0e666d54ad065ba0c558f0b2105ce0ef36d9327ed7cd945a022fbcaa9079f3b28c1ab3e1dd606f6ab8e24f56556aee7740e39cb
 Description: Linux kernel headers for Oracle systems.
 Description-md5: 741bcaa487f48f8860558f12a15d4f3e
 Origin: Ubuntu
@@ -17465,6 +17535,50 @@ Built-Using: linux-aws (= 7.3.0-1012.12)
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-image-7.3.0-1012-oracle
+Source: linux-signed-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 21865
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Recommends: flash-kernel | grub-efi-arm64, initramfs-tools | linux-initramfs-tool
+Suggests: bpftool, linux-perf, linux-oracle-doc-7.3.0 | linux-oracle-source-7.3.0, linux-oracle-tools, linux-headers-7.3.0-1012-oracle
+Provides: aufs-dkms, fuse-module, ivtv-modules, kvm-api-4, linux-image, redhat-cluster-modules
+Depends: kmod, linux-base (>= 4.5ubuntu1~16.04.1), linux-modules-7.3.0-1012-oracle
+Conflicts: linux-image-unsigned-7.3.0-1012-oracle
+Filename: pool/main/l/linux-signed-oracle/linux-image-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 21937170
+SHA512: bcbd5da3287b326557429ffda3b9402baf2bb75dddaa37306bf99128a5fc562222c442de1b3d0d70c245d6142c94d838015c0b5f9a5446255e3e81ea7b6b3ded
+Description: Signed kernel image oracle
+Description-md5: 8d310ea424556b5e8319a7ac65aac6e7
+Built-Using: linux-oracle (= 7.3.0-1012.12)
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-image-7.3.0-1012-oracle-64k
+Source: linux-signed-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 21866
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Recommends: flash-kernel | grub-efi-arm64, initramfs-tools | linux-initramfs-tool
+Suggests: bpftool, linux-perf, linux-oracle-doc-7.3.0 | linux-oracle-source-7.3.0, linux-oracle-tools, linux-headers-7.3.0-1012-oracle-64k
+Provides: aufs-dkms, fuse-module, ivtv-modules, kvm-api-4, linux-image, redhat-cluster-modules
+Depends: kmod, linux-base (>= 4.5ubuntu1~16.04.1), linux-modules-7.3.0-1012-oracle-64k
+Conflicts: linux-image-unsigned-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-signed-oracle/linux-image-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 21928742
+SHA512: 84ec3c22cf11cfb72c3036e0ca62c0486765a045ba96b6f6ba0a8aa4e79ad916d2470887ddec577636d0b08cd7f230654d048a1bcccebc71436fbce0c37e3ea4
+Description: Signed kernel image oracle-64k
+Description-md5: 2bf5e89dfc56b1568cc40978070ffc7d
+Built-Using: linux-oracle (= 7.3.0-1012.12)
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-image-7.3.0-11-generic
 Source: linux-signed
 Priority: optional
@@ -18575,14 +18689,14 @@ Source: linux-meta-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Provides: virtualbox-guest-modules (= 7.3.0-1011), wireguard-modules (= 1.0.0)
-Depends: linux-image-7.3.0-1011-oracle, linux-main-modules-zfs-7.3.0-1011-oracle
-Filename: pool/main/l/linux-meta-oracle/linux-image-oracle_7.3.0-1011.11_arm64.deb
-Size: 4558
-SHA512: 1a4d074129b65aed4fe12240c9d6b6a8aaf039641973635c0390fcec18e84849304a036979380b06fc56bd491f16fe9d325ed5fbc67546ac19af5e3befad226e
+Version: 7.3.0-1012.12
+Provides: virtualbox-guest-modules (= 7.3.0-1012), wireguard-modules (= 1.0.0)
+Depends: linux-image-7.3.0-1012-oracle, linux-main-modules-zfs-7.3.0-1012-oracle
+Filename: pool/main/l/linux-meta-oracle/linux-image-oracle_7.3.0-1012.12_arm64.deb
+Size: 4630
+SHA512: cb9a1d68baecb36c0b4895823c4711fe736f03be07558c768018cb12bbaffc1af7304d961bca36d24e037c6cc6a2d401c3f76a560c3731a5e6aec47cbfb35034
 Description: Linux kernel image for Oracle systems.
 Description-md5: ffee2e09f7d9a09f2bd9b4c72ff6d921
 Origin: Ubuntu
@@ -18593,14 +18707,14 @@ Source: linux-meta-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Provides: virtualbox-guest-modules (= 7.3.0-1011), wireguard-modules (= 1.0.0)
-Depends: linux-image-7.3.0-1011-oracle-64k, linux-main-modules-zfs-7.3.0-1011-oracle-64k
-Filename: pool/main/l/linux-meta-oracle/linux-image-oracle-64k_7.3.0-1011.11_arm64.deb
-Size: 4568
-SHA512: b944b15fad36ec6dfd69ce8c714a402220dfd5ec5798054e4dcc2a3265ec5a97811e8d31abdb8ef898117436641b34930934d0feb3440fb32c2e721cf7123e13
+Version: 7.3.0-1012.12
+Provides: virtualbox-guest-modules (= 7.3.0-1012), wireguard-modules (= 1.0.0)
+Depends: linux-image-7.3.0-1012-oracle-64k, linux-main-modules-zfs-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-meta-oracle/linux-image-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 4640
+SHA512: 871d85df74641fc9c9d2d1143d968bbf3eb323e93712d1a0c5ce881e4222f43c085b80b4dfe0a30b1e9270cbf5a7b1cce5eae36f1b2666e1cc6b9f9451cf0bc6
 Description: Linux kernel image for Oracle systems.
 Description-md5: ffee2e09f7d9a09f2bd9b4c72ff6d921
 Origin: Ubuntu
@@ -18611,14 +18725,14 @@ Source: linux-meta-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Provides: virtualbox-guest-modules (= 7.3.0-1011), wireguard-modules (= 1.0.0)
-Depends: linux-image-7.3.0-1011-oracle-64k, linux-main-modules-zfs-7.3.0-1011-oracle-64k
-Filename: pool/main/l/linux-meta-oracle/linux-image-oracle-64k-7.3_7.3.0-1011.11_arm64.deb
-Size: 4572
-SHA512: eaa0a275f2b403cc9bf6056c6a7c4531eb831e1dc6d6e1aba1042cd51912f476dfbf4cf2fd5fbeeda5987b39c4d2b2899ea41a6d69af97243852a0e0ff2f2328
+Version: 7.3.0-1012.12
+Provides: virtualbox-guest-modules (= 7.3.0-1012), wireguard-modules (= 1.0.0)
+Depends: linux-image-7.3.0-1012-oracle-64k, linux-main-modules-zfs-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-meta-oracle/linux-image-oracle-64k-7.3_7.3.0-1012.12_arm64.deb
+Size: 4650
+SHA512: b088c4ab4deba8cf5436a955d46b398aee9df5efa6690fa88819cc8c439b346035966a49985c59d74a990f124c31ecb7e2ef7e1889035271257c81a4cbfe4618
 Description: Linux kernel image for Oracle systems.
 Description-md5: ffee2e09f7d9a09f2bd9b4c72ff6d921
 Origin: Ubuntu
@@ -18629,14 +18743,14 @@ Source: linux-meta-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Provides: virtualbox-guest-modules (= 7.3.0-1011), wireguard-modules (= 1.0.0)
-Depends: linux-image-7.3.0-1011-oracle, linux-main-modules-zfs-7.3.0-1011-oracle
-Filename: pool/main/l/linux-meta-oracle/linux-image-oracle-7.3_7.3.0-1011.11_arm64.deb
-Size: 4566
-SHA512: e7dae042959fbf6a38e2d2677e67e8ef44d5a1652ed72576b5e853e75152df19e371c59c6c56c2d38beb0c95a7127ad772875d4e45b95a84ee0af8042e231ce9
+Version: 7.3.0-1012.12
+Provides: virtualbox-guest-modules (= 7.3.0-1012), wireguard-modules (= 1.0.0)
+Depends: linux-image-7.3.0-1012-oracle, linux-main-modules-zfs-7.3.0-1012-oracle
+Filename: pool/main/l/linux-meta-oracle/linux-image-oracle-7.3_7.3.0-1012.12_arm64.deb
+Size: 4632
+SHA512: 995740dd854c41443384947b317379ac82f4f7b5d688a83466f26839c7261530c4101d0010ffd577ea345a4bc264727cc34f2419912df03261702d85dfdfdecf
 Description: Linux kernel image for Oracle systems.
 Description-md5: ffee2e09f7d9a09f2bd9b4c72ff6d921
 Origin: Ubuntu
@@ -19433,6 +19547,42 @@ SHA512: 393ddab83771218d2b0938db6716927052037977ff9d58e3cb19efbd8a5bad1bc6b7502a
 Description: Signed kernel image aws-64k for Ubuntu Core
 Description-md5: ee6b4081acc890b6f118b66fea7b8f83
 Built-Using: linux-aws (= 7.3.0-1012.12)
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-image-uc-7.3.0-1012-oracle
+Source: linux-signed-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 106624
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: linux-modules-7.3.0-1012-oracle
+Filename: pool/main/l/linux-signed-oracle/linux-image-uc-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 53143158
+SHA512: 099e24051326eada9f554b6b715b7f3f9187ffd3dc3ca73fd0120724b011f7641bf3958396b58315fa779bd77eef7bf2a1c6415cb2d83ab2c7f5c6ebbe1e6aed
+Description: Signed kernel image oracle for Ubuntu Core
+Description-md5: 48dc46125379fe6f7159cda98f96a79c
+Built-Using: linux-oracle (= 7.3.0-1012.12)
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-image-uc-7.3.0-1012-oracle-64k
+Source: linux-signed-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 108939
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: linux-modules-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-signed-oracle/linux-image-uc-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 53163858
+SHA512: 58305e9c3a4988ce3cd852cc83bf71e68229547108118b2ecea412f97c54edbd6afe8aa546b8986a6a28fcc6174a72f2208c711bb2f7a32e2ec90255bfe851cd
+Description: Signed kernel image oracle-64k for Ubuntu Core
+Description-md5: a496bedf467dbf3efb70ad2dcdf17bd8
+Built-Using: linux-oracle (= 7.3.0-1012.12)
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
@@ -20541,6 +20691,50 @@ Size: 22538432
 SHA512: 13844f5e5b2355821995c6933adaa5a3aa695bbbe4b15377a1ea47d50bcb70a6107c63a91f89c0d0dc2f2a98e87ab8810b1db77e48788797db7ee22e848236a9
 Description: Linux kernel image for version 7.3.0
 Description-md5: d760df45b12b64c0d164a80c38d08f27
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-image-unsigned-7.3.0-1012-oracle
+Source: linux-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 22369
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Recommends: flash-kernel | grub-efi-arm64, initramfs-tools | linux-initramfs-tool
+Suggests: bpftool, linux-perf, linux-oracle-doc-7.3.0 | linux-oracle-source-7.3.0, linux-oracle-tools, linux-headers-7.3.0-1012-oracle
+Provides: aufs-dkms, fuse-module, ivtv-modules, kvm-api-4, linux-image, redhat-cluster-modules
+Depends: kmod, linux-base (>= 4.5ubuntu1~16.04.1), linux-modules-7.3.0-1012-oracle
+Conflicts: linux-image-7.3.0-1012-oracle
+Breaks: flash-kernel (<< 3.90ubuntu2)
+Filename: pool/main/l/linux-oracle/linux-image-unsigned-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 22917312
+SHA512: 1d580a3b5660c8e0a49f8d02f51cf42d2d2b7ab489ae1d500a07433806180985ea2f0b600396f27e74ff898a85de17209398e7cf266240619d9829b0d49a83ac
+Description: Oracle Linux kernel image for version 7.3.0 on DESC
+Description-md5: a988a42d55750531e406b7bf1a448553
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-image-unsigned-7.3.0-1012-oracle-64k
+Source: linux-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 22368
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Recommends: flash-kernel | grub-efi-arm64, initramfs-tools | linux-initramfs-tool
+Suggests: bpftool, linux-perf, linux-oracle-doc-7.3.0 | linux-oracle-source-7.3.0, linux-oracle-tools, linux-headers-7.3.0-1012-oracle-64k
+Provides: aufs-dkms, fuse-module, ivtv-modules, kvm-api-4, linux-image, redhat-cluster-modules
+Depends: kmod, linux-base (>= 4.5ubuntu1~16.04.1), linux-modules-7.3.0-1012-oracle-64k
+Conflicts: linux-image-7.3.0-1012-oracle-64k
+Breaks: flash-kernel (<< 3.90ubuntu2)
+Filename: pool/main/l/linux-oracle/linux-image-unsigned-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 22917312
+SHA512: 25bd6331eee88019913bab60edba65bf32b4a919fc1ae09150ca0b9406d3032c5e1f63dc0fd29654608078df07559164f997c87f499b3859a799b59cc38ce9ea
+Description: Oracle Linux kernel image for version 7.3.0 on DESC
+Description-md5: 5713b80fa9ab3a0eff85bedb3c490fdd
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
@@ -21669,6 +21863,42 @@ Description-md5: 9b750be0b3cfee923f9337d26ffdb421
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-main-modules-doca-ofed-3.5-7.3.0-1012-oracle
+Source: linux-main-signed-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 2441
+Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Provides: doca-ofed-3.5-dkms
+Depends: kmod, linux-image-7.3.0-1012-oracle | linux-image-unsigned-7.3.0-1012-oracle
+Filename: pool/main/l/linux-main-signed-oracle/linux-main-modules-doca-ofed-3.5-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 2466064
+SHA512: c2ce1bbe885e81ba148990d23eac6cfed4b853efc643ae39cd002457e7ca21982ee2308f38962798d94af744ee6bcbf0430a52a8e37ec59a13c9f5b0fe9b3a28
+Description: Signed doca-ofed-3.5 module for 7.3.0-1012
+Description-md5: e94f5ab10544d67392747a99f48ee3e3
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-main-modules-doca-ofed-3.5-7.3.0-1012-oracle-64k
+Source: linux-main-signed-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 2440
+Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Provides: doca-ofed-3.5-dkms
+Depends: kmod, linux-image-7.3.0-1012-oracle-64k | linux-image-unsigned-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-main-signed-oracle/linux-main-modules-doca-ofed-3.5-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 2467570
+SHA512: 8527a97bdcd8a9b59b0d6532767c4fefd46cf299a92f7bf26c8062fe422d9a86da339c905ae3287081ffc0ec0ab2604013b97aa5655428bae55d07bea76a2282
+Description: Signed doca-ofed-3.5 module for 7.3.0-1012
+Description-md5: c60c65d2cbd9cd90d55e4fb5db1a027d
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-main-modules-doca-ofed-3.5-7.3.0-11-generic
 Source: linux-main-signed
 Priority: optional
@@ -22425,6 +22655,42 @@ Description-md5: 4204e00866968c35ba2488022bb23b6a
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-main-modules-doca-ofed-3.5-unsigned-7.3.0-1012-oracle
+Source: linux-main-modules-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 2418
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Provides: doca-ofed-3.5-dkms
+Depends: kmod, linux-image-7.3.0-1012-oracle | linux-image-unsigned-7.3.0-1012-oracle
+Filename: pool/main/l/linux-main-modules-oracle/linux-main-modules-doca-ofed-3.5-unsigned-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 2445206
+SHA512: 331f5478b90d5d09dc53605ec1a0a280956967ff1bedf7cf63c5d8a58872660a9dc8e5c72cc1ce2f04d38ab275c13e662204ff3200b714e5d947d691b58e02ed
+Description: Unsigned doca-ofed-3.5 module for 7.3.0-1012
+Description-md5: 265694817b293c769f2e451b5e5f9e50
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-main-modules-doca-ofed-3.5-unsigned-7.3.0-1012-oracle-64k
+Source: linux-main-modules-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 2419
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Provides: doca-ofed-3.5-dkms
+Depends: kmod, linux-image-7.3.0-1012-oracle-64k | linux-image-unsigned-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-main-modules-oracle/linux-main-modules-doca-ofed-3.5-unsigned-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 2446462
+SHA512: 2a409d1b9a65bfe3a1411e167dee13989a6db0296c09127cd9215bbd10d14f7c8bdb0bf262a890f556e44c64f40e1b0ed700b988163274036bc00df82afaa45c
+Description: Unsigned doca-ofed-3.5 module for 7.3.0-1012
+Description-md5: a3b106d6e33169c3acd60570510d3772
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-main-modules-doca-ofed-3.5-unsigned-7.3.0-11-generic
 Source: linux-main-modules
 Priority: optional
@@ -22948,14 +23214,14 @@ Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 Package: linux-main-modules-oracle
 Priority: optional
 Section: devel
-Installed-Size: 8867
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Installed-Size: 8868
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: linux-modules-7.3.0-1011-oracle (>= 7.3.0-1011.11), linux-modules-7.3.0-1011-oracle-64k (>= 7.3.0-1011.11)
-Filename: pool/main/l/linux-main-modules-oracle/linux-main-modules-oracle_7.3.0-1011.11_arm64.deb
-Size: 8860796
-SHA512: 81743cd7d88d355ebd3ac9f53e44008bbe3c3c0cb9dde5559bdf5feab1f5789232e32cf5c8f21abd28a15392053cc94d5abb3248de5d3e7061f03471cf00ab28
+Version: 7.3.0-1012.12
+Depends: linux-modules-7.3.0-1012-oracle (>= 7.3.0-1012.12), linux-modules-7.3.0-1012-oracle-64k (>= 7.3.0-1012.12)
+Filename: pool/main/l/linux-main-modules-oracle/linux-main-modules-oracle_7.3.0-1012.12_arm64.deb
+Size: 8871950
+SHA512: a6caa3755ee5e8f61c2ccff52deabbc2be75fabeeeec7e37e7c78a4b105395d5cca0d8e91c1d5a0eedc863167917ae38cd83b60ef4cc84ddf3a865513ca876bd
 Description: Build interlock package. You do not want to install this package.
 Description-md5: 332dcc96ab5f2cb19129778bac2042c3
 Origin: Ubuntu
@@ -23637,6 +23903,42 @@ Size: 2092466
 SHA512: fd5f9380b4ef0a89a89001c0733c05bb21c61031d159306242318bc4ae8d9aed0519d59eb73d0be9b5c6353e512ce78e43335abdb888812056dc3af5ce573ea2
 Description: Signed zfs module for 7.3.0-1012
 Description-md5: 2120fefcfa985b0352f9267d1c7858d9
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-main-modules-zfs-7.3.0-1012-oracle
+Source: linux-main-signed-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 2065
+Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Provides: spl-dkms, spl-modules, zfs-dkms, zfs-modules
+Depends: kmod, linux-image-7.3.0-1012-oracle | linux-image-unsigned-7.3.0-1012-oracle
+Filename: pool/main/l/linux-main-signed-oracle/linux-main-modules-zfs-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 2092064
+SHA512: 710a3b289bb61b3d40396e409c76f6e5bc3d8fda37ceb49abcf9b25bf69de34ccdd99cdd254780f4a013c35977035dd0500195987bca649d10c40e51715b65df
+Description: Signed zfs module for 7.3.0-1012
+Description-md5: cde2ce1f687cd380c74512a45a6ef54a
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-main-modules-zfs-7.3.0-1012-oracle-64k
+Source: linux-main-signed-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 2065
+Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Provides: spl-dkms, spl-modules, zfs-dkms, zfs-modules
+Depends: kmod, linux-image-7.3.0-1012-oracle-64k | linux-image-unsigned-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-main-signed-oracle/linux-main-modules-zfs-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 2091816
+SHA512: 6c668f136cbc3842949f1982766f21f189e12be38857dd327dbd85202e3152a4197de3c7d192f9adf265a9d68ae368e2b1ad643a1bb4896aeb5b21f636c905c7
+Description: Signed zfs module for 7.3.0-1012
+Description-md5: 984a7d05f1c0784f66a87e08253e7ff8
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
@@ -24432,6 +24734,42 @@ Description-md5: 55c14f71d624457208a2eebac4dff74b
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-main-modules-zfs-unsigned-7.3.0-1012-oracle
+Source: linux-main-modules-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 2066
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Provides: spl-dkms, spl-modules, zfs-dkms, zfs-modules
+Depends: kmod, linux-image-7.3.0-1012-oracle | linux-image-unsigned-7.3.0-1012-oracle
+Filename: pool/main/l/linux-main-modules-oracle/linux-main-modules-zfs-unsigned-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 2090984
+SHA512: 53879008d432d68ab4c9f6911b87ef04f48d656cb62dea64b0c128af2fa0b0b24e73adf49a73bb1ccd9930db5171da22b917ada391267c9b3e82c9b9c71d3ad3
+Description: Unsigned zfs module for 7.3.0-1012
+Description-md5: 959606b97932b28cc2fc63ad5a88d663
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-main-modules-zfs-unsigned-7.3.0-1012-oracle-64k
+Source: linux-main-modules-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 2066
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Provides: spl-dkms, spl-modules, zfs-dkms, zfs-modules
+Depends: kmod, linux-image-7.3.0-1012-oracle-64k | linux-image-unsigned-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-main-modules-oracle/linux-main-modules-zfs-unsigned-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 2090764
+SHA512: 0b95ab99bdf55df9307acb71ec23e9b9dc9e50d1f7ef0d7f1460be0bf4f8e2b68e2e30bc05a49cc0b54bd3e66141e8209b43bea9895d326f8c93585e38968491
+Description: Unsigned zfs module for 7.3.0-1012
+Description-md5: c0175fd6cc1b88846b0766599aadd1e8
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-main-modules-zfs-unsigned-7.3.0-11-generic
 Source: linux-main-modules
 Priority: optional
@@ -24642,10 +24980,10 @@ Section: devel
 Installed-Size: 8
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Filename: pool/main/l/linux-main-signed-oracle/linux-main-signed-oracle_7.3.0-1011.11_arm64.deb
-Size: 1922
-SHA512: 80e5cd96c289704574078fd99c44305409b5bb32a207ee1ff3106491adfc48c5cc024e4549215a649bc005ef21839bba782f995840b98e62acc28ffe00dd2274
+Version: 7.3.0-1012.12
+Filename: pool/main/l/linux-main-signed-oracle/linux-main-signed-oracle_7.3.0-1012.12_arm64.deb
+Size: 1946
+SHA512: ac5df930a5e58b2d929096f95e21aa4a65e6d4de544ea66c4d24aa8933255f24d8a65ef729d0452f11b3c0c03e9ec5f2cef100a5d8f7a5bf3d29e71df492af12
 Description: Build interlock package. You do not want to install this package.
 Description-md5: 332dcc96ab5f2cb19129778bac2042c3
 Origin: Ubuntu
@@ -25345,6 +25683,38 @@ Description-md5: 4a39cd03098e5a7103a53d54f0ddfb97
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-modules-7.3.0-1012-oracle
+Source: linux-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 172828
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Filename: pool/main/l/linux-oracle/linux-modules-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 179630272
+SHA512: a52368eb7124c1e8cd2c1dc9db9d6993d6c40de70b353b8184d593a3eb9cc50a3226506e16ec4e6270961a3906dd78950518dfa501380548ad23ceb9632e52ff
+Description: Oracle Linux kernel extra modules for version 7.3.0 on DESC
+Description-md5: 719da165e0bec22d62e89b1381b31429
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-modules-7.3.0-1012-oracle-64k
+Source: linux-oracle
+Priority: optional
+Section: kernel
+Installed-Size: 170847
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Filename: pool/main/l/linux-oracle/linux-modules-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 177848512
+SHA512: de64a13e2df33025781e31303123f6d26d1ecd264704e8dc54c38fca298ec1e1f3c076e08356418699e7f7c62bc755049be5f96f796913edd0c8debf0a6d1108
+Description: Oracle Linux kernel extra modules for version 7.3.0 on DESC
+Description-md5: 0ebc66edbcccec45c53079aee2c2415b
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-modules-7.3.0-11-generic
 Source: linux
 Priority: optional
@@ -25862,11 +26232,11 @@ Section: kernel
 Installed-Size: 8
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: kmod, linux-main-modules-doca-ofed-3.5-7.3.0-1011-oracle
-Filename: pool/main/l/linux-main-signed-oracle/linux-modules-doca-ofed-3.5-oracle_7.3.0-1011.11_arm64.deb
-Size: 1992
-SHA512: eebe8525069dfd1b79ff1373fa4751098fae7c4b59bf3c0397dfa94953e13c10e85be709459789d4592e0f014ce3044a913fce356f023ee6d4ba26170e077bcf
+Version: 7.3.0-1012.12
+Depends: kmod, linux-main-modules-doca-ofed-3.5-7.3.0-1012-oracle
+Filename: pool/main/l/linux-main-signed-oracle/linux-modules-doca-ofed-3.5-oracle_7.3.0-1012.12_arm64.deb
+Size: 2010
+SHA512: 212f13ff2f49a095e4b15ae58d3b837b9bf09fe0a1fe55ed904cda9647977b3ee5d0f3bc4676195dbf216e45f9517154b4b3487ed405d6105cd5bbee44270ad2
 Description: Extra drivers for doca-ofed-3.5 for the oracle flavour
 Description-md5: a6184945ee9324062a54dda362c6f2f9
 Origin: Ubuntu
@@ -25879,11 +26249,11 @@ Section: kernel
 Installed-Size: 8
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: kmod, linux-main-modules-doca-ofed-3.5-7.3.0-1011-oracle-64k
-Filename: pool/main/l/linux-main-signed-oracle/linux-modules-doca-ofed-3.5-oracle-64k_7.3.0-1011.11_arm64.deb
-Size: 1996
-SHA512: 5b6235e26191cdac738c8ffee5c63000a758dfd4c233e82ea69b01e44d6673e82e212504aa9b3fe947938d8c0210cd81957b27edd4e3ea74936e9936f84dd574
+Version: 7.3.0-1012.12
+Depends: kmod, linux-main-modules-doca-ofed-3.5-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-main-signed-oracle/linux-modules-doca-ofed-3.5-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 2018
+SHA512: 6e0009b50ec0c1c53686bf757bda53a4cc34a5788cd677fd15bc1469392176ba03af11bbdb77686e1f93282357b8b508a281046aead633bd6974f4478673fb8b
 Description: Extra drivers for doca-ofed-3.5 for the oracle-64k flavour
 Description-md5: 0813d0f4225178a24c2061af7474daa6
 Origin: Ubuntu
@@ -25896,11 +26266,11 @@ Section: kernel
 Installed-Size: 8
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: kmod, linux-main-modules-doca-ofed-3.5-7.3.0-1011-oracle-64k
-Filename: pool/main/l/linux-main-signed-oracle/linux-modules-doca-ofed-3.5-oracle-64k-7.3_7.3.0-1011.11_arm64.deb
-Size: 2006
-SHA512: 817c5eac39f003406c925936c045390426a099bdad205cb13d629b9ffacac1c23d20142bc9f7c1c9c4c26234f1c4b1e4453061f2d74c1e7f2dd8029272f7a17e
+Version: 7.3.0-1012.12
+Depends: kmod, linux-main-modules-doca-ofed-3.5-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-main-signed-oracle/linux-modules-doca-ofed-3.5-oracle-64k-7.3_7.3.0-1012.12_arm64.deb
+Size: 2028
+SHA512: d37f270755f8055a9ac8209e8c02ed5aca43cc523f279e544d2a182d90f679d5ca90531d55f2d44a19b9357231675c24ad723aedfb2296b7204c8bff13c506b8
 Description: Extra drivers for doca-ofed-3.5 for the oracle-64k flavour
 Description-md5: 0813d0f4225178a24c2061af7474daa6
 Origin: Ubuntu
@@ -25913,11 +26283,11 @@ Section: kernel
 Installed-Size: 8
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: kmod, linux-main-modules-doca-ofed-3.5-7.3.0-1011-oracle
-Filename: pool/main/l/linux-main-signed-oracle/linux-modules-doca-ofed-3.5-oracle-7.3_7.3.0-1011.11_arm64.deb
-Size: 1998
-SHA512: 92339dbf6c6b7a337181d861d1c3c26d19d30bae9c8dab426cde787fd7ee2a37f911070f47b05241cd5f013151664ca75203d4c790e0c7b2fa79379682e7aa66
+Version: 7.3.0-1012.12
+Depends: kmod, linux-main-modules-doca-ofed-3.5-7.3.0-1012-oracle
+Filename: pool/main/l/linux-main-signed-oracle/linux-modules-doca-ofed-3.5-oracle-7.3_7.3.0-1012.12_arm64.deb
+Size: 2018
+SHA512: 32fd01ee2e16335874021057019086dafea2b6b3ce7f3fccfae70e9cbf20b7c5cd66328c86a00140ca2276085c0cc9cf89557902d283c61c17a8359a54c43961
 Description: Extra drivers for doca-ofed-3.5 for the oracle flavour
 Description-md5: a6184945ee9324062a54dda362c6f2f9
 Origin: Ubuntu
@@ -26268,13 +26638,13 @@ Source: linux-main-modules-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: kmod, linux-main-modules-doca-ofed-3.5-unsigned-7.3.0-1011-oracle
-Filename: pool/main/l/linux-main-modules-oracle/linux-modules-doca-ofed-3.5-unsigned-oracle_7.3.0-1011.11_arm64.deb
-Size: 1298
-SHA512: 40ecd19e582ccb0947ca7f2d6598fe8708e9b0d00bff38a48452ae679d640b69b6bf8b0f43347b8c7ffc437f9a158df97ae7723c35cb2cb3ffa1ace4389c7201
+Version: 7.3.0-1012.12
+Depends: kmod, linux-main-modules-doca-ofed-3.5-unsigned-7.3.0-1012-oracle
+Filename: pool/main/l/linux-main-modules-oracle/linux-modules-doca-ofed-3.5-unsigned-oracle_7.3.0-1012.12_arm64.deb
+Size: 1302
+SHA512: 15cfa8e1792f49081eb63e8c72a8fa6d6dbcdd5ca5c442fc595c079132e4a8f5462998215ea8c45060463872b1d86bfb5566c9aeecdb47b4b5e398b35c1fa93a
 Description: Extra drivers for doca-ofed-3.5 for the oracle flavour
 Description-md5: a6184945ee9324062a54dda362c6f2f9
 Origin: Ubuntu
@@ -26285,13 +26655,13 @@ Source: linux-main-modules-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: kmod, linux-main-modules-doca-ofed-3.5-unsigned-7.3.0-1011-oracle-64k
-Filename: pool/main/l/linux-main-modules-oracle/linux-modules-doca-ofed-3.5-unsigned-oracle-64k_7.3.0-1011.11_arm64.deb
+Version: 7.3.0-1012.12
+Depends: kmod, linux-main-modules-doca-ofed-3.5-unsigned-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-main-modules-oracle/linux-modules-doca-ofed-3.5-unsigned-oracle-64k_7.3.0-1012.12_arm64.deb
 Size: 1310
-SHA512: 3c2d4b38b6b1c40faec468a457bf404c87c9a881fdc238d6aa760c2495392329408614671599208b1c62fb3e6f38e926102bb7dda0fa77ebae864af7a7206cc2
+SHA512: 5fe64d27b515478f696ae3091a552aa21b70f9544ee9abef48008ef9b6f3333a15db016f2f4a6c85518ced8fc450d2cea8df55a0207e80cbc2b4444beca6ec8d
 Description: Extra drivers for doca-ofed-3.5 for the oracle-64k flavour
 Description-md5: 0813d0f4225178a24c2061af7474daa6
 Origin: Ubuntu
@@ -26302,13 +26672,13 @@ Source: linux-main-modules-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: kmod, linux-main-modules-doca-ofed-3.5-unsigned-7.3.0-1011-oracle-64k
-Filename: pool/main/l/linux-main-modules-oracle/linux-modules-doca-ofed-3.5-unsigned-oracle-64k-7.3_7.3.0-1011.11_arm64.deb
-Size: 1322
-SHA512: 91cf47171554818696875235780ed63d0209e81a7484ad480daaba9cd2c96c564b02c1f21ec3e738e6ab12cb74b9a1d028353b323464ac2f19fa58dcc8ee8c5e
+Version: 7.3.0-1012.12
+Depends: kmod, linux-main-modules-doca-ofed-3.5-unsigned-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-main-modules-oracle/linux-modules-doca-ofed-3.5-unsigned-oracle-64k-7.3_7.3.0-1012.12_arm64.deb
+Size: 1324
+SHA512: ed60458226073b8c26d6dabc871e17f938ae4349e0089f6d888fec0fcab4fc0953ef67fb3c7b05624f56c0fa70acb912cc393b5de1e6ba0097e4a8e2bc4a70e0
 Description: Extra drivers for doca-ofed-3.5 for the oracle-64k flavour
 Description-md5: 0813d0f4225178a24c2061af7474daa6
 Origin: Ubuntu
@@ -26319,13 +26689,13 @@ Source: linux-main-modules-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: kmod, linux-main-modules-doca-ofed-3.5-unsigned-7.3.0-1011-oracle
-Filename: pool/main/l/linux-main-modules-oracle/linux-modules-doca-ofed-3.5-unsigned-oracle-7.3_7.3.0-1011.11_arm64.deb
+Version: 7.3.0-1012.12
+Depends: kmod, linux-main-modules-doca-ofed-3.5-unsigned-7.3.0-1012-oracle
+Filename: pool/main/l/linux-main-modules-oracle/linux-modules-doca-ofed-3.5-unsigned-oracle-7.3_7.3.0-1012.12_arm64.deb
 Size: 1314
-SHA512: 307c3240398f69cb64f2e791368d5e97a7e3e9e3abfccbc74de15bf12caf8f7819b93ddf4b51bb23e746751fbbca78d9f6c7894c459c0b62e8030fcb65b010dd
+SHA512: e3320c581d8c5e8acd7fa4c178d1cacf48cdcf252ed77f1b2c4c18691b634be80dae66bfa9b9e88914fe665bc9ed1562eb0b3bf5ec8cbb268ed4355cbec0b92f
 Description: Extra drivers for doca-ofed-3.5 for the oracle flavour
 Description-md5: a6184945ee9324062a54dda362c6f2f9
 Origin: Ubuntu
@@ -26950,11 +27320,11 @@ Section: kernel
 Installed-Size: 8
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: kmod, linux-main-modules-zfs-7.3.0-1011-oracle
-Filename: pool/main/l/linux-main-signed-oracle/linux-modules-zfs-oracle_7.3.0-1011.11_arm64.deb
-Size: 1974
-SHA512: 2e60a71d24711004b17ee813dc2de787ec6c5f8acbca3551433da21201add80ca1527a4807ac00d51d113471c6ddb7ab019a84d28ebc14c0a03c23a90eaa293f
+Version: 7.3.0-1012.12
+Depends: kmod, linux-main-modules-zfs-7.3.0-1012-oracle
+Filename: pool/main/l/linux-main-signed-oracle/linux-modules-zfs-oracle_7.3.0-1012.12_arm64.deb
+Size: 1994
+SHA512: ee9aeb2f57a6c8c4859681619d8ee27841d6a6a4545f86db2bde38c4a44bd8da841eb555a6222f76d76b9d0ad7f897b58c44e79fca9d046067bd3ffe87fbc506
 Description: Extra drivers for zfs for the oracle flavour
 Description-md5: 7466a315e7db51ef06716ba76ceb7545
 Origin: Ubuntu
@@ -26967,11 +27337,11 @@ Section: kernel
 Installed-Size: 8
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: kmod, linux-main-modules-zfs-7.3.0-1011-oracle-64k
-Filename: pool/main/l/linux-main-signed-oracle/linux-modules-zfs-oracle-64k_7.3.0-1011.11_arm64.deb
-Size: 1984
-SHA512: 5fe6e11be51ede021ba2b5d0e64784dbcf061371b38ae11964fd91ae8c1036b494355a2d65fbdbe3b3f27af51b7a0c510029f1d4f413c04cd0c2c7e0e909280a
+Version: 7.3.0-1012.12
+Depends: kmod, linux-main-modules-zfs-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-main-signed-oracle/linux-modules-zfs-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 2000
+SHA512: 87aa3ed6dfc9ad4b9e4a8cae2d7acb7e2a744240fea56eb99714a46edff5dca443c099b1e8fc3fdf426ca03faba9f8b3cea0d486a222879727ff705bfc088f7f
 Description: Extra drivers for zfs for the oracle-64k flavour
 Description-md5: a687cdbb02f780b1a907532ab8359c4a
 Origin: Ubuntu
@@ -26984,11 +27354,11 @@ Section: kernel
 Installed-Size: 8
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: kmod, linux-main-modules-zfs-7.3.0-1011-oracle-64k
-Filename: pool/main/l/linux-main-signed-oracle/linux-modules-zfs-oracle-64k-7.3_7.3.0-1011.11_arm64.deb
-Size: 1998
-SHA512: e5e5cfc96ee28799bf04d8b7da863650f5dc4f364cd34630d92e467889ed8bac52628a7df6d3ea0a9c18468ce8bb24b7bc47fb99de5872a9e1f14cb70f49a5d1
+Version: 7.3.0-1012.12
+Depends: kmod, linux-main-modules-zfs-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-main-signed-oracle/linux-modules-zfs-oracle-64k-7.3_7.3.0-1012.12_arm64.deb
+Size: 2010
+SHA512: 91c1d227d461dd5a0cb5b6720333257e04bbb5f7afb98dde0b39e70da5a92db6495153b0952a88a604ee6e9478c26632fbac3d2fe7b7f086d1eb3817d1f344d8
 Description: Extra drivers for zfs for the oracle-64k flavour
 Description-md5: a687cdbb02f780b1a907532ab8359c4a
 Origin: Ubuntu
@@ -27001,11 +27371,11 @@ Section: kernel
 Installed-Size: 8
 Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: kmod, linux-main-modules-zfs-7.3.0-1011-oracle
-Filename: pool/main/l/linux-main-signed-oracle/linux-modules-zfs-oracle-7.3_7.3.0-1011.11_arm64.deb
-Size: 1986
-SHA512: 31105352d47d6fc2fe9ed9ba1e7ad2b959de649acdd25d17b724559a54506d988fd99bfa32807426b5035800d231d7bbb8ccb515bdcd7f04d64ef639dfa41379
+Version: 7.3.0-1012.12
+Depends: kmod, linux-main-modules-zfs-7.3.0-1012-oracle
+Filename: pool/main/l/linux-main-signed-oracle/linux-modules-zfs-oracle-7.3_7.3.0-1012.12_arm64.deb
+Size: 2002
+SHA512: ca81d33016a13381a2ea734c8ac05744bfbbaa3feb66b00c198cc5479aa9616f176a1669328ae3bfa1532bdde8312db483e8f5c91d5331954d17f85b08b3afbc
 Description: Extra drivers for zfs for the oracle flavour
 Description-md5: 7466a315e7db51ef06716ba76ceb7545
 Origin: Ubuntu
@@ -27390,13 +27760,13 @@ Source: linux-main-modules-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: kmod, linux-main-modules-zfs-unsigned-7.3.0-1011-oracle
-Filename: pool/main/l/linux-main-modules-oracle/linux-modules-zfs-unsigned-oracle_7.3.0-1011.11_arm64.deb
-Size: 1284
-SHA512: 98d60b2083ca241599a8a2131b56452d1cdace02f17521325c9f442006e1773e4218b20d4d787203f8299c73b4b0989b06c856651caab7c3a4fdac0ab2eeedd9
+Version: 7.3.0-1012.12
+Depends: kmod, linux-main-modules-zfs-unsigned-7.3.0-1012-oracle
+Filename: pool/main/l/linux-main-modules-oracle/linux-modules-zfs-unsigned-oracle_7.3.0-1012.12_arm64.deb
+Size: 1288
+SHA512: 2eccb7e61f3428d89b00c85b2a05b5e12ef5ae57a50df7d0b08241a40a5df59e4a8323c7d1ddbcaaf77ce8cc8368574fcb4d0738667f90a0e023357ecc9c2e74
 Description: Extra drivers for zfs for the oracle flavour
 Description-md5: 7466a315e7db51ef06716ba76ceb7545
 Origin: Ubuntu
@@ -27407,13 +27777,13 @@ Source: linux-main-modules-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: kmod, linux-main-modules-zfs-unsigned-7.3.0-1011-oracle-64k
-Filename: pool/main/l/linux-main-modules-oracle/linux-modules-zfs-unsigned-oracle-64k_7.3.0-1011.11_arm64.deb
-Size: 1288
-SHA512: 247349e0368c4baf92a233ac992173d6b5adde20b7fee341d448e2f00229add7ced329cc19493cb2cf8c31558e59a6073f32daf3103394229ae6cb88b28f914a
+Version: 7.3.0-1012.12
+Depends: kmod, linux-main-modules-zfs-unsigned-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-main-modules-oracle/linux-modules-zfs-unsigned-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 1294
+SHA512: 2750926beecd35270f5dd4826eea227be57b40a90b7503171cc3332d859d303f44dd7d6412a4cec612fd501a66def22c761321afa89e3d35945d8e1325e2bcd1
 Description: Extra drivers for zfs for the oracle-64k flavour
 Description-md5: a687cdbb02f780b1a907532ab8359c4a
 Origin: Ubuntu
@@ -27424,13 +27794,13 @@ Source: linux-main-modules-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: kmod, linux-main-modules-zfs-unsigned-7.3.0-1011-oracle-64k
-Filename: pool/main/l/linux-main-modules-oracle/linux-modules-zfs-unsigned-oracle-64k-7.3_7.3.0-1011.11_arm64.deb
-Size: 1302
-SHA512: fffccf2044ecbb77175aaf329a5469706b54976457c0b82b622b56c60e03804fae78f40fe54ed4aa5debc6d8e24422e7ebac4f7a3188f0e3472e27e39113d77e
+Version: 7.3.0-1012.12
+Depends: kmod, linux-main-modules-zfs-unsigned-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-main-modules-oracle/linux-modules-zfs-unsigned-oracle-64k-7.3_7.3.0-1012.12_arm64.deb
+Size: 1308
+SHA512: b1d6f3ca2f630dec4f925318e9c376cb8f34673e1eda5ee8d22907d6635d8c79bc37a830804723a96e3f0881f7de48f8c79bd49e37d2193b5715fb66317f320e
 Description: Extra drivers for zfs for the oracle-64k flavour
 Description-md5: a687cdbb02f780b1a907532ab8359c4a
 Origin: Ubuntu
@@ -27441,13 +27811,13 @@ Source: linux-main-modules-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Canonical Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Depends: kmod, linux-main-modules-zfs-unsigned-7.3.0-1011-oracle
-Filename: pool/main/l/linux-main-modules-oracle/linux-modules-zfs-unsigned-oracle-7.3_7.3.0-1011.11_arm64.deb
-Size: 1292
-SHA512: 608142e7b8787b555c68da8693f1ed4f811e4d7d172076b6cf0f50471889167fcb05793056f3830f65fefccb70883df03a29c0e5b1afd940279ddc2195a5a083
+Version: 7.3.0-1012.12
+Depends: kmod, linux-main-modules-zfs-unsigned-7.3.0-1012-oracle
+Filename: pool/main/l/linux-main-modules-oracle/linux-modules-zfs-unsigned-oracle-7.3_7.3.0-1012.12_arm64.deb
+Size: 1300
+SHA512: 92406f24ccf773a7fe00c89e32abcda7e5ed70068ef00b91951b73181eafa1dafc2073a21dfafea5654a2fcf4801bf8ca929b05086cf0aa482d185c3dc049ef0
 Description: Extra drivers for zfs for the oracle flavour
 Description-md5: 7466a315e7db51ef06716ba76ceb7545
 Origin: Ubuntu
@@ -27492,14 +27862,14 @@ Source: linux-meta-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Recommends: linux-tools-7.3.0-1011-oracle, ubuntu-kernel-accessories
-Depends: linux-image-oracle (= 7.3.0-1011.11), linux-headers-oracle (= 7.3.0-1011.11)
-Filename: pool/main/l/linux-meta-oracle/linux-oracle_7.3.0-1011.11_arm64.deb
-Size: 1702
-SHA512: a6c062587a131876184ee14f21b252dbb6ad4a8a04142068822215a787bd5549fa63aa6defb50d1edfcd665bcbdd3cf9473a32ecddfa24176e9c78b79769c2a2
+Version: 7.3.0-1012.12
+Recommends: linux-tools-7.3.0-1012-oracle, ubuntu-kernel-accessories
+Depends: linux-image-oracle (= 7.3.0-1012.12), linux-headers-oracle (= 7.3.0-1012.12)
+Filename: pool/main/l/linux-meta-oracle/linux-oracle_7.3.0-1012.12_arm64.deb
+Size: 1712
+SHA512: 0c1a8b0062ae95c560176dd6ff8012c284d52e1872a505d48ffdf4550a999479aad6a0630514e0b2bd969ab78e1abbd7221e7ddb77e9de181ebb6b374ee508eb
 Description: Complete Linux kernel for Oracle systems.
 Description-md5: 5a0227696f358f2137dc0ea2ed70da05
 Origin: Ubuntu
@@ -27510,14 +27880,14 @@ Source: linux-meta-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Recommends: linux-tools-7.3.0-1011-oracle-64k, ubuntu-kernel-accessories
-Depends: linux-image-oracle-64k (= 7.3.0-1011.11), linux-headers-oracle-64k (= 7.3.0-1011.11)
-Filename: pool/main/l/linux-meta-oracle/linux-oracle-64k_7.3.0-1011.11_arm64.deb
-Size: 1708
-SHA512: 0abfc548663ea7b62d41e3019230eb5d82ea26c8945055a9afc69931e80ed3f63a15351fb69ae7c857ce3686990f2fffa11ed3cb702464237c363c62425be107
+Version: 7.3.0-1012.12
+Recommends: linux-tools-7.3.0-1012-oracle-64k, ubuntu-kernel-accessories
+Depends: linux-image-oracle-64k (= 7.3.0-1012.12), linux-headers-oracle-64k (= 7.3.0-1012.12)
+Filename: pool/main/l/linux-meta-oracle/linux-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 1718
+SHA512: 4053fdc3cb8190f8479b2b0dcd9c67cfab6755bb23bdec5f9c0a90870d5ec229f2350a9af037a81c141d6971cda51c8a6c10667b98fd16ec64ef9cab5c31bb3a
 Description: Complete Linux kernel for Oracle systems.
 Description-md5: 5a0227696f358f2137dc0ea2ed70da05
 Origin: Ubuntu
@@ -27528,15 +27898,15 @@ Source: linux-meta-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Recommends: linux-tools-7.3.0-1011-oracle-64k, ubuntu-kernel-accessories
+Version: 7.3.0-1012.12
+Recommends: linux-tools-7.3.0-1012-oracle-64k, ubuntu-kernel-accessories
 Provides: kernel-testing--linux-oracle--full--oracle-64k
-Depends: linux-image-oracle-64k-7.3 (= 7.3.0-1011.11), linux-headers-oracle-64k-7.3 (= 7.3.0-1011.11)
-Filename: pool/main/l/linux-meta-oracle/linux-oracle-64k-7.3_7.3.0-1011.11_arm64.deb
-Size: 1740
-SHA512: 6733465556214bef615ec4e8df991cd82ece70a232774d978d0fe43fc1213ec64e17bffb1ef20a02ee85d600c691f4a95590dc82dba5fc3721629814dfaaa209
+Depends: linux-image-oracle-64k-7.3 (= 7.3.0-1012.12), linux-headers-oracle-64k-7.3 (= 7.3.0-1012.12)
+Filename: pool/main/l/linux-meta-oracle/linux-oracle-64k-7.3_7.3.0-1012.12_arm64.deb
+Size: 1750
+SHA512: 07864736d23c6d8d3a9e9f153e7d5b0dab19f89e50f41fa6e2e07a738fc51923dc31342849e6b970c718c62a5b0724710123567b2141cbbbf98672c902a6bc1a
 Description: Complete Linux kernel for Oracle systems.
 Description-md5: 5a0227696f358f2137dc0ea2ed70da05
 Origin: Ubuntu
@@ -27547,15 +27917,15 @@ Source: linux-meta-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
-Recommends: linux-tools-7.3.0-1011-oracle, ubuntu-kernel-accessories
+Version: 7.3.0-1012.12
+Recommends: linux-tools-7.3.0-1012-oracle, ubuntu-kernel-accessories
 Provides: kernel-testing--linux-oracle--full--oracle, kernel-testing--linux-oracle--full--preferred
-Depends: linux-image-oracle-7.3 (= 7.3.0-1011.11), linux-headers-oracle-7.3 (= 7.3.0-1011.11)
-Filename: pool/main/l/linux-meta-oracle/linux-oracle-7.3_7.3.0-1011.11_arm64.deb
-Size: 1744
-SHA512: bcf76af8241036a376dcf8d618cb25fd62129a3f30d1b40d6dd97bf90369423020eaf9d9a5fddb5af50e1c2d3321908982af39e7ee9b992627b297db6a7f0cdf
+Depends: linux-image-oracle-7.3 (= 7.3.0-1012.12), linux-headers-oracle-7.3 (= 7.3.0-1012.12)
+Filename: pool/main/l/linux-meta-oracle/linux-oracle-7.3_7.3.0-1012.12_arm64.deb
+Size: 1750
+SHA512: fccde8ad6adf17fa157e38ccc2d9ac802e6c045bb1e54f7465b1ccb94a45903fce47a7c996615bb30d7fcf6f2f75d45a60ee666cb964a3547f2b158b1cd4c919
 Description: Complete Linux kernel for Oracle systems.
 Description-md5: 5a0227696f358f2137dc0ea2ed70da05
 Origin: Ubuntu
@@ -27633,6 +28003,24 @@ Multi-Arch: foreign
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-oracle-headers-7.3.0-1012
+Source: linux-oracle
+Priority: optional
+Section: devel
+Installed-Size: 97574
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: all
+Version: 7.3.0-1012.12
+Depends: coreutils
+Filename: pool/main/l/linux-oracle/linux-oracle-headers-7.3.0-1012_7.3.0-1012.12_all.deb
+Size: 15739402
+SHA512: 85dbb2c47c64638dc233854af944c43df9581fff446118501167f889bd61f95d559cde98d08ddbd6596eaac4f318550670d9225e0483abdfc32dcd73c3f4ec18
+Description: Header files related to Oracle Linux kernel version 7.3.0
+Description-md5: 02280af693a2578d3fe3bfb87acc520f
+Multi-Arch: foreign
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-oracle-tools-7.3.0-1004
 Source: linux-oracle
 Priority: optional
@@ -27698,6 +28086,23 @@ Size: 738290
 SHA512: b78fc1ac9ad693af52ed0535f4d9b1c8b27c9f842cde2cedb41d71d83b1f7e5718ce6d093490d015de3f04666cb7be52a45c2a6c70bf19d69905cca507664128
 Description: Oracle Linux kernel version specific tools for version 7.3.0-1011
 Description-md5: 3bd812654b9197aa3d999a63dc84b154
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-oracle-tools-7.3.0-1012
+Source: linux-oracle
+Priority: optional
+Section: devel
+Installed-Size: 1370
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: linux-tools-common, libc6 (>= 2.38), libudev1 (>= 183)
+Filename: pool/main/l/linux-oracle/linux-oracle-tools-7.3.0-1012_7.3.0-1012.12_arm64.deb
+Size: 768468
+SHA512: 279fec0022eecb60cb98a2c730eb926eed250165c75784b55b73561e5aebd468a980aa9aa22295f020daca69cd801a6ffa2ceb4e7de13a0fa3a225994175245a
+Description: Oracle Linux kernel version specific tools for version 7.3.0-1012
+Description-md5: 971cbf76100d1c1ca478220b5433857d
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
@@ -28912,6 +29317,40 @@ Description-md5: 196975789162580585e0d3c09dfcb8a3
 Origin: Ubuntu
 Bugs: https://bugs.launchpad.net/ubuntu/+filebug
 
+Package: linux-tools-7.3.0-1012-oracle
+Source: linux-oracle
+Priority: optional
+Section: devel
+Installed-Size: 515
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: linux-oracle-tools-7.3.0-1012
+Filename: pool/main/l/linux-oracle/linux-tools-7.3.0-1012-oracle_7.3.0-1012.12_arm64.deb
+Size: 1640
+SHA512: c86ed671ff85953c26e6297c3a183f73de703ecbee0ade2159ca5cbac6ae23aef54adf001d73070aca0e48274d3f02f02eb447bf8abdbb771885a8512a1297f0
+Description: Oracle Linux kernel version specific tools for version 7.3.0-1012
+Description-md5: 917aa9ba93512a78aab13cdc055f4418
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
+Package: linux-tools-7.3.0-1012-oracle-64k
+Source: linux-oracle
+Priority: optional
+Section: devel
+Installed-Size: 515
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: arm64
+Version: 7.3.0-1012.12
+Depends: linux-oracle-tools-7.3.0-1012
+Filename: pool/main/l/linux-oracle/linux-tools-7.3.0-1012-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 1646
+SHA512: 447e216b593b8bfb34e54c23c04484541df7c82a47595999687f9e658bb0f85fa46d7995032f993fc9ae1960993757396ea063bdb5b869f8d3f50ffc86843adc
+Description: Oracle Linux kernel version specific tools for version 7.3.0-1012
+Description-md5: 917aa9ba93512a78aab13cdc055f4418
+Origin: Ubuntu
+Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+
 Package: linux-tools-7.3.0-11
 Source: linux
 Priority: optional
@@ -29705,14 +30144,14 @@ Source: linux-meta-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
+Version: 7.3.0-1012.12
 Provides: linux-tools
-Depends: linux-tools-7.3.0-1011-oracle
-Filename: pool/main/l/linux-meta-oracle/linux-tools-oracle_7.3.0-1011.11_arm64.deb
-Size: 4498
-SHA512: 4367312cb15e7797125c9067f421cee44354bc41cf1b1bc4e5c2a7d416905e702f546f73c3d12f31c6518382fddcf7cdb57339541b96cc12365124eaa29c6e83
+Depends: linux-tools-7.3.0-1012-oracle
+Filename: pool/main/l/linux-meta-oracle/linux-tools-oracle_7.3.0-1012.12_arm64.deb
+Size: 4574
+SHA512: 03c1058eb851f6bcd61976c8a3c912a002958fb85315b04dc6a3f028e5370ba3c6a23a3d674c53a14e6431b6367f8d934e39d652d7cbe56e54dfdd13c01e4afd
 Description: Linux kernel versioned tools for Oracle systems.
 Description-md5: 362246a635b6b01427de3df499dc087a
 Origin: Ubuntu
@@ -29723,14 +30162,14 @@ Source: linux-meta-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
+Version: 7.3.0-1012.12
 Provides: linux-tools
-Depends: linux-tools-7.3.0-1011-oracle-64k
-Filename: pool/main/l/linux-meta-oracle/linux-tools-oracle-64k_7.3.0-1011.11_arm64.deb
-Size: 4488
-SHA512: e67621f52b9f309d6e46ae10240786dc72a54fe95c15802165bff55bfb83b5b2ac6966d2dea2f7c53f6daab6b4005bfcfa20ad23e2f137dc52c4f5062a1a514a
+Depends: linux-tools-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-meta-oracle/linux-tools-oracle-64k_7.3.0-1012.12_arm64.deb
+Size: 4584
+SHA512: a7131b8c5af800d7d3f7fb3bcd260ec887e3f3bd66c2f8a4aa441558de5a7966013975d4c51d6a5a3406813a4a9524c29d72db0a1d87ec4f06cd35858fad725d
 Description: Linux kernel versioned tools for Oracle systems.
 Description-md5: 362246a635b6b01427de3df499dc087a
 Origin: Ubuntu
@@ -29741,14 +30180,14 @@ Source: linux-meta-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
+Version: 7.3.0-1012.12
 Provides: linux-tools
-Depends: linux-tools-7.3.0-1011-oracle-64k
-Filename: pool/main/l/linux-meta-oracle/linux-tools-oracle-64k-7.3_7.3.0-1011.11_arm64.deb
-Size: 4498
-SHA512: 1a317bfa3b0dcdff66fd51551ecde7f17d4bf5554bd3243b73dff39109f25e6218a47f7c13e0f7105ac0e794547b6c0cb178db1178217e002c1a56688f70f7a0
+Depends: linux-tools-7.3.0-1012-oracle-64k
+Filename: pool/main/l/linux-meta-oracle/linux-tools-oracle-64k-7.3_7.3.0-1012.12_arm64.deb
+Size: 4594
+SHA512: b38bdfd9aa93c53590ca82fd3f9214f57a3d9499304bc4cc52f441f05df24b4ff0fdf9a3f8462eb16a1746a4bfe627af27bf51d190a31864baa052d96bf89c7c
 Description: Linux kernel versioned tools for Oracle systems.
 Description-md5: 362246a635b6b01427de3df499dc087a
 Origin: Ubuntu
@@ -29759,14 +30198,14 @@ Source: linux-meta-oracle
 Priority: optional
 Section: kernel
 Installed-Size: 11
-Maintainer: Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Architecture: arm64
-Version: 7.3.0-1011.11
+Version: 7.3.0-1012.12
 Provides: linux-tools
-Depends: linux-tools-7.3.0-1011-oracle
-Filename: pool/main/l/linux-meta-oracle/linux-tools-oracle-7.3_7.3.0-1011.11_arm64.deb
-Size: 4492
-SHA512: fc93e97d386758e4e8748a12f09bd737760e71a4569bcc29f80bab08f3c1edaacc862766a821e0a7944855cc99ed60f23aa0544aa54b56f47fef3df96173bb8d
+Depends: linux-tools-7.3.0-1012-oracle
+Filename: pool/main/l/linux-meta-oracle/linux-tools-oracle-7.3_7.3.0-1012.12_arm64.deb
+Size: 4584
+SHA512: e5a9981ba72291939f84100a2bd60c5ead0b9b819684fbba477bb70dc91d8063e0de371994681ec09e243f60bdd66647bf163766c6f9d4265fe640b42efb6f8b
 Description: Linux kernel versioned tools for Oracle systems.
 Description-md5: 362246a635b6b01427de3df499dc087a
 Origin: Ubuntu
